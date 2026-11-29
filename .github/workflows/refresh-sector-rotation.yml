@@ -1,9 +1,8 @@
 name: Refresh sector rotation
 
+# Weekday 17:00 IST schedule moved to the Hostinger VPS, where Yahoo is reachable.
+# Keep workflow_dispatch as a manual fallback only, so the two jobs cannot both write.
 on:
-  schedule:
-    # 17:00 IST on weekdays (11:30 UTC)
-    - cron: "30 11 * * 1-5"
   workflow_dispatch:
 
 permissions:
