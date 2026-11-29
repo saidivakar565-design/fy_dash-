@@ -22,3 +22,10 @@ Pin: `id`, `when`, `headline`, `bias`, `assets[]`, `severity` (`high` | `med` | 
 Asset tags are families. `CRUDEOIL` matches MCX crude and crude mini (`CRUDEOIL` / `CRUDEOILM`, including the cockpit’s WTI crude card). The same idea applies to the GOLD, SILVER, NATURALGAS, ZINC, ALUMINIUM, and NIFTY families.
 
 On a chart, a past headline pin is a solid numbered flag and an upcoming release is a hollow flag. The same numbers are listed under the chart.
+
+## Sector rotation map
+
+`data/sector_rotation.json` feeds the **Rotation map** sub-tab inside the existing Sector rotation tab (the RRG / ranking view is unchanged). The file holds the last NSE session: 20-sector Today / 1W / 1M moves versus Nifty, last price and session % for official sector and thematic index members, and a dated Swing Lab radar snapshot that the daily job does not recompute.
+
+`data/constituents.json` is the cached membership list. A GitHub Action (`Refresh sector rotation`, weekdays 17:00 IST / 11:30 UTC, plus manual dispatch) runs `scripts/refresh_sector_rotation.py`: it tries official NSE constituent CSVs, falls back to this cache if NSE blocks the runner, pulls Yahoo daily bars for prices, and commits an updated JSON. No API keys are used or stored. If a source fails, the footer is marked stale and the last good membership list is kept.
+

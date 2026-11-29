@@ -1,0 +1,2706 @@
+{
+  "updated_ist": "2026-11-29 08:40 IST",
+  "notes": "Cached official membership lists. Nifty Infrastructure is the market-lab list (official CSV not found).",
+  "indices": {
+    "Nifty500 Healthcare": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_nifty500Healthcare_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "CONCORDBIO",
+          "name": "Concord Biotech Ltd."
+        },
+        {
+          "sym": "GLENMARK",
+          "name": "Glenmark Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "CAPLIPOINT",
+          "name": "Caplin Point Laboratories Ltd."
+        },
+        {
+          "sym": "NEULANDLAB",
+          "name": "Neuland Laboratories Ltd."
+        },
+        {
+          "sym": "RAINBOW",
+          "name": "Rainbow Childrens Medicare Ltd."
+        },
+        {
+          "sym": "RUBICON",
+          "name": "Rubicon Research Ltd."
+        },
+        {
+          "sym": "ANTHEM",
+          "name": "Anthem Biosciences Ltd."
+        },
+        {
+          "sym": "SYNGENE",
+          "name": "Syngene International Ltd."
+        },
+        {
+          "sym": "FORTIS",
+          "name": "Fortis Healthcare Ltd."
+        },
+        {
+          "sym": "LUPIN",
+          "name": "Lupin Ltd."
+        },
+        {
+          "sym": "WOCKPHARMA",
+          "name": "Wockhardt Ltd."
+        },
+        {
+          "sym": "KIMS",
+          "name": "Krishna Institute of Medical Sciences Ltd."
+        },
+        {
+          "sym": "TORNTPHARM",
+          "name": "Torrent Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "MANKIND",
+          "name": "Mankind Pharma Ltd."
+        },
+        {
+          "sym": "NATCOPHARM",
+          "name": "NATCO Pharma Ltd."
+        },
+        {
+          "sym": "LAURUSLABS",
+          "name": "Laurus Labs Ltd."
+        },
+        {
+          "sym": "ACUTAAS",
+          "name": "Acutaas Chemicals Ltd."
+        },
+        {
+          "sym": "AJANTPHARM",
+          "name": "Ajanta Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "GLAND",
+          "name": "Gland Pharma Ltd."
+        },
+        {
+          "sym": "GLAXO",
+          "name": "Glaxosmithkline Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "SAILIFE",
+          "name": "Sai Life Sciences Ltd."
+        },
+        {
+          "sym": "ONESOURCE",
+          "name": "Onesource Specialty Pharma Ltd."
+        },
+        {
+          "sym": "ALKEM",
+          "name": "Alkem Laboratories Ltd."
+        },
+        {
+          "sym": "ABBOTINDIA",
+          "name": "Abbott India Ltd."
+        },
+        {
+          "sym": "DIVISLAB",
+          "name": "Divi's Laboratories Ltd."
+        },
+        {
+          "sym": "CIPLA",
+          "name": "Cipla Ltd."
+        },
+        {
+          "sym": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories Ltd."
+        },
+        {
+          "sym": "BIOCON",
+          "name": "Biocon Ltd."
+        },
+        {
+          "sym": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries Ltd."
+        },
+        {
+          "sym": "EMCURE",
+          "name": "Emcure Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "GRANULES",
+          "name": "Granules India Ltd."
+        },
+        {
+          "sym": "MAXHEALTH",
+          "name": "Max Healthcare Institute Ltd."
+        },
+        {
+          "sym": "IPCALAB",
+          "name": "Ipca Laboratories Ltd."
+        },
+        {
+          "sym": "COHANCE",
+          "name": "Cohance Lifesciences Ltd."
+        },
+        {
+          "sym": "NH",
+          "name": "Narayana Hrudayalaya Ltd."
+        },
+        {
+          "sym": "APOLLOHOSP",
+          "name": "Apollo Hospitals Enterprise Ltd."
+        },
+        {
+          "sym": "POLYMED",
+          "name": "Poly Medicure Ltd."
+        },
+        {
+          "sym": "AUROPHARMA",
+          "name": "Aurobindo Pharma Ltd."
+        },
+        {
+          "sym": "ASTERDM",
+          "name": "Aster DM Quality Care Ltd."
+        },
+        {
+          "sym": "PPLPHARMA",
+          "name": "Piramal Pharma Ltd."
+        },
+        {
+          "sym": "VIJAYA",
+          "name": "Vijaya Diagnostic Centre Ltd."
+        },
+        {
+          "sym": "MEDANTA",
+          "name": "Global Health Ltd."
+        },
+        {
+          "sym": "LALPATHLAB",
+          "name": "Dr. Lal Path Labs Ltd."
+        },
+        {
+          "sym": "ZYDUSLIFE",
+          "name": "Zydus Lifesciences Ltd."
+        }
+      ]
+    },
+    "Nifty Capital Markets": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyCapitalMarkets_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "ANGELONE",
+          "name": "Angel One Ltd."
+        },
+        {
+          "sym": "MCX",
+          "name": "Multi Commodity Exchange of India Ltd."
+        },
+        {
+          "sym": "360ONE",
+          "name": "360 ONE WAM Ltd."
+        },
+        {
+          "sym": "GROWW",
+          "name": "Billionbrains Garage Ventures Ltd."
+        },
+        {
+          "sym": "CDSL",
+          "name": "Central Depository Services (India) Ltd."
+        },
+        {
+          "sym": "UTIAMC",
+          "name": "UTI Asset Management Company Ltd."
+        },
+        {
+          "sym": "MOTILALOFS",
+          "name": "Motilal Oswal Financial Services Ltd."
+        },
+        {
+          "sym": "ICICIAMC",
+          "name": "ICICI Prudential Asset Management Company Ltd."
+        },
+        {
+          "sym": "ANANDRATHI",
+          "name": "Anand Rathi Wealth Ltd."
+        },
+        {
+          "sym": "IEX",
+          "name": "Indian Energy Exchange Ltd."
+        },
+        {
+          "sym": "NAM-INDIA",
+          "name": "Nippon Life India Asset Management Ltd."
+        },
+        {
+          "sym": "KFINTECH",
+          "name": "Kfin Technologies Ltd."
+        },
+        {
+          "sym": "HDFCAMC",
+          "name": "HDFC Asset Management Company Ltd."
+        },
+        {
+          "sym": "CAMS",
+          "name": "Computer Age Management Services Ltd."
+        },
+        {
+          "sym": "ABSLAMC",
+          "name": "Aditya Birla Sun Life AMC Ltd."
+        },
+        {
+          "sym": "NUVAMA",
+          "name": "Nuvama Wealth Management Ltd."
+        },
+        {
+          "sym": "BSE",
+          "name": "BSE Ltd."
+        }
+      ]
+    },
+    "Nifty Cement": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyCement_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "BIRLACORPN",
+          "name": "Birla Corporation Ltd."
+        },
+        {
+          "sym": "INDIACEM",
+          "name": "India Cements Ltd."
+        },
+        {
+          "sym": "JKCEMENT",
+          "name": "J.K. Cement Ltd."
+        },
+        {
+          "sym": "NUVOCO",
+          "name": "Nuvoco Vistas Corporation Ltd."
+        },
+        {
+          "sym": "RAMCOCEM",
+          "name": "The Ramco Cements Ltd."
+        },
+        {
+          "sym": "SHREECEM",
+          "name": "Shree Cement Ltd."
+        },
+        {
+          "sym": "ACC",
+          "name": "ACC Ltd."
+        },
+        {
+          "sym": "ULTRACEMCO",
+          "name": "UltraTech Cement Ltd."
+        },
+        {
+          "sym": "JSWCEMENT",
+          "name": "JSW Cement Ltd."
+        },
+        {
+          "sym": "AMBUJACEM",
+          "name": "Ambuja Cements Ltd."
+        },
+        {
+          "sym": "GRASIM",
+          "name": "Grasim Industries Ltd."
+        },
+        {
+          "sym": "DALBHARAT",
+          "name": "Dalmia Bharat Ltd."
+        }
+      ]
+    },
+    "Nifty Chemicals": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyChemicals_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "SOLARINDS",
+          "name": "Solar Industries India Ltd."
+        },
+        {
+          "sym": "NAVINFLUOR",
+          "name": "Navin Fluorine International Ltd."
+        },
+        {
+          "sym": "SRF",
+          "name": "SRF Ltd."
+        },
+        {
+          "sym": "JUBLINGREA",
+          "name": "Jubilant Ingrevia Ltd."
+        },
+        {
+          "sym": "ATUL",
+          "name": "Atul Ltd."
+        },
+        {
+          "sym": "DEEPAKNTR",
+          "name": "Deepak Nitrite Ltd."
+        },
+        {
+          "sym": "PIIND",
+          "name": "PI Industries Ltd."
+        },
+        {
+          "sym": "FLUOROCHEM",
+          "name": "Gujarat Fluorochemicals Ltd."
+        },
+        {
+          "sym": "COROMANDEL",
+          "name": "Coromandel International Ltd."
+        },
+        {
+          "sym": "CHAMBLFERT",
+          "name": "Chambal Fertilizers & Chemicals Ltd."
+        },
+        {
+          "sym": "PCBL",
+          "name": "PCBL Chemical Ltd."
+        },
+        {
+          "sym": "HSCL",
+          "name": "Himadri Speciality Chemical Ltd."
+        },
+        {
+          "sym": "SWANCORP",
+          "name": "Swan Corp Ltd."
+        },
+        {
+          "sym": "DEEPAKFERT",
+          "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd."
+        },
+        {
+          "sym": "SUMICHEM",
+          "name": "Sumitomo Chemical India Ltd."
+        },
+        {
+          "sym": "AARTIIND",
+          "name": "Aarti Industries Ltd."
+        },
+        {
+          "sym": "UPL",
+          "name": "UPL Ltd."
+        },
+        {
+          "sym": "LINDEINDIA",
+          "name": "Linde India Ltd."
+        },
+        {
+          "sym": "TATACHEM",
+          "name": "Tata Chemicals Ltd."
+        },
+        {
+          "sym": "PIDILITIND",
+          "name": "Pidilite Industries Ltd."
+        }
+      ]
+    },
+    "Nifty India Railways PSU": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyIndiaRailwaysPSU_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "BEML",
+          "name": "BEML Ltd."
+        },
+        {
+          "sym": "RVNL",
+          "name": "Rail Vikas Nigam Ltd."
+        },
+        {
+          "sym": "SAIL",
+          "name": "Steel Authority of India Ltd."
+        },
+        {
+          "sym": "BEL",
+          "name": "Bharat Electronics Ltd."
+        },
+        {
+          "sym": "IRCON",
+          "name": "IRCON International Ltd."
+        },
+        {
+          "sym": "RITES",
+          "name": "RITES Ltd."
+        },
+        {
+          "sym": "IRCTC",
+          "name": "Indian Railway Catering And Tourism Corporation Ltd."
+        },
+        {
+          "sym": "BHEL",
+          "name": "Bharat Heavy Electricals Ltd."
+        },
+        {
+          "sym": "ONGC",
+          "name": "Oil & Natural Gas Corporation Ltd."
+        },
+        {
+          "sym": "ITI",
+          "name": "ITI Ltd."
+        },
+        {
+          "sym": "BPCL",
+          "name": "Bharat Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "RAILTEL",
+          "name": "Railtel Corporation Of India Ltd."
+        },
+        {
+          "sym": "HINDPETRO",
+          "name": "Hindustan Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "IRFC",
+          "name": "Indian Railway Finance Corporation Ltd."
+        },
+        {
+          "sym": "CONCOR",
+          "name": "Container Corporation of India Ltd."
+        },
+        {
+          "sym": "NTPC",
+          "name": "NTPC Ltd."
+        },
+        {
+          "sym": "MRPL",
+          "name": "Mangalore Refinery & Petrochemicals Ltd."
+        }
+      ]
+    },
+    "Nifty India Tourism": {
+      "source": "https://www.niftyindices.com/IndexConstituent/ind_niftyIndiaTourism_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "EIHOTEL",
+          "name": "EIH Ltd."
+        },
+        {
+          "sym": "IRCTC",
+          "name": "Indian Railway Catering And Tourism Corporation Ltd."
+        },
+        {
+          "sym": "DEVYANI",
+          "name": "Devyani International Ltd."
+        },
+        {
+          "sym": "INDIGO",
+          "name": "InterGlobe Aviation Ltd."
+        },
+        {
+          "sym": "BLS",
+          "name": "BLS International Services Ltd."
+        },
+        {
+          "sym": "LEMONTREE",
+          "name": "Lemon Tree Hotels Ltd."
+        },
+        {
+          "sym": "INDHOTEL",
+          "name": "Indian Hotels Co. Ltd."
+        },
+        {
+          "sym": "TBOTEK",
+          "name": "TBO Tek Ltd."
+        },
+        {
+          "sym": "JUBLFOOD",
+          "name": "Jubilant Foodworks Ltd."
+        },
+        {
+          "sym": "ITCHOTELS",
+          "name": "ITC Hotels Ltd."
+        },
+        {
+          "sym": "GMRAIRPORT",
+          "name": "GMR Airports Ltd."
+        }
+      ]
+    },
+    "Nifty Private Bank": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_nifty_privatebanklist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "FEDERALBNK",
+          "name": "Federal Bank Ltd."
+        },
+        {
+          "sym": "YESBANK",
+          "name": "Yes Bank Ltd."
+        },
+        {
+          "sym": "RBLBANK",
+          "name": "RBL Bank Ltd."
+        },
+        {
+          "sym": "IDFCFIRSTB",
+          "name": "IDFC First Bank Ltd."
+        },
+        {
+          "sym": "HDFCBANK",
+          "name": "HDFC Bank Ltd."
+        },
+        {
+          "sym": "INDUSINDBK",
+          "name": "IndusInd Bank Ltd."
+        },
+        {
+          "sym": "ICICIBANK",
+          "name": "ICICI Bank Ltd."
+        },
+        {
+          "sym": "BANDHANBNK",
+          "name": "Bandhan Bank Ltd."
+        },
+        {
+          "sym": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank Ltd."
+        },
+        {
+          "sym": "AXISBANK",
+          "name": "Axis Bank Ltd."
+        }
+      ]
+    },
+    "Nifty Auto": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyautolist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "BHARATFORG",
+          "name": "Bharat Forge Ltd."
+        },
+        {
+          "sym": "TIINDIA",
+          "name": "Tube Investments of India Ltd."
+        },
+        {
+          "sym": "BOSCHLTD",
+          "name": "Bosch Ltd."
+        },
+        {
+          "sym": "SONACOMS",
+          "name": "Sona BLW Precision Forgings Ltd."
+        },
+        {
+          "sym": "TVSMOTOR",
+          "name": "TVS Motor Company Ltd."
+        },
+        {
+          "sym": "M&M",
+          "name": "Mahindra & Mahindra Ltd."
+        },
+        {
+          "sym": "HEROMOTOCO",
+          "name": "Hero MotoCorp Ltd."
+        },
+        {
+          "sym": "TMPV",
+          "name": "Tata Motors Passenger Vehicles Ltd."
+        },
+        {
+          "sym": "MARUTI",
+          "name": "Maruti Suzuki India Ltd."
+        },
+        {
+          "sym": "MOTHERSON",
+          "name": "Samvardhana Motherson International Ltd."
+        },
+        {
+          "sym": "EICHERMOT",
+          "name": "Eicher Motors Ltd."
+        },
+        {
+          "sym": "UNOMINDA",
+          "name": "UNO Minda Ltd."
+        },
+        {
+          "sym": "ASHOKLEY",
+          "name": "Ashok Leyland Ltd."
+        },
+        {
+          "sym": "BAJAJ-AUTO",
+          "name": "Bajaj Auto Ltd."
+        },
+        {
+          "sym": "HYUNDAI",
+          "name": "Hyundai Motor India Ltd."
+        }
+      ]
+    },
+    "Nifty Bank": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftybanklist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "FEDERALBNK",
+          "name": "Federal Bank Ltd."
+        },
+        {
+          "sym": "YESBANK",
+          "name": "Yes Bank Ltd."
+        },
+        {
+          "sym": "UNIONBANK",
+          "name": "Union Bank of India"
+        },
+        {
+          "sym": "AUBANK",
+          "name": "AU Small Finance Bank Ltd."
+        },
+        {
+          "sym": "BANKBARODA",
+          "name": "Bank of Baroda"
+        },
+        {
+          "sym": "IDFCFIRSTB",
+          "name": "IDFC First Bank Ltd."
+        },
+        {
+          "sym": "HDFCBANK",
+          "name": "HDFC Bank Ltd."
+        },
+        {
+          "sym": "PNB",
+          "name": "Punjab National Bank"
+        },
+        {
+          "sym": "INDUSINDBK",
+          "name": "IndusInd Bank Ltd."
+        },
+        {
+          "sym": "CANBK",
+          "name": "Canara Bank"
+        },
+        {
+          "sym": "ICICIBANK",
+          "name": "ICICI Bank Ltd."
+        },
+        {
+          "sym": "SBIN",
+          "name": "State Bank of India"
+        },
+        {
+          "sym": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank Ltd."
+        },
+        {
+          "sym": "AXISBANK",
+          "name": "Axis Bank Ltd."
+        }
+      ]
+    },
+    "Nifty Commodities": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftycommoditieslist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "VAML",
+          "name": "Vedanta Aluminium Metal Ltd."
+        },
+        {
+          "sym": "VEDL",
+          "name": "Vedanta Ltd."
+        },
+        {
+          "sym": "JINDALSTEL",
+          "name": "Jindal Steel Ltd."
+        },
+        {
+          "sym": "APLAPOLLO",
+          "name": "APL Apollo Tubes Ltd."
+        },
+        {
+          "sym": "SRF",
+          "name": "SRF Ltd."
+        },
+        {
+          "sym": "OIL",
+          "name": "Oil India Ltd."
+        },
+        {
+          "sym": "JSWSTEEL",
+          "name": "JSW Steel Ltd."
+        },
+        {
+          "sym": "NMDC",
+          "name": "NMDC Ltd."
+        },
+        {
+          "sym": "HINDALCO",
+          "name": "Hindalco Industries Ltd."
+        },
+        {
+          "sym": "ONGC",
+          "name": "Oil & Natural Gas Corporation Ltd."
+        },
+        {
+          "sym": "BPCL",
+          "name": "Bharat Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "TATASTEEL",
+          "name": "Tata Steel Ltd."
+        },
+        {
+          "sym": "HINDPETRO",
+          "name": "Hindustan Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "TORNTPOWER",
+          "name": "Torrent Power Ltd."
+        },
+        {
+          "sym": "COALINDIA",
+          "name": "Coal India Ltd."
+        },
+        {
+          "sym": "JSWENERGY",
+          "name": "JSW Energy Ltd."
+        },
+        {
+          "sym": "UPL",
+          "name": "UPL Ltd."
+        },
+        {
+          "sym": "IOC",
+          "name": "Indian Oil Corporation Ltd."
+        },
+        {
+          "sym": "NTPC",
+          "name": "NTPC Ltd."
+        },
+        {
+          "sym": "NHPC",
+          "name": "NHPC Ltd."
+        },
+        {
+          "sym": "PIDILITIND",
+          "name": "Pidilite Industries Ltd."
+        },
+        {
+          "sym": "SHREECEM",
+          "name": "Shree Cement Ltd."
+        },
+        {
+          "sym": "RELIANCE",
+          "name": "Reliance Industries Ltd."
+        },
+        {
+          "sym": "TATAPOWER",
+          "name": "Tata Power Co. Ltd."
+        },
+        {
+          "sym": "ULTRACEMCO",
+          "name": "UltraTech Cement Ltd."
+        },
+        {
+          "sym": "AMBUJACEM",
+          "name": "Ambuja Cements Ltd."
+        },
+        {
+          "sym": "ADANIPOWER",
+          "name": "Adani Power Ltd."
+        },
+        {
+          "sym": "ADANIGREEN",
+          "name": "Adani Green Energy Ltd."
+        },
+        {
+          "sym": "GRASIM",
+          "name": "Grasim Industries Ltd."
+        },
+        {
+          "sym": "ADANIENSOL",
+          "name": "Adani Energy Solutions Ltd."
+        }
+      ]
+    },
+    "Nifty Consumer Durables": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyconsumerdurableslist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "DIXON",
+          "name": "Dixon Technologies (India) Ltd."
+        },
+        {
+          "sym": "KALYANKJIL",
+          "name": "Kalyan Jewellers India Ltd."
+        },
+        {
+          "sym": "TITAN",
+          "name": "Titan Company Ltd."
+        },
+        {
+          "sym": "LGEINDIA",
+          "name": "LG Electronics India Ltd."
+        },
+        {
+          "sym": "PGEL",
+          "name": "PG Electroplast Ltd."
+        },
+        {
+          "sym": "THANGAMAYL",
+          "name": "Thangamayil Jewellery Ltd."
+        },
+        {
+          "sym": "WHIRLPOOL",
+          "name": "Whirlpool of India Ltd."
+        },
+        {
+          "sym": "AMBER",
+          "name": "Amber Enterprises India Ltd."
+        },
+        {
+          "sym": "BATAINDIA",
+          "name": "Bata India Ltd."
+        },
+        {
+          "sym": "KAJARIACER",
+          "name": "Kajaria Ceramics Ltd."
+        },
+        {
+          "sym": "CROMPTON",
+          "name": "Crompton Greaves Consumer Electricals Ltd."
+        },
+        {
+          "sym": "VOLTAS",
+          "name": "Voltas Ltd."
+        },
+        {
+          "sym": "BLUESTARCO",
+          "name": "Blue Star Ltd."
+        },
+        {
+          "sym": "HAVELLS",
+          "name": "Havells India Ltd."
+        }
+      ]
+    },
+    "Nifty Consumption": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyconsumptionlist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "DIXON",
+          "name": "Dixon Technologies (India) Ltd."
+        },
+        {
+          "sym": "TITAN",
+          "name": "Titan Company Ltd."
+        },
+        {
+          "sym": "FORTIS",
+          "name": "Fortis Healthcare Ltd."
+        },
+        {
+          "sym": "INDIGO",
+          "name": "InterGlobe Aviation Ltd."
+        },
+        {
+          "sym": "TRENT",
+          "name": "Trent Ltd."
+        },
+        {
+          "sym": "TORNTPHARM",
+          "name": "Torrent Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "DMART",
+          "name": "Avenue Supermarts Ltd."
+        },
+        {
+          "sym": "INDHOTEL",
+          "name": "Indian Hotels Co. Ltd."
+        },
+        {
+          "sym": "NESTLEIND",
+          "name": "Nestle India Ltd."
+        },
+        {
+          "sym": "DLF",
+          "name": "DLF Ltd."
+        },
+        {
+          "sym": "ASIANPAINT",
+          "name": "Asian Paints Ltd."
+        },
+        {
+          "sym": "TVSMOTOR",
+          "name": "TVS Motor Company Ltd."
+        },
+        {
+          "sym": "HINDUNILVR",
+          "name": "Hindustan Unilever Ltd."
+        },
+        {
+          "sym": "ITC",
+          "name": "ITC Ltd."
+        },
+        {
+          "sym": "TATACONSUM",
+          "name": "Tata Consumer Products Ltd."
+        },
+        {
+          "sym": "VBL",
+          "name": "Varun Beverages Ltd."
+        },
+        {
+          "sym": "UNITDSPR",
+          "name": "United Spirits Ltd."
+        },
+        {
+          "sym": "MAXHEALTH",
+          "name": "Max Healthcare Institute Ltd."
+        },
+        {
+          "sym": "APOLLOHOSP",
+          "name": "Apollo Hospitals Enterprise Ltd."
+        },
+        {
+          "sym": "TATAPOWER",
+          "name": "Tata Power Co. Ltd."
+        },
+        {
+          "sym": "M&M",
+          "name": "Mahindra & Mahindra Ltd."
+        },
+        {
+          "sym": "ETERNAL",
+          "name": "Eternal Ltd."
+        },
+        {
+          "sym": "HEROMOTOCO",
+          "name": "Hero MotoCorp Ltd."
+        },
+        {
+          "sym": "BHARTIARTL",
+          "name": "Bharti Airtel Ltd."
+        },
+        {
+          "sym": "MARUTI",
+          "name": "Maruti Suzuki India Ltd."
+        },
+        {
+          "sym": "NAUKRI",
+          "name": "Info Edge (India) Ltd."
+        },
+        {
+          "sym": "EICHERMOT",
+          "name": "Eicher Motors Ltd."
+        },
+        {
+          "sym": "BRITANNIA",
+          "name": "Britannia Industries Ltd."
+        },
+        {
+          "sym": "GODREJCP",
+          "name": "Godrej Consumer Products Ltd."
+        },
+        {
+          "sym": "BAJAJ-AUTO",
+          "name": "Bajaj Auto Ltd."
+        }
+      ]
+    },
+    "Nifty CPSE": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftycpselist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "NLCINDIA",
+          "name": "NLC India Ltd."
+        },
+        {
+          "sym": "COCHINSHIP",
+          "name": "Cochin Shipyard Ltd."
+        },
+        {
+          "sym": "BEL",
+          "name": "Bharat Electronics Ltd."
+        },
+        {
+          "sym": "OIL",
+          "name": "Oil India Ltd."
+        },
+        {
+          "sym": "ONGC",
+          "name": "Oil & Natural Gas Corporation Ltd."
+        },
+        {
+          "sym": "POWERGRID",
+          "name": "Power Grid Corporation of India Ltd."
+        },
+        {
+          "sym": "SJVN",
+          "name": "SJVN Ltd."
+        },
+        {
+          "sym": "NBCC",
+          "name": "NBCC (India) Ltd."
+        },
+        {
+          "sym": "COALINDIA",
+          "name": "Coal India Ltd."
+        },
+        {
+          "sym": "NTPC",
+          "name": "NTPC Ltd."
+        },
+        {
+          "sym": "NHPC",
+          "name": "NHPC Ltd."
+        }
+      ]
+    },
+    "Nifty Energy": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyenergylist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "AEGISLOG",
+          "name": "Aegis Logistics Ltd."
+        },
+        {
+          "sym": "NLCINDIA",
+          "name": "NLC India Ltd."
+        },
+        {
+          "sym": "POWERINDIA",
+          "name": "Hitachi Energy India Ltd."
+        },
+        {
+          "sym": "GVT&D",
+          "name": "GE Vernova T&D India Ltd."
+        },
+        {
+          "sym": "THERMAX",
+          "name": "Thermax Ltd."
+        },
+        {
+          "sym": "OIL",
+          "name": "Oil India Ltd."
+        },
+        {
+          "sym": "ENRIN",
+          "name": "Siemens Energy India Ltd."
+        },
+        {
+          "sym": "ABB",
+          "name": "ABB India Ltd."
+        },
+        {
+          "sym": "CGPOWER",
+          "name": "CG Power and Industrial Solutions Ltd."
+        },
+        {
+          "sym": "CESC",
+          "name": "CESC Ltd."
+        },
+        {
+          "sym": "BHEL",
+          "name": "Bharat Heavy Electricals Ltd."
+        },
+        {
+          "sym": "INOXWIND",
+          "name": "Inox Wind Ltd."
+        },
+        {
+          "sym": "ONGC",
+          "name": "Oil & Natural Gas Corporation Ltd."
+        },
+        {
+          "sym": "JPPOWER",
+          "name": "Jaiprakash Power Ventures Ltd."
+        },
+        {
+          "sym": "MGL",
+          "name": "Mahanagar Gas Ltd."
+        },
+        {
+          "sym": "SIEMENS",
+          "name": "Siemens Ltd."
+        },
+        {
+          "sym": "POWERGRID",
+          "name": "Power Grid Corporation of India Ltd."
+        },
+        {
+          "sym": "BPCL",
+          "name": "Bharat Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "SUZLON",
+          "name": "Suzlon Energy Ltd."
+        },
+        {
+          "sym": "TDPOWERSYS",
+          "name": "TD Power Systems Ltd."
+        },
+        {
+          "sym": "HINDPETRO",
+          "name": "Hindustan Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "TORNTPOWER",
+          "name": "Torrent Power Ltd."
+        },
+        {
+          "sym": "ATGL",
+          "name": "Adani Total Gas Ltd."
+        },
+        {
+          "sym": "COALINDIA",
+          "name": "Coal India Ltd."
+        },
+        {
+          "sym": "JSWENERGY",
+          "name": "JSW Energy Ltd."
+        },
+        {
+          "sym": "RPOWER",
+          "name": "Reliance Power Ltd."
+        },
+        {
+          "sym": "IOC",
+          "name": "Indian Oil Corporation Ltd."
+        },
+        {
+          "sym": "NTPC",
+          "name": "NTPC Ltd."
+        },
+        {
+          "sym": "CASTROLIND",
+          "name": "Castrol India Ltd."
+        },
+        {
+          "sym": "NTPCGREEN",
+          "name": "NTPC Green Energy Ltd."
+        },
+        {
+          "sym": "NHPC",
+          "name": "NHPC Ltd."
+        },
+        {
+          "sym": "IGL",
+          "name": "Indraprastha Gas Ltd."
+        },
+        {
+          "sym": "RELIANCE",
+          "name": "Reliance Industries Ltd."
+        },
+        {
+          "sym": "NAVA",
+          "name": "Nava Ltd."
+        },
+        {
+          "sym": "TATAPOWER",
+          "name": "Tata Power Co. Ltd."
+        },
+        {
+          "sym": "PETRONET",
+          "name": "Petronet LNG Ltd."
+        },
+        {
+          "sym": "ADANIPOWER",
+          "name": "Adani Power Ltd."
+        },
+        {
+          "sym": "ADANIGREEN",
+          "name": "Adani Green Energy Ltd."
+        },
+        {
+          "sym": "GAIL",
+          "name": "GAIL (India) Ltd."
+        },
+        {
+          "sym": "ADANIENSOL",
+          "name": "Adani Energy Solutions Ltd."
+        }
+      ]
+    },
+    "Nifty Financial Services": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyfinancelist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "MUTHOOTFIN",
+          "name": "Muthoot Finance Ltd."
+        },
+        {
+          "sym": "SBILIFE",
+          "name": "SBI Life Insurance Company Ltd."
+        },
+        {
+          "sym": "ICICIGI",
+          "name": "ICICI Lombard General Insurance Company Ltd."
+        },
+        {
+          "sym": "LICHSGFIN",
+          "name": "LIC Housing Finance Ltd."
+        },
+        {
+          "sym": "HDFCBANK",
+          "name": "HDFC Bank Ltd."
+        },
+        {
+          "sym": "RECLTD",
+          "name": "REC Ltd."
+        },
+        {
+          "sym": "HDFCLIFE",
+          "name": "HDFC Life Insurance Company Ltd."
+        },
+        {
+          "sym": "PFC",
+          "name": "Power Finance Corporation Ltd."
+        },
+        {
+          "sym": "ICICIBANK",
+          "name": "ICICI Bank Ltd."
+        },
+        {
+          "sym": "SBIN",
+          "name": "State Bank of India"
+        },
+        {
+          "sym": "BSE",
+          "name": "BSE Ltd."
+        },
+        {
+          "sym": "BAJFINANCE",
+          "name": "Bajaj Finance Ltd."
+        },
+        {
+          "sym": "JIOFIN",
+          "name": "Jio Financial Services Ltd."
+        },
+        {
+          "sym": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank Ltd."
+        },
+        {
+          "sym": "BAJAJFINSV",
+          "name": "Bajaj Finserv Ltd."
+        },
+        {
+          "sym": "MFSL",
+          "name": "Max Financial Services Ltd."
+        },
+        {
+          "sym": "AXISBANK",
+          "name": "Axis Bank Ltd."
+        },
+        {
+          "sym": "CHOLAFIN",
+          "name": "Cholamandalam Investment and Finance Company Ltd."
+        },
+        {
+          "sym": "SBICARD",
+          "name": "SBI Cards and Payment Services Ltd."
+        },
+        {
+          "sym": "SHRIRAMFIN",
+          "name": "Shriram Finance Ltd."
+        }
+      ]
+    },
+    "Nifty FMCG": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyfmcglist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "GODFRYPHLP",
+          "name": "Godfrey Phillips India Ltd."
+        },
+        {
+          "sym": "UBL",
+          "name": "United Breweries Ltd."
+        },
+        {
+          "sym": "NESTLEIND",
+          "name": "Nestle India Ltd."
+        },
+        {
+          "sym": "RADICO",
+          "name": "Radico Khaitan Ltd"
+        },
+        {
+          "sym": "HINDUNILVR",
+          "name": "Hindustan Unilever Ltd."
+        },
+        {
+          "sym": "ITC",
+          "name": "ITC Ltd."
+        },
+        {
+          "sym": "TATACONSUM",
+          "name": "Tata Consumer Products Ltd."
+        },
+        {
+          "sym": "VBL",
+          "name": "Varun Beverages Ltd."
+        },
+        {
+          "sym": "UNITDSPR",
+          "name": "United Spirits Ltd."
+        },
+        {
+          "sym": "PATANJALI",
+          "name": "Patanjali Foods Ltd."
+        },
+        {
+          "sym": "DABUR",
+          "name": "Dabur India Ltd."
+        },
+        {
+          "sym": "COLPAL",
+          "name": "Colgate Palmolive (India) Ltd."
+        },
+        {
+          "sym": "MARICO",
+          "name": "Marico Ltd."
+        },
+        {
+          "sym": "BRITANNIA",
+          "name": "Britannia Industries Ltd."
+        },
+        {
+          "sym": "GODREJCP",
+          "name": "Godrej Consumer Products Ltd."
+        }
+      ]
+    },
+    "Nifty Healthcare": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyhealthcarelist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "GLENMARK",
+          "name": "Glenmark Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "FORTIS",
+          "name": "Fortis Healthcare Ltd."
+        },
+        {
+          "sym": "LUPIN",
+          "name": "Lupin Ltd."
+        },
+        {
+          "sym": "KIMS",
+          "name": "Krishna Institute of Medical Sciences Ltd."
+        },
+        {
+          "sym": "TORNTPHARM",
+          "name": "Torrent Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "MANKIND",
+          "name": "Mankind Pharma Ltd."
+        },
+        {
+          "sym": "LAURUSLABS",
+          "name": "Laurus Labs Ltd."
+        },
+        {
+          "sym": "GLAND",
+          "name": "Gland Pharma Ltd."
+        },
+        {
+          "sym": "ALKEM",
+          "name": "Alkem Laboratories Ltd."
+        },
+        {
+          "sym": "ABBOTINDIA",
+          "name": "Abbott India Ltd."
+        },
+        {
+          "sym": "DIVISLAB",
+          "name": "Divi's Laboratories Ltd."
+        },
+        {
+          "sym": "CIPLA",
+          "name": "Cipla Ltd."
+        },
+        {
+          "sym": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories Ltd."
+        },
+        {
+          "sym": "BIOCON",
+          "name": "Biocon Ltd."
+        },
+        {
+          "sym": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries Ltd."
+        },
+        {
+          "sym": "MAXHEALTH",
+          "name": "Max Healthcare Institute Ltd."
+        },
+        {
+          "sym": "IPCALAB",
+          "name": "Ipca Laboratories Ltd."
+        },
+        {
+          "sym": "APOLLOHOSP",
+          "name": "Apollo Hospitals Enterprise Ltd."
+        },
+        {
+          "sym": "AUROPHARMA",
+          "name": "Aurobindo Pharma Ltd."
+        },
+        {
+          "sym": "ZYDUSLIFE",
+          "name": "Zydus Lifesciences Ltd."
+        }
+      ]
+    },
+    "Nifty India Defence": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyindiadefence_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "BEML",
+          "name": "BEML Ltd."
+        },
+        {
+          "sym": "SOLARINDS",
+          "name": "Solar Industries India Ltd."
+        },
+        {
+          "sym": "AXISCADES",
+          "name": "AXISCADES Technologies Ltd."
+        },
+        {
+          "sym": "UNIMECH",
+          "name": "Unimech Aerospace and Manufacturing Ltd."
+        },
+        {
+          "sym": "PARAS",
+          "name": "Paras Defence and Space Technologies Ltd."
+        },
+        {
+          "sym": "DYNAMATECH",
+          "name": "Dynamatic Technologies Ltd."
+        },
+        {
+          "sym": "GRSE",
+          "name": "Garden Reach Shipbuilders & Engineers Ltd."
+        },
+        {
+          "sym": "DATAPATTNS",
+          "name": "Data Patterns (India) Ltd."
+        },
+        {
+          "sym": "CENTUM",
+          "name": "Centum Electronics Ltd."
+        },
+        {
+          "sym": "BDL",
+          "name": "Bharat Dynamics Ltd."
+        },
+        {
+          "sym": "MAZDOCK",
+          "name": "Mazagoan Dock Shipbuilders Ltd."
+        },
+        {
+          "sym": "HAL",
+          "name": "Hindustan Aeronautics Ltd."
+        },
+        {
+          "sym": "ASTRAMICRO",
+          "name": "Astra Microwave Products Ltd."
+        },
+        {
+          "sym": "MTARTECH",
+          "name": "MTAR Technologies Ltd."
+        },
+        {
+          "sym": "MIDHANI",
+          "name": "Mishra Dhatu Nigam Ltd."
+        },
+        {
+          "sym": "COCHINSHIP",
+          "name": "Cochin Shipyard Ltd."
+        },
+        {
+          "sym": "BEL",
+          "name": "Bharat Electronics Ltd."
+        },
+        {
+          "sym": "APOLLO",
+          "name": "Apollo Micro Systems Ltd."
+        },
+        {
+          "sym": "BHARATFORG",
+          "name": "Bharat Forge Ltd."
+        },
+        {
+          "sym": "ZENTEC",
+          "name": "Zen Technologies Ltd."
+        },
+        {
+          "sym": "SIGMAADV",
+          "name": "SIGMA ADVANCED SYSTEMS LTD."
+        },
+        {
+          "sym": "AEQUS",
+          "name": "Aequs Ltd."
+        }
+      ]
+    },
+    "Nifty IT": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyitlist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "COFORGE",
+          "name": "Coforge Ltd."
+        },
+        {
+          "sym": "PERSISTENT",
+          "name": "Persistent Systems Ltd."
+        },
+        {
+          "sym": "OFSS",
+          "name": "Oracle Financial Services Software Ltd."
+        },
+        {
+          "sym": "LTM",
+          "name": "LTM Ltd."
+        },
+        {
+          "sym": "TECHM",
+          "name": "Tech Mahindra Ltd."
+        },
+        {
+          "sym": "WIPRO",
+          "name": "Wipro Ltd."
+        },
+        {
+          "sym": "TCS",
+          "name": "Tata Consultancy Services Ltd."
+        },
+        {
+          "sym": "INFY",
+          "name": "Infosys Ltd."
+        },
+        {
+          "sym": "MPHASIS",
+          "name": "MphasiS Ltd."
+        },
+        {
+          "sym": "HCLTECH",
+          "name": "HCL Technologies Ltd."
+        }
+      ]
+    },
+    "Nifty Media": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymedialist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "PVRINOX",
+          "name": "PVR INOX Ltd."
+        },
+        {
+          "sym": "DBCORP",
+          "name": "D.B.Corp Ltd."
+        },
+        {
+          "sym": "MPSLTD",
+          "name": "MPS Ltd."
+        },
+        {
+          "sym": "ZEEL",
+          "name": "Zee Entertainment Enterprises Ltd."
+        },
+        {
+          "sym": "NETWORK18",
+          "name": "Network18 Media & Investments Ltd."
+        },
+        {
+          "sym": "PFOCUS",
+          "name": "Prime Focus Ltd."
+        },
+        {
+          "sym": "TIPSMUSIC",
+          "name": "Tips Music Ltd."
+        },
+        {
+          "sym": "SAREGAMA",
+          "name": "Saregama India Ltd"
+        },
+        {
+          "sym": "NAZARA",
+          "name": "Nazara Technologies Ltd."
+        },
+        {
+          "sym": "SUNTV",
+          "name": "Sun TV Network Ltd."
+        }
+      ]
+    },
+    "Nifty Metal": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymetallist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "VAML",
+          "name": "Vedanta Aluminium Metal Ltd."
+        },
+        {
+          "sym": "HINDZINC",
+          "name": "Hindustan Zinc Ltd."
+        },
+        {
+          "sym": "NATIONALUM",
+          "name": "National Aluminium Co. Ltd."
+        },
+        {
+          "sym": "VEDL",
+          "name": "Vedanta Ltd."
+        },
+        {
+          "sym": "JINDALSTEL",
+          "name": "Jindal Steel Ltd."
+        },
+        {
+          "sym": "APLAPOLLO",
+          "name": "APL Apollo Tubes Ltd."
+        },
+        {
+          "sym": "SAIL",
+          "name": "Steel Authority of India Ltd."
+        },
+        {
+          "sym": "HINDCOPPER",
+          "name": "Hindustan Copper Ltd."
+        },
+        {
+          "sym": "JSL",
+          "name": "Jindal Stainless Ltd."
+        },
+        {
+          "sym": "JSWSTEEL",
+          "name": "JSW Steel Ltd."
+        },
+        {
+          "sym": "NMDC",
+          "name": "NMDC Ltd."
+        },
+        {
+          "sym": "LLOYDSME",
+          "name": "Lloyds Metals And Energy Ltd."
+        },
+        {
+          "sym": "HINDALCO",
+          "name": "Hindalco Industries Ltd."
+        },
+        {
+          "sym": "TATASTEEL",
+          "name": "Tata Steel Ltd."
+        },
+        {
+          "sym": "ADANIENT",
+          "name": "Adani Enterprises Ltd."
+        }
+      ]
+    },
+    "Nifty MidSmall Financial Services": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymidsmallfinancailservice_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "ANGELONE",
+          "name": "Angel One Ltd."
+        },
+        {
+          "sym": "MANAPPURAM",
+          "name": "Manappuram Finance Ltd."
+        },
+        {
+          "sym": "MCX",
+          "name": "Multi Commodity Exchange of India Ltd."
+        },
+        {
+          "sym": "360ONE",
+          "name": "360 ONE WAM Ltd."
+        },
+        {
+          "sym": "POLICYBZR",
+          "name": "PB Fintech Ltd."
+        },
+        {
+          "sym": "BANKINDIA",
+          "name": "Bank of India"
+        },
+        {
+          "sym": "FEDERALBNK",
+          "name": "Federal Bank Ltd."
+        },
+        {
+          "sym": "CDSL",
+          "name": "Central Depository Services (India) Ltd."
+        },
+        {
+          "sym": "YESBANK",
+          "name": "Yes Bank Ltd."
+        },
+        {
+          "sym": "MOTILALOFS",
+          "name": "Motilal Oswal Financial Services Ltd."
+        },
+        {
+          "sym": "AUBANK",
+          "name": "AU Small Finance Bank Ltd."
+        },
+        {
+          "sym": "IDFCFIRSTB",
+          "name": "IDFC First Bank Ltd."
+        },
+        {
+          "sym": "ICICIGI",
+          "name": "ICICI Lombard General Insurance Company Ltd."
+        },
+        {
+          "sym": "ICICILIFE",
+          "name": "ICICI Life Insurance Ltd."
+        },
+        {
+          "sym": "IEX",
+          "name": "Indian Energy Exchange Ltd."
+        },
+        {
+          "sym": "LICHSGFIN",
+          "name": "LIC Housing Finance Ltd."
+        },
+        {
+          "sym": "NAM-INDIA",
+          "name": "Nippon Life India Asset Management Ltd."
+        },
+        {
+          "sym": "INDIANB",
+          "name": "Indian Bank"
+        },
+        {
+          "sym": "KFINTECH",
+          "name": "Kfin Technologies Ltd."
+        },
+        {
+          "sym": "RECLTD",
+          "name": "REC Ltd."
+        },
+        {
+          "sym": "ABCAPITAL",
+          "name": "Aditya Birla Capital Ltd."
+        },
+        {
+          "sym": "PNBHOUSING",
+          "name": "PNB Housing Finance Ltd."
+        },
+        {
+          "sym": "CAMS",
+          "name": "Computer Age Management Services Ltd."
+        },
+        {
+          "sym": "INDUSINDBK",
+          "name": "IndusInd Bank Ltd."
+        },
+        {
+          "sym": "LICI",
+          "name": "Life Insurance Corporation of India"
+        },
+        {
+          "sym": "PAYTM",
+          "name": "One 97 Communications Ltd."
+        },
+        {
+          "sym": "BANDHANBNK",
+          "name": "Bandhan Bank Ltd."
+        },
+        {
+          "sym": "MFSL",
+          "name": "Max Financial Services Ltd."
+        },
+        {
+          "sym": "LTF",
+          "name": "L&T Finance Ltd."
+        },
+        {
+          "sym": "SBICARD",
+          "name": "SBI Cards and Payment Services Ltd."
+        }
+      ]
+    },
+    "Nifty MidSmall Healthcare": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymidsmallhealthcare_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "GLENMARK",
+          "name": "Glenmark Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "NEULANDLAB",
+          "name": "Neuland Laboratories Ltd."
+        },
+        {
+          "sym": "ANTHEM",
+          "name": "Anthem Biosciences Ltd."
+        },
+        {
+          "sym": "SYNGENE",
+          "name": "Syngene International Ltd."
+        },
+        {
+          "sym": "FORTIS",
+          "name": "Fortis Healthcare Ltd."
+        },
+        {
+          "sym": "LUPIN",
+          "name": "Lupin Ltd."
+        },
+        {
+          "sym": "WOCKPHARMA",
+          "name": "Wockhardt Ltd."
+        },
+        {
+          "sym": "KIMS",
+          "name": "Krishna Institute of Medical Sciences Ltd."
+        },
+        {
+          "sym": "MANKIND",
+          "name": "Mankind Pharma Ltd."
+        },
+        {
+          "sym": "NATCOPHARM",
+          "name": "NATCO Pharma Ltd."
+        },
+        {
+          "sym": "LAURUSLABS",
+          "name": "Laurus Labs Ltd."
+        },
+        {
+          "sym": "ACUTAAS",
+          "name": "Acutaas Chemicals Ltd."
+        },
+        {
+          "sym": "AJANTPHARM",
+          "name": "Ajanta Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "GLAND",
+          "name": "Gland Pharma Ltd."
+        },
+        {
+          "sym": "GLAXO",
+          "name": "Glaxosmithkline Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "SAILIFE",
+          "name": "Sai Life Sciences Ltd."
+        },
+        {
+          "sym": "ONESOURCE",
+          "name": "Onesource Specialty Pharma Ltd."
+        },
+        {
+          "sym": "ALKEM",
+          "name": "Alkem Laboratories Ltd."
+        },
+        {
+          "sym": "ABBOTINDIA",
+          "name": "Abbott India Ltd."
+        },
+        {
+          "sym": "BIOCON",
+          "name": "Biocon Ltd."
+        },
+        {
+          "sym": "GRANULES",
+          "name": "Granules India Ltd."
+        },
+        {
+          "sym": "IPCALAB",
+          "name": "Ipca Laboratories Ltd."
+        },
+        {
+          "sym": "COHANCE",
+          "name": "Cohance Lifesciences Ltd."
+        },
+        {
+          "sym": "NH",
+          "name": "Narayana Hrudayalaya Ltd."
+        },
+        {
+          "sym": "POLYMED",
+          "name": "Poly Medicure Ltd."
+        },
+        {
+          "sym": "AUROPHARMA",
+          "name": "Aurobindo Pharma Ltd."
+        },
+        {
+          "sym": "ASTERDM",
+          "name": "Aster DM Quality Care Ltd."
+        },
+        {
+          "sym": "PPLPHARMA",
+          "name": "Piramal Pharma Ltd."
+        },
+        {
+          "sym": "MEDANTA",
+          "name": "Global Health Ltd."
+        },
+        {
+          "sym": "LALPATHLAB",
+          "name": "Dr. Lal Path Labs Ltd."
+        }
+      ]
+    },
+    "Nifty MidSmall IT & Telecom": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymidsmallitAndtelecom_list.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "HFCL",
+          "name": "HFCL Ltd."
+        },
+        {
+          "sym": "COFORGE",
+          "name": "Coforge Ltd."
+        },
+        {
+          "sym": "PERSISTENT",
+          "name": "Persistent Systems Ltd."
+        },
+        {
+          "sym": "NETWEB",
+          "name": "Netweb Technologies India Ltd."
+        },
+        {
+          "sym": "BHARTIHEXA",
+          "name": "Bharti Hexacom Ltd."
+        },
+        {
+          "sym": "INTELLECT",
+          "name": "Intellect Design Arena Ltd."
+        },
+        {
+          "sym": "AFFLE",
+          "name": "Affle 3i Ltd."
+        },
+        {
+          "sym": "IKS",
+          "name": "Inventurus Knowledge Solutions Ltd."
+        },
+        {
+          "sym": "TATATECH",
+          "name": "Tata Technologies Ltd."
+        },
+        {
+          "sym": "CYIENT",
+          "name": "Cyient Ltd."
+        },
+        {
+          "sym": "TATACOMM",
+          "name": "Tata Communications Ltd."
+        },
+        {
+          "sym": "TATAELXSI",
+          "name": "Tata Elxsi Ltd."
+        },
+        {
+          "sym": "SAGILITY",
+          "name": "Sagility Ltd."
+        },
+        {
+          "sym": "INDUSTOWER",
+          "name": "Indus Towers Ltd."
+        },
+        {
+          "sym": "KPITTECH",
+          "name": "KPIT Technologies Ltd."
+        },
+        {
+          "sym": "LTTS",
+          "name": "L&T Technology Services Ltd."
+        },
+        {
+          "sym": "OFSS",
+          "name": "Oracle Financial Services Software Ltd."
+        },
+        {
+          "sym": "HEXT",
+          "name": "Hexaware Technologies Ltd."
+        },
+        {
+          "sym": "MPHASIS",
+          "name": "MphasiS Ltd."
+        },
+        {
+          "sym": "ZENSARTECH",
+          "name": "Zensar Technolgies Ltd."
+        }
+      ]
+    },
+    "Nifty MNC": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymnclist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "VAML",
+          "name": "Vedanta Aluminium Metal Ltd."
+        },
+        {
+          "sym": "ESCORTS",
+          "name": "Escorts Kubota Ltd."
+        },
+        {
+          "sym": "VEDL",
+          "name": "Vedanta Ltd."
+        },
+        {
+          "sym": "POWERINDIA",
+          "name": "Hitachi Energy India Ltd."
+        },
+        {
+          "sym": "CUMMINSIND",
+          "name": "Cummins India Ltd."
+        },
+        {
+          "sym": "AWL",
+          "name": "AWL Agri Business Ltd."
+        },
+        {
+          "sym": "ENRIN",
+          "name": "Siemens Energy India Ltd."
+        },
+        {
+          "sym": "ABB",
+          "name": "ABB India Ltd."
+        },
+        {
+          "sym": "LGEINDIA",
+          "name": "LG Electronics India Ltd."
+        },
+        {
+          "sym": "BOSCHLTD",
+          "name": "Bosch Ltd."
+        },
+        {
+          "sym": "TIMKEN",
+          "name": "Timken India Ltd."
+        },
+        {
+          "sym": "SIEMENS",
+          "name": "Siemens Ltd."
+        },
+        {
+          "sym": "UBL",
+          "name": "United Breweries Ltd."
+        },
+        {
+          "sym": "CASTROLIND",
+          "name": "Castrol India Ltd."
+        },
+        {
+          "sym": "LINDEINDIA",
+          "name": "Linde India Ltd."
+        },
+        {
+          "sym": "NESTLEIND",
+          "name": "Nestle India Ltd."
+        },
+        {
+          "sym": "GLAND",
+          "name": "Gland Pharma Ltd."
+        },
+        {
+          "sym": "NAM-INDIA",
+          "name": "Nippon Life India Asset Management Ltd."
+        },
+        {
+          "sym": "OFSS",
+          "name": "Oracle Financial Services Software Ltd."
+        },
+        {
+          "sym": "ABBOTINDIA",
+          "name": "Abbott India Ltd."
+        },
+        {
+          "sym": "HINDUNILVR",
+          "name": "Hindustan Unilever Ltd."
+        },
+        {
+          "sym": "UNITDSPR",
+          "name": "United Spirits Ltd."
+        },
+        {
+          "sym": "SCHAEFFLER",
+          "name": "Schaeffler India Ltd."
+        },
+        {
+          "sym": "CRISIL",
+          "name": "CRISIL Ltd."
+        },
+        {
+          "sym": "AMBUJACEM",
+          "name": "Ambuja Cements Ltd."
+        },
+        {
+          "sym": "COLPAL",
+          "name": "Colgate Palmolive (India) Ltd."
+        },
+        {
+          "sym": "MARUTI",
+          "name": "Maruti Suzuki India Ltd."
+        },
+        {
+          "sym": "BRITANNIA",
+          "name": "Britannia Industries Ltd."
+        },
+        {
+          "sym": "ASHOKLEY",
+          "name": "Ashok Leyland Ltd."
+        },
+        {
+          "sym": "HYUNDAI",
+          "name": "Hyundai Motor India Ltd."
+        }
+      ]
+    },
+    "Nifty Oil & Gas": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyoilgaslist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "AEGISLOG",
+          "name": "Aegis Logistics Ltd."
+        },
+        {
+          "sym": "AEGISVOPAK",
+          "name": "Aegis Vopak Terminals Ltd."
+        },
+        {
+          "sym": "OIL",
+          "name": "Oil India Ltd."
+        },
+        {
+          "sym": "ONGC",
+          "name": "Oil & Natural Gas Corporation Ltd."
+        },
+        {
+          "sym": "MGL",
+          "name": "Mahanagar Gas Ltd."
+        },
+        {
+          "sym": "BPCL",
+          "name": "Bharat Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "HINDPETRO",
+          "name": "Hindustan Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "ATGL",
+          "name": "Adani Total Gas Ltd."
+        },
+        {
+          "sym": "IOC",
+          "name": "Indian Oil Corporation Ltd."
+        },
+        {
+          "sym": "CASTROLIND",
+          "name": "Castrol India Ltd."
+        },
+        {
+          "sym": "IGL",
+          "name": "Indraprastha Gas Ltd."
+        },
+        {
+          "sym": "RELIANCE",
+          "name": "Reliance Industries Ltd."
+        },
+        {
+          "sym": "PETRONET",
+          "name": "Petronet LNG Ltd."
+        },
+        {
+          "sym": "GAIL",
+          "name": "GAIL (India) Ltd."
+        },
+        {
+          "sym": "CHENNPETRO",
+          "name": "Chennai Petroleum Corporation Ltd."
+        }
+      ]
+    },
+    "Nifty Pharma": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftypharmalist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "GLENMARK",
+          "name": "Glenmark Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "LUPIN",
+          "name": "Lupin Ltd."
+        },
+        {
+          "sym": "WOCKPHARMA",
+          "name": "Wockhardt Ltd."
+        },
+        {
+          "sym": "TORNTPHARM",
+          "name": "Torrent Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "MANKIND",
+          "name": "Mankind Pharma Ltd."
+        },
+        {
+          "sym": "LAURUSLABS",
+          "name": "Laurus Labs Ltd."
+        },
+        {
+          "sym": "AJANTPHARM",
+          "name": "Ajanta Pharmaceuticals Ltd."
+        },
+        {
+          "sym": "GLAND",
+          "name": "Gland Pharma Ltd."
+        },
+        {
+          "sym": "SAILIFE",
+          "name": "Sai Life Sciences Ltd."
+        },
+        {
+          "sym": "ALKEM",
+          "name": "Alkem Laboratories Ltd."
+        },
+        {
+          "sym": "ABBOTINDIA",
+          "name": "Abbott India Ltd."
+        },
+        {
+          "sym": "DIVISLAB",
+          "name": "Divi's Laboratories Ltd."
+        },
+        {
+          "sym": "CIPLA",
+          "name": "Cipla Ltd."
+        },
+        {
+          "sym": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories Ltd."
+        },
+        {
+          "sym": "BIOCON",
+          "name": "Biocon Ltd."
+        },
+        {
+          "sym": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries Ltd."
+        },
+        {
+          "sym": "IPCALAB",
+          "name": "Ipca Laboratories Ltd."
+        },
+        {
+          "sym": "AUROPHARMA",
+          "name": "Aurobindo Pharma Ltd."
+        },
+        {
+          "sym": "PPLPHARMA",
+          "name": "Piramal Pharma Ltd."
+        },
+        {
+          "sym": "ZYDUSLIFE",
+          "name": "Zydus Lifesciences Ltd."
+        }
+      ]
+    },
+    "Nifty PSE": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftypselist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "HAL",
+          "name": "Hindustan Aeronautics Ltd."
+        },
+        {
+          "sym": "NATIONALUM",
+          "name": "National Aluminium Co. Ltd."
+        },
+        {
+          "sym": "SAIL",
+          "name": "Steel Authority of India Ltd."
+        },
+        {
+          "sym": "BEL",
+          "name": "Bharat Electronics Ltd."
+        },
+        {
+          "sym": "OIL",
+          "name": "Oil India Ltd."
+        },
+        {
+          "sym": "NMDC",
+          "name": "NMDC Ltd."
+        },
+        {
+          "sym": "BHEL",
+          "name": "Bharat Heavy Electricals Ltd."
+        },
+        {
+          "sym": "ONGC",
+          "name": "Oil & Natural Gas Corporation Ltd."
+        },
+        {
+          "sym": "POWERGRID",
+          "name": "Power Grid Corporation of India Ltd."
+        },
+        {
+          "sym": "BPCL",
+          "name": "Bharat Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "HINDPETRO",
+          "name": "Hindustan Petroleum Corporation Ltd."
+        },
+        {
+          "sym": "COALINDIA",
+          "name": "Coal India Ltd."
+        },
+        {
+          "sym": "IRFC",
+          "name": "Indian Railway Finance Corporation Ltd."
+        },
+        {
+          "sym": "CONCOR",
+          "name": "Container Corporation of India Ltd."
+        },
+        {
+          "sym": "IOC",
+          "name": "Indian Oil Corporation Ltd."
+        },
+        {
+          "sym": "NTPC",
+          "name": "NTPC Ltd."
+        },
+        {
+          "sym": "NHPC",
+          "name": "NHPC Ltd."
+        },
+        {
+          "sym": "RECLTD",
+          "name": "REC Ltd."
+        },
+        {
+          "sym": "PFC",
+          "name": "Power Finance Corporation Ltd."
+        },
+        {
+          "sym": "GAIL",
+          "name": "GAIL (India) Ltd."
+        }
+      ]
+    },
+    "Nifty PSU Bank": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftypsubanklist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "MAHABANK",
+          "name": "Bank of Maharashtra"
+        },
+        {
+          "sym": "BANKINDIA",
+          "name": "Bank of India"
+        },
+        {
+          "sym": "UNIONBANK",
+          "name": "Union Bank of India"
+        },
+        {
+          "sym": "PSB",
+          "name": "Punjab & Sind Bank"
+        },
+        {
+          "sym": "BANKBARODA",
+          "name": "Bank of Baroda"
+        },
+        {
+          "sym": "CENTRALBK",
+          "name": "Central Bank of India"
+        },
+        {
+          "sym": "IOB",
+          "name": "Indian Overseas Bank"
+        },
+        {
+          "sym": "INDIANB",
+          "name": "Indian Bank"
+        },
+        {
+          "sym": "UCOBANK",
+          "name": "UCO Bank"
+        },
+        {
+          "sym": "PNB",
+          "name": "Punjab National Bank"
+        },
+        {
+          "sym": "CANBK",
+          "name": "Canara Bank"
+        },
+        {
+          "sym": "SBIN",
+          "name": "State Bank of India"
+        }
+      ]
+    },
+    "Nifty Realty": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyrealtylist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "ANANTRAJ",
+          "name": "Anant Raj Ltd."
+        },
+        {
+          "sym": "SOBHA",
+          "name": "Sobha Ltd."
+        },
+        {
+          "sym": "DLF",
+          "name": "DLF Ltd."
+        },
+        {
+          "sym": "LODHA",
+          "name": "Lodha Developers Ltd."
+        },
+        {
+          "sym": "OBEROIRLTY",
+          "name": "Oberoi Realty Ltd."
+        },
+        {
+          "sym": "ABREL",
+          "name": "Aditya Birla Real Estate Ltd."
+        },
+        {
+          "sym": "BRIGADE",
+          "name": "Brigade Enterprises Ltd."
+        },
+        {
+          "sym": "PRESTIGE",
+          "name": "Prestige Estates Projects Ltd."
+        },
+        {
+          "sym": "PHOENIXLTD",
+          "name": "Phoenix Mills Ltd."
+        },
+        {
+          "sym": "GODREJPROP",
+          "name": "Godrej Properties Ltd."
+        }
+      ]
+    },
+    "Nifty Services Sector": {
+      "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyservicelist.csv",
+      "official": true,
+      "symbols": [
+        {
+          "sym": "FEDERALBNK",
+          "name": "Federal Bank Ltd."
+        },
+        {
+          "sym": "SBILIFE",
+          "name": "SBI Life Insurance Company Ltd."
+        },
+        {
+          "sym": "INDIGO",
+          "name": "InterGlobe Aviation Ltd."
+        },
+        {
+          "sym": "POWERGRID",
+          "name": "Power Grid Corporation of India Ltd."
+        },
+        {
+          "sym": "DMART",
+          "name": "Avenue Supermarts Ltd."
+        },
+        {
+          "sym": "NTPC",
+          "name": "NTPC Ltd."
+        },
+        {
+          "sym": "HDFCBANK",
+          "name": "HDFC Bank Ltd."
+        },
+        {
+          "sym": "INDUSINDBK",
+          "name": "IndusInd Bank Ltd."
+        },
+        {
+          "sym": "MAXHEALTH",
+          "name": "Max Healthcare Institute Ltd."
+        },
+        {
+          "sym": "HDFCLIFE",
+          "name": "HDFC Life Insurance Company Ltd."
+        },
+        {
+          "sym": "APOLLOHOSP",
+          "name": "Apollo Hospitals Enterprise Ltd."
+        },
+        {
+          "sym": "TATAPOWER",
+          "name": "Tata Power Co. Ltd."
+        },
+        {
+          "sym": "ICICIBANK",
+          "name": "ICICI Bank Ltd."
+        },
+        {
+          "sym": "SBIN",
+          "name": "State Bank of India"
+        },
+        {
+          "sym": "BSE",
+          "name": "BSE Ltd."
+        },
+        {
+          "sym": "ETERNAL",
+          "name": "Eternal Ltd."
+        },
+        {
+          "sym": "ADANIPOWER",
+          "name": "Adani Power Ltd."
+        },
+        {
+          "sym": "BAJFINANCE",
+          "name": "Bajaj Finance Ltd."
+        },
+        {
+          "sym": "ADANIPORTS",
+          "name": "Adani Ports and Special Economic Zone Ltd."
+        },
+        {
+          "sym": "BHARTIARTL",
+          "name": "Bharti Airtel Ltd."
+        },
+        {
+          "sym": "JIOFIN",
+          "name": "Jio Financial Services Ltd."
+        },
+        {
+          "sym": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank Ltd."
+        },
+        {
+          "sym": "BAJAJFINSV",
+          "name": "Bajaj Finserv Ltd."
+        },
+        {
+          "sym": "AXISBANK",
+          "name": "Axis Bank Ltd."
+        },
+        {
+          "sym": "TECHM",
+          "name": "Tech Mahindra Ltd."
+        },
+        {
+          "sym": "WIPRO",
+          "name": "Wipro Ltd."
+        },
+        {
+          "sym": "TCS",
+          "name": "Tata Consultancy Services Ltd."
+        },
+        {
+          "sym": "INFY",
+          "name": "Infosys Ltd."
+        },
+        {
+          "sym": "HCLTECH",
+          "name": "HCL Technologies Ltd."
+        },
+        {
+          "sym": "SHRIRAMFIN",
+          "name": "Shriram Finance Ltd."
+        }
+      ]
+    },
+    "Nifty Infrastructure": {
+      "source": "market-lab /api/sector?name=Infra (official CSV not found on nsearchives / niftyindices)",
+      "official": false,
+      "symbols": [
+        {
+          "sym": "ENGINERSIN",
+          "name": "Engineers India Limited"
+        },
+        {
+          "sym": "RVNL",
+          "name": "Rail Vikas Nigam Limited"
+        },
+        {
+          "sym": "IRCON",
+          "name": "Ircon International Limited"
+        },
+        {
+          "sym": "NCC",
+          "name": "NCC Limited"
+        },
+        {
+          "sym": "RITES",
+          "name": "RITES Limited"
+        },
+        {
+          "sym": "KPIL",
+          "name": "Kalpataru Projects International Limited"
+        },
+        {
+          "sym": "NBCC",
+          "name": "NBCC (India) Limited"
+        },
+        {
+          "sym": "IRB",
+          "name": "IRB Infrastructure Developers Limited"
+        },
+        {
+          "sym": "TECHNOE",
+          "name": "Techno Electric & Engineering Company Limited"
+        },
+        {
+          "sym": "LT",
+          "name": "Larsen & Toubro Limited"
+        },
+        {
+          "sym": "CEMPRO",
+          "name": "Cemindia Projects Limited"
+        },
+        {
+          "sym": "KEC",
+          "name": "KEC International Limited"
+        },
+        {
+          "sym": "AFCONS",
+          "name": "Afcons Infrastructure Limited"
+        }
+      ]
+    }
+  }
+}

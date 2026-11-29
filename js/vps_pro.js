@@ -347,3 +347,6 @@
 
 /* radar fix 17 Nov 2026: server-built sector rotation / macro / heat map data (js/cockpit_fresh.js). Read-only. */
 (function(){ try { if (document.querySelector('script[data-ckfresh]')) return; var s = document.createElement('script'); s.src = 'js/cockpit_fresh.js?v=20261117'; s.dataset.ckfresh = '1'; document.body.appendChild(s); } catch (e) {} })();
+
+/* 29 Nov 2026: Rotation map (bubble chart + official NSE sector stocks) inside the existing Sector rotation tab. Existing RRG / ranking unchanged. */
+(function () { try { if (document.querySelector('script[data-rotmap]')) return; var s = document.createElement('script'); s.src = 'js/sector_rotation_map.js?v=20261129'; s.dataset.rotmap = '1'; s.async = false; document.body.appendChild(s); } catch (e) { try { console.warn('Rotation map hook', e); } catch (e2) {} } })();
