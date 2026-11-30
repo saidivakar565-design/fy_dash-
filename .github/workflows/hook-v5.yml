@@ -1,0 +1,50 @@
+name: Attach v5 hook and classic.html
+
+# One-shot copy of the pre-v5 index to classic.html, then inject the v5 shell hook
+# into index.html. Stops after the hook is present so it cannot loop.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ui-v5]
+
+permissions:
+  contents: write
+
+jobs:
+  hook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ui-v5
+      - name: Copy classic and inject hook
+        run: |
+          python3 - << 'PY'
+          from pathlib import Path
+          idx = Path("index.html")
+          raw = idx.read_bytes()
+          hook = b"\n<link rel=\"stylesheet\" href=\"css/fy_v5.css?v=20261130v5\">\n<script src=\"js/fy_v5.js?v=20261130v5\" defer></script>\n"
+          classic = Path("classic.html")
+          # Only write the 7MB classic copy if it is missing or is the short stub
+          if (not classic.exists()) or classic.stat().st_size < 100000:
+              classic.write_bytes(raw)
+              print("wrote classic.html", len(raw))
+          if hook not in raw and b"fy_v5.js" not in raw:
+              i = raw.rfind(b"</body>")
+              if i < 0:
+                  raise SystemExit("index.html has no </body>")
+              idx.write_bytes(raw[:i] + hook + raw[i:])
+              print("hooked index.html")
+          else:
+              print("index already hooked")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add classic.html index.html
+          if git diff --staged --quiet; then
+            echo "No index/classic changes"
+          else
+            git commit -m "Keep pre-v5 index as classic.html and hook the v5 shell on index.html"
+            git push
+          fi

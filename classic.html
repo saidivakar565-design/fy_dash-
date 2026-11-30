@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Commodities Cockpit</title>
+</head>
+<body style="font-family:system-ui,sans-serif;background:#0a0f1a;color:#e8eef8;padding:24px">
+<p>Loading the classic (pre-v5) cockpit…</p>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  navigator.serviceWorker.register('sw.js').then(function (reg) {
+    function go(){ location.replace('classic.html?ok=1'); }
+    if (navigator.serviceWorker.controller) go();
+    else navigator.serviceWorker.addEventListener('controllerchange', go);
+    setTimeout(go, 2500);
+  }).catch(function(){
+    document.body.insertAdjacentHTML('beforeend', '<p>The classic app is also the pre-v5 commit on the <code>classic</code> branch, or restore <code>index.html</code> from git history. The live v5 app is <a href="./" style="color:#9ec5ff">here</a>.</p>');
+  });
+} else {
+  document.body.insertAdjacentHTML('beforeend', '<p>Open this site over HTTPS with a service worker to load the classic cockpit.</p>');
+}
+</script>
+</body>
+</html>
