@@ -202,3 +202,86 @@ html.fyv5 #proSheet .lv{
     right:14px;
   }
 }
+
+/* t573u: compact section hero + slimmer nav, bolder tables, taller correlation matrix. CSS only. */
+html.fyv5 .fy-top{padding:6px 16px 4px;gap:6px}
+html.fyv5 .fy-mark{width:26px;height:26px;border-radius:8px;font-size:9px}
+html.fyv5 .fy-brand h1{font-size:11px;letter-spacing:.1em}
+html.fyv5 .fy-pill{height:28px;padding:0 11px;font-size:12px}
+html.fyv5 .fy-badge,html.fyv5 .fy-link{height:26px;padding:0 9px;font-size:10.5px}
+html.fyv5 .fy-head{
+  display:flex;align-items:center;gap:10px;flex-wrap:nowrap;
+  height:36px;min-height:36px;max-height:36px;box-sizing:border-box;
+  padding:0 16px;overflow:hidden
+}
+html.fyv5 .fy-head h2{
+  margin:0;font-size:15px;font-weight:650;letter-spacing:-.02em;
+  line-height:36px;white-space:nowrap;flex:none
+}
+html.fyv5 .fy-head .crumb{
+  margin:0;font-size:12px;line-height:36px;color:var(--fy-ink2);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0
+}
+html.fyv5 .fy-body{padding:8px 16px 12px}
+
+/* Bolder, larger table data across all sections */
+html.fyv5 table{font-size:13.5px}
+html.fyv5 table td{
+  font-weight:650;font-size:13.5px;font-variant-numeric:tabular-nums;color:var(--fy-ink)
+}
+html.fyv5 table th{
+  font-weight:700;font-size:12.5px;color:#d5def0;letter-spacing:.01em
+}
+html.fyv5 table.fxmxt td,html.fyv5 table.drt td,
+html.fyv5 #ranktbl td,html.fyv5 #scrtbl td,html.fyv5 #lvtbl td,html.fyv5 #mcxtbl td,
+html.fyv5 #fxmxtbl td,html.fyv5 #fxdrtbl td{
+  font-weight:650;font-size:13.5px
+}
+html.fyv5 .up,html.fyv5 .bu{color:#3DDC97;font-weight:700}
+html.fyv5 .dn,html.fyv5 .be{color:#F07178;font-weight:700}
+
+/* Heat / correlation matrix: readable cells, sticky headers, more height */
+html.fyv5 .hmwrap,html.fyv5 #hmwrap{
+  max-height:calc(100vh - 190px)!important;
+  min-height:420px
+}
+html.fyv5 table.hm{font-size:13px}
+html.fyv5 table.hm td,html.fyv5 table.hmcorr td{
+  font-weight:700!important;font-size:13px!important;color:#f4f7fb!important;
+  min-width:44px;height:32px
+}
+html.fyv5 table.hm th,html.fyv5 table.hmcorr th{
+  font-size:12.5px!important;font-weight:700!important;color:#e8eef8!important
+}
+html.fyv5 table.hmcorr th.vh{height:108px;vertical-align:bottom}
+html.fyv5 table.hmcorr th.vh span{
+  font-size:12px;font-weight:650;color:#e8eef8;letter-spacing:.02em
+}
+html.fyv5 table.hm thead th,html.fyv5 table.hmcorr thead th{
+  position:sticky;top:0;z-index:3;background:#0e1524!important;
+  box-shadow:0 1px 0 #2a3348
+}
+html.fyv5 table.hm th.rl,html.fyv5 table.hmcorr th.rl{
+  position:sticky;left:0;z-index:4;background:#0e1524!important;
+  font-weight:700;font-size:13px;color:#e8eef8;min-width:100px;text-align:left
+}
+html.fyv5 table.hm thead th.rl,html.fyv5 table.hmcorr thead th.rl{
+  z-index:5;box-shadow:1px 1px 0 #2a3348
+}
+/* Near-zero cells stay muted; push mid/strong fills toward clearer red / blue-green.
+   Cell backgrounds are inline from the existing paint function, so contrast is lifted on the numbers. */
+html.fyv5 table.hm td[style*="background:#161b22"],
+html.fyv5 table.hmcorr td[style*="background:#161b22"]{color:#8b97b5!important;font-weight:600!important}
+
+@media (max-width:840px){
+  html.fyv5 .fy-top{padding:6px 10px 4px}
+  html.fyv5 .fy-head{padding:0 10px;height:36px;min-height:36px;max-height:36px}
+  html.fyv5 .fy-head h2{font-size:14px;line-height:36px}
+  html.fyv5 .fy-body{padding:6px 10px 8px}
+  html.fyv5 .hmwrap,html.fyv5 #hmwrap{
+    max-height:calc(100vh - 220px)!important;
+    min-height:260px
+  }
+  html.fyv5 table.hm td,html.fyv5 table.hmcorr td{min-width:38px;height:30px;font-size:12.5px!important}
+  html.fyv5 .fy-dock{margin:0 8px 8px;height:52px}
+}
