@@ -182,6 +182,11 @@ html.fyv5 #proSheet .lv{
     gap:12px!important;
     overflow-x:hidden!important;
   }
+  html.fyv5 #proSheet .pt{flex-wrap:wrap!important;overflow-x:hidden!important}
+  html.fyv5 #proSheet .pt button{flex:1 1 auto}
+  html.fyv5 #pv-sig{order:1}html.fyv5 #pv-wl{order:2}
+  html.fyv5 #pv-pnl{order:3}html.fyv5 #pv-size{order:4}html.fyv5 #pv-clk{order:5}
+  html.fyv5 #pv-bots{order:6}html.fyv5 #pv-scr{order:7}
   html.fyv5 #proSheet .pv{
     background:#0d1117;
     border:1px solid #21262d;
