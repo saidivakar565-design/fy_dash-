@@ -2,10 +2,28 @@
    Panels: Signals (SHN v3.4, both directions) · Watch · P&L · Size · Clock.  Phone: one panel per tab.  Laptop (>= 1100 px): all panels side by side.
    Live: its own read-only WebSocket to wss://srv2165780.hstgr.cloud/ws (Quote mode) subscribed to every symbol shown here.
    Needs the OpenAlgo API key saved on the Live feed tab (localStorage only). */
+/* t572u 30 Nov 2026: the MCX Pro sheet and PRO button are omitted from the UI (the owner asked to hide them).
+   Files are kept. Restore: localStorage.setItem('fy_mcx_pro','1') and refresh, or set window.__FY_MCX_PRO=true before this script.
+   Does not stop VPS signal services, SHN, livegate, or server-side screeners. */
+window.__FY_MCX_PRO_UI = false;
+try { if (window.__FY_MCX_PRO === true || localStorage.getItem('fy_mcx_pro') === '1') window.__FY_MCX_PRO_UI = true; } catch (e) {}
+
 (function () {
   'use strict';
   if (!window.VPSB) return;
   var V = window.VPSB, d = document;
+  if (!window.__FY_MCX_PRO_UI) {
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+    function liveTabNotes() {
+      var box = d.getElementById('fypanel'); if (!box || d.getElementById('vpsWarn')) return;
+      var w = d.createElement('div'); w.id = 'vpsWarn'; w.className = 'vps-warn';
+      w.innerHTML = '<b>Fyers direct is switched off.</b> Your Fyers API app allows one login at a time; logging in from this phone would log out the cloud OpenAlgo server (and Market Radar). All prices, candles and SHN signals now come from <b>' + esc(V.base.replace('https://', '')) + '</b> — do your one daily Fyers login there.' +
+        (V.notes.length ? '<div style="margin-top:6px;font-size:12px">' + V.notes.map(esc).join('<br>') + '</div>' : '');
+      box.appendChild(w);
+    }
+    if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', liveTabNotes); else liveTabNotes();
+    return;
+  }
   var WL_DEF = ['CRUDEOIL', 'CRUDEOILM', 'NATURALGAS', 'NATGASMINI', 'GOLD', 'GOLDM', 'SILVER', 'SILVERM', 'SILVERMIC', 'SILVER100', 'COPPER', 'ZINC', 'ZINCMINI', 'LEAD', 'LEADMINI', 'ALUMINIUM', 'ALUMINI', 'NICKEL', 'MCXBULLDEX'];
   var ROLL_DAYS = 3, PANELS = [['sig', 'Signals'], ['wl', 'Watch'], ['pnl', 'P&L'], ['size', 'Size'], ['clk', 'Clock']];
   var S = { tab: localStorage.getItem('pro_tab') || 'sig', open: false, con: null, conAt: 0, shn: null, shnAt: 0, shnErr: '', q: {}, qAt: 0, qErr: '', pb: null, pbAt: 0, pbErr: '',
@@ -340,9 +358,9 @@
 })();
 /* proposed-cleanup-20261116: load the cleanup layer (external file, allowed by script-src 'self') */
 (function () { try { if (document.querySelector('script[data-ck]')) return; var s = document.createElement('script'); s.src = 'js/cleanup_v1.js?v=20261116'; s.dataset.ck = '1'; s.async = false; document.body.appendChild(s); } catch (e) {} })();
-(function () { try { if (document.querySelector('script[data-bots]')) return; var s = document.createElement('script'); s.src = 'js/bots_panel.js?v=20261116'; s.dataset.bots = '1'; s.async = false; document.body.appendChild(s); } catch (e) {} })();
+(function () { try { if (!window.__FY_MCX_PRO_UI) return; if (document.querySelector('script[data-bots]')) return; var s = document.createElement('script'); s.src = 'js/bots_panel.js?v=20261116'; s.dataset.bots = '1'; s.async = false; document.body.appendChild(s); } catch (e) {} })();
 /* cockpit v3 (17 Nov 2026): Pro Screener tab, CSV/Excel downloads, SD/UT/SHN chart markers — external files, read-only */
-(function () { try { if (document.querySelector('script[data-ck3]')) return; ['js/ck_downloads.js', 'js/pro_screener_tab.js', 'js/chart_markers.js'].forEach(function (f) { var s = document.createElement('script'); s.src = f + '?v=20261117'; s.dataset.ck3 = '1'; s.async = false; document.body.appendChild(s); }); } catch (e) {} })();
+(function () { try { if (document.querySelector('script[data-ck3]')) return; var files = window.__FY_MCX_PRO_UI ? ['js/ck_downloads.js', 'js/pro_screener_tab.js', 'js/chart_markers.js'] : ['js/chart_markers.js']; files.forEach(function (f) { var s = document.createElement('script'); s.src = f + '?v=20261117'; s.dataset.ck3 = '1'; s.async = false; document.body.appendChild(s); }); } catch (e) {} })();
 (function () { try { if (document.querySelector('script[data-rvps]')) return; var s = document.createElement('script'); s.src = 'js/radar_vps.js?v=20261117b'; s.dataset.rvps = '1'; s.async = false; document.body.appendChild(s); } catch (e) {} })();
 
 /* radar fix 17 Nov 2026: server-built sector rotation / macro / heat map data (js/cockpit_fresh.js). Read-only. */
