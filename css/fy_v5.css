@@ -101,3 +101,99 @@ html.fyv5 #fy-drawer .miss{font-size:12px;color:var(--fy-ink2)}
   html.fyv5 .fy-dock button.on{background:var(--fy-blue);color:#fff}
   html.fyv5 .fy-dock svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 }
+
+/* t571u: MCX Pro sheet — cards grow to fit, no inner clip, full-width grid, dock-safe FAB.
+   Overrides only layout in #proSheet / #proFab. No trading, SHN, livegate or order changes. */
+html.fyv5 #proSheet .pb{
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+}
+html.fyv5 #proSheet .pv,
+html.fyv5 #proSheet .pv.on,
+html.fyv5 #proSheet .pvb,
+html.fyv5 #pv-sig,
+html.fyv5 #pv-wl,
+html.fyv5 #pv-pnl,
+html.fyv5 #pv-size,
+html.fyv5 #pv-clk,
+html.fyv5 #pv-bots,
+html.fyv5 #pv-scr{
+  max-height:none!important;
+  height:auto!important;
+  overflow:visible!important;
+  min-width:0!important;
+}
+html.fyv5 #proSheet table{
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  table-layout:fixed!important;
+}
+html.fyv5 #proSheet th,
+html.fyv5 #proSheet td{
+  white-space:normal!important;
+  word-break:break-word!important;
+  overflow-wrap:anywhere;
+}
+html.fyv5 #pv-bots .tw,
+html.fyv5 #pv-scr .tw{
+  overflow:visible!important;
+  overflow-x:hidden!important;
+  max-width:100%;
+}
+html.fyv5 #pv-scr table{min-width:0!important}
+html.fyv5 #pv-scr td .s2,
+html.fyv5 #pv-bots td .s2{
+  max-width:100%!important;
+  white-space:normal!important;
+}
+html.fyv5 #proSheet .lv{
+  grid-template-columns:repeat(auto-fit,minmax(72px,1fr))!important;
+}
+
+/* Laptop: Signals + Watch wide, P&L/Size/Clock stacked on the right, Bots + Screener full width */
+@media (min-width:1100px){
+  html.fyv5 #proSheet .pb{
+    display:grid!important;
+    grid-template-columns:minmax(0,1.5fr) minmax(0,1.3fr) minmax(220px,.85fr)!important;
+    grid-template-rows:auto auto auto auto!important;
+    grid-auto-rows:auto!important;
+    align-items:start!important;
+    align-content:start!important;
+    gap:12px!important;
+    overflow-x:hidden!important;
+  }
+  html.fyv5 #pv-sig{grid-column:1!important;grid-row:1/4!important;align-self:start!important}
+  html.fyv5 #pv-wl{grid-column:2!important;grid-row:1/4!important;align-self:start!important}
+  html.fyv5 #pv-pnl{grid-column:3!important;grid-row:1!important}
+  html.fyv5 #pv-size{grid-column:3!important;grid-row:2!important}
+  html.fyv5 #pv-clk{grid-column:3!important;grid-row:3!important}
+  html.fyv5 #pv-bots{grid-column:1/-1!important;grid-row:4!important}
+  html.fyv5 #pv-scr{grid-column:1/-1!important;grid-row:5!important}
+}
+
+/* Phone / narrow: every panel stacks so the full operation is visible */
+@media (max-width:1099px){
+  html.fyv5 #proSheet.on .pv{display:block!important}
+  html.fyv5 #proSheet .pv>h3{display:block!important}
+  html.fyv5 #proSheet .pb{
+    display:flex!important;
+    flex-direction:column!important;
+    gap:12px!important;
+    overflow-x:hidden!important;
+  }
+  html.fyv5 #proSheet .pv{
+    background:#0d1117;
+    border:1px solid #21262d;
+    border-radius:12px;
+    padding:10px;
+  }
+}
+
+/* Keep the PRO button above the v5 phone dock, not on top of it */
+@media (max-width:840px){
+  html.fyv5 #proFab{
+    bottom:calc(80px + env(safe-area-inset-bottom,0px))!important;
+    right:14px;
+  }
+}
