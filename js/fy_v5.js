@@ -441,6 +441,8 @@
           if (!$("fy-app")) start();
           if ($("fxhub") && $("fxhub").parentNode && $("fxhub").parentNode.id !== "fy-pane-overview") {
             move($("fxhub"), $("fy-pane-overview"));
+          }
+          if ($("fy-pane-signals")) {
             move($("fxmx"), $("fy-pane-signals"));
             move($("fxdr"), $("fy-pane-signals"));
           }
