@@ -1,0 +1,45 @@
+name: Bump fy_v5 asset version in index.html
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sw.js'
+      - '.github/workflows/bump-fyv5-ver.yml'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point the v5 hook at the current cache-bust version
+        run: |
+          python3 - << 'PY'
+          from pathlib import Path
+          p = Path('index.html')
+          b = p.read_bytes()
+          old = b'fy_v5.css?v=20261130v5'
+          new = b'fy_v5.css?v=20261130v6'
+          oldj = b'fy_v5.js?v=20261130v5'
+          newj = b'fy_v5.js?v=20261130v6'
+          if new in b and newj in b:
+              print('index already on v6')
+          elif old not in b and oldj not in b:
+              print('no v5 hook to bump; leave index alone')
+          else:
+              b = b.replace(old, new).replace(oldj, newj)
+              p.write_bytes(b)
+              print('bumped hook to v6, bytes', len(b))
+          PY
+      - name: Commit if the hook changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if git diff --cached --quiet; then
+            echo "No index change"
+          else
+            git commit -m "Point the v5 shell hook at fy_v5.css/js?v=20261130v6 so browsers do not keep the old CSS."
+            git push
+          fi
