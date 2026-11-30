@@ -21,14 +21,14 @@
   };
   var HASH_MAP = {
     overview: "overview", commodities: "overview", "": "overview",
-    signals: "signals", dc20: "signals", shn: "signals", alerts: "signals",
+    signals: "signals", dc20: "signals", shn: "signals", alerts: "signals", screener: "signals",
     markets: "markets", heat: "markets", macro: "markets", stocks: "markets", rotation: "markets",
     live: "live",
     calendar: "calendar"
   };
   var RENDER_FOR = {
     overview: ["commodities"],
-    signals: ["shn", "alerts", "dc20"],
+    signals: ["shn", "alerts", "dc20", "screener"],
     markets: ["heat", "macro", "stocks", "rotation"],
     live: ["live", "commodities"],
     calendar: ["calendar"]
@@ -316,6 +316,7 @@
     move($("fxmx"), panes.signals);
     move($("fxdr"), panes.signals);
     move($("tab-shn"), panes.signals);
+    move($("tab-screener"), panes.signals);
     move($("tab-alerts"), panes.signals);
     var hid = $("tab-dc20");
     if (hid) hid.style.display = "none";
