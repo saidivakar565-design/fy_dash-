@@ -1,0 +1,103 @@
+/* fy_dash v5 shell — 30 Nov 2026. Additive. Bluish-black, no glow/blink. Does not touch Fyers auth. */
+html.fyv5{
+  --fy-bg:#0a0f1a;--fy-face:#12182a;--fy-panel:rgba(24,31,51,.86);--fy-chip:#1c2438;
+  --fy-well:rgba(12,18,32,.9);--fy-line:rgba(255,255,255,.09);--fy-hair:rgba(255,255,255,.06);
+  --fy-blue:#1557c0;--fy-ink:#e8eef8;--fy-ink2:#8b97b5;--fy-ink3:#6b7a90;
+  --fy-green:#3DDC97;--fy-red:#F07178;
+  --fy-r:22px;
+  --fy-shadow:0 18px 32px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.08) inset,0 -3px 0 rgba(0,0,0,.28);
+}
+html.fyv5,html.fyv5 body{
+  background:radial-gradient(1100px 480px at 50% 118%,rgba(21,87,192,.16),transparent 62%),
+    linear-gradient(180deg,#0c1424 0%,#0a0f1a 55%,#070b14 100%);
+  color:var(--fy-ink);
+  font-family:Outfit,Inter,"Segoe UI",system-ui,sans-serif;
+  margin:0;height:100%;width:100%;overflow:hidden;
+}
+html.fyv5 *{animation:none!important;text-shadow:none!important}
+html.fyv5 .fy-stage{position:relative;width:calc(100% - 16px);height:calc(100% - 16px);margin:8px auto;
+  transform:perspective(2800px) rotateX(1.05deg);transform-style:preserve-3d}
+html.fyv5 .fy-edge{position:absolute;inset:8px -4px -10px 4px;border-radius:32px;
+  background:linear-gradient(180deg,#152038,#0a101c);box-shadow:0 40px 70px rgba(0,0,0,.55);pointer-events:none}
+html.fyv5 .fy-app{position:relative;z-index:2;width:100%;height:100%;display:flex;flex-direction:column;
+  background:linear-gradient(180deg,rgba(21,28,46,.96),rgba(14,20,34,.98));
+  border-radius:28px;border:1px solid var(--fy-line);
+  box-shadow:0 1px 0 rgba(255,255,255,.10) inset,0 -8px 16px rgba(0,0,0,.25) inset;overflow:hidden}
+html.fyv5 .fy-top{flex:none;display:flex;align-items:center;gap:8px;padding:12px 22px 8px;flex-wrap:wrap}
+html.fyv5 .fy-brand{display:flex;align-items:center;gap:8px;margin-right:6px}
+html.fyv5 .fy-mark{width:34px;height:34px;border-radius:11px;background:var(--fy-blue);color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:10px;letter-spacing:.04em}
+html.fyv5 .fy-brand h1{font-size:13px;font-weight:650;letter-spacing:.12em;margin:0}
+html.fyv5 .fy-pill{height:34px;padding:0 14px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;
+  background:rgba(26,34,54,.85);border:1px solid var(--fy-line);color:#b7c3d8;font-size:12.5px;font-weight:500;cursor:pointer}
+html.fyv5 .fy-pill.on{background:var(--fy-blue);color:#fff;border-color:transparent}
+html.fyv5 .fy-sp{flex:1}
+html.fyv5 .fy-badge,html.fyv5 .fy-link{height:32px;padding:0 11px;border-radius:999px;display:inline-flex;align-items:center;
+  font-size:11px;font-weight:650;border:1px solid var(--fy-line);background:rgba(26,34,54,.85);color:var(--fy-ink);text-decoration:none}
+html.fyv5 .fy-badge{background:#123628;color:var(--fy-green);border-color:transparent;gap:6px}
+html.fyv5 .fy-badge:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--fy-green)}
+html.fyv5 .fy-head{padding:2px 22px 10px;border-bottom:1px solid var(--fy-hair)}
+html.fyv5 .fy-head h2{margin:0;font-size:28px;font-weight:500;letter-spacing:-.04em}
+html.fyv5 .fy-head .crumb{font-size:12.5px;color:var(--fy-ink2);margin-top:3px}
+html.fyv5 .fy-body{flex:1;min-height:0;overflow:auto;padding:12px 22px 20px}
+html.fyv5 .fy-pane{display:none}
+html.fyv5 .fy-pane.on{display:block}
+html.fyv5 .fy-dock{display:none}
+html.fyv5 .fy-note{font-size:12px;color:var(--fy-ink2);margin:0 0 12px}
+html.fyv5 .fy-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+html.fyv5 .fy-jump button{height:28px;padding:0 11px;border-radius:999px;background:rgba(26,34,54,.85);
+  border:1px solid var(--fy-line);color:#d5def0;font-size:12px;cursor:pointer}
+html.fyv5 .fy-link-row{margin:0 0 14px;font-size:13px}
+html.fyv5 .fy-link-row a{color:#9ec5ff}
+
+/* hide old chrome; keep #nav in DOM for existing showTab */
+html.fyv5 body>header,html.fyv5 #footer{display:none!important}
+html.fyv5 #nav{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* existing tabs become visible when parked in an open pane */
+html.fyv5 .tab{display:none!important;background:transparent;border:0;padding:0;margin:0}
+html.fyv5 .fy-pane.on .tab,html.fyv5 .fy-pane.on .tab.active{display:block!important}
+html.fyv5 .panel,html.fyv5 .fxhub,html.fyv5 .fxmx,html.fyv5 .mcxp,html.fyv5 .fyp{
+  background:var(--fy-panel);border:1px solid var(--fy-line);border-radius:var(--fy-r);
+  box-shadow:var(--fy-shadow);margin:0 0 14px;overflow:hidden}
+html.fyv5 h2,html.fyv5 .lvhead h2{color:var(--fy-ink);text-transform:none;letter-spacing:-.02em}
+html.fyv5 .btn,html.fyv5 .chip,html.fyv5 .seg button,html.fyv5 .pills button{
+  border-radius:999px;border-color:var(--fy-line);background:rgba(26,34,54,.85);color:var(--fy-ink)}
+html.fyv5 .seg button.on,html.fyv5 .chip.on,html.fyv5 button[aria-pressed="true"],html.fyv5 .tab.active{
+  background:var(--fy-blue);color:#fff;border-color:transparent}
+html.fyv5 .up,html.fyv5 .bu{color:var(--fy-green)}
+html.fyv5 .dn,html.fyv5 .be{color:var(--fy-red)}
+
+/* instrument drawer beside the existing full-screen chart */
+html.fyv5 #fxc.fxc{background:rgba(10,15,26,.96);border-radius:20px}
+html.fyv5 body.fxopen .fy-body{overflow:hidden}
+html.fyv5 #fy-drawer{
+  background:var(--fy-panel);border:1px solid var(--fy-line);border-radius:var(--fy-r);
+  box-shadow:var(--fy-shadow);padding:12px 14px;margin:10px 16px 16px}
+html.fyv5 #fy-drawer h3{margin:0 0 8px;font-size:13px;font-weight:600}
+html.fyv5 #fy-drawer .fy-dgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+html.fyv5 #fy-drawer .fy-lv{background:var(--fy-well);border:1px solid var(--fy-hair);border-radius:12px;padding:8px 10px}
+html.fyv5 #fy-drawer .k{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--fy-ink2)}
+html.fyv5 #fy-drawer .n{font-size:14px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}
+html.fyv5 #fy-drawer .fy-sigs{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+html.fyv5 #fy-drawer .fy-sig{display:flex;justify-content:space-between;font-size:12.5px;padding:7px 9px;
+  background:var(--fy-well);border:1px solid var(--fy-hair);border-radius:10px}
+html.fyv5 #fy-drawer .miss{font-size:12px;color:var(--fy-ink2)}
+
+@media (max-width:840px){
+  html.fyv5 .fy-stage{width:100%;height:100%;margin:0;transform:perspective(1600px) rotateX(.4deg)}
+  html.fyv5 .fy-edge{display:none}
+  html.fyv5 .fy-app{border-radius:0}
+  html.fyv5 .fy-top{padding:10px 14px 8px}
+  html.fyv5 .fy-brand h1,html.fyv5 .fy-pill{display:none}
+  html.fyv5 .fy-head{padding:0 14px 8px}
+  html.fyv5 .fy-head h2{font-size:22px}
+  html.fyv5 .fy-body{padding:8px 14px 10px}
+  html.fyv5 .fy-dock{display:flex;flex:none;margin:0 10px 10px;height:56px;border-radius:20px;
+    background:rgba(26,34,54,.95);border:1px solid var(--fy-line);
+    box-shadow:0 10px 18px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.06) inset;
+    align-items:center;justify-content:space-around}
+  html.fyv5 .fy-dock button{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--fy-ink2);cursor:pointer;display:grid;place-items:center;padding:0}
+  html.fyv5 .fy-dock button.on{background:var(--fy-blue);color:#fff}
+  html.fyv5 .fy-dock svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+}
