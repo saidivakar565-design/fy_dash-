@@ -2,15 +2,20 @@
   "schema": 1,
   "last_session": "2026-12-17",
   "last_session_label": "Thu 17 Dec 2026",
-  "generated_ist": "2026-12-17 17:00 IST",
-  "stale": false,
-  "stale_parts": {},
+  "generated_ist": "2026-12-18 17:00 IST",
+  "stale": true,
+  "stale_parts": {
+    "prices": true,
+    "nifty": true
+  },
   "stale_notes": [
     "Index member lists: saved copy of 2026-12-07 17:00 IST (NSE automated fetch is off)",
     "prices: Yahoo chart rate-limited (HTTP 429 after retries); will try OpenAlgo for the rest",
     "prices: Yahoo returned no bars",
-    "prices: OpenAlgo filled all 363 missing tickers",
-    "prices: all tickers filled after OpenAlgo fallback"
+    "prices: OpenAlgo history returned no bars",
+    "prices: 363 tickers still missing after OpenAlgo; reusing previous prices for those",
+    "prices: Yahoo and OpenAlgo returned no new bars; reusing previous session prices",
+    "nifty: used previous close (Yahoo missed ^NSEI)"
   ],
   "sources": [
     "Official NSE / Nifty constituent CSVs (nsearchives.nseindia.com; Tourism from niftyindices.com)",
