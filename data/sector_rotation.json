@@ -1,21 +1,16 @@
 {
   "schema": 1,
-  "last_session": "2026-12-17",
-  "last_session_label": "Thu 17 Dec 2026",
-  "generated_ist": "2026-12-18 17:00 IST",
-  "stale": true,
-  "stale_parts": {
-    "prices": true,
-    "nifty": true
-  },
+  "last_session": "2026-12-21",
+  "last_session_label": "Mon 21 Dec 2026",
+  "generated_ist": "2026-12-21 17:00 IST",
+  "stale": false,
+  "stale_parts": {},
   "stale_notes": [
     "Index member lists: saved copy of 2026-12-07 17:00 IST (NSE automated fetch is off)",
     "prices: Yahoo chart rate-limited (HTTP 429 after retries); will try OpenAlgo for the rest",
     "prices: Yahoo returned no bars",
-    "prices: OpenAlgo history returned no bars",
-    "prices: 363 tickers still missing after OpenAlgo; reusing previous prices for those",
-    "prices: Yahoo and OpenAlgo returned no new bars; reusing previous session prices",
-    "nifty: used previous close (Yahoo missed ^NSEI)"
+    "prices: OpenAlgo filled all 363 missing tickers",
+    "prices: all tickers filled after OpenAlgo fallback"
   ],
   "sources": [
     "Official NSE / Nifty constituent CSVs (nsearchives.nseindia.com; Tourism from niftyindices.com)",
@@ -24,11 +19,11 @@
     "Nifty Infrastructure members from the repo cache when the official CSV is missing"
   ],
   "nifty": {
-    "last": 25660.25,
+    "last": 25562.55,
     "chg": {
-      "today": -0.03,
-      "w1": -0.23,
-      "m1": 1.07
+      "today": -0.65,
+      "w1": -1.42,
+      "m1": 0.19
     }
   },
   "groups": [
@@ -48,9 +43,9 @@
       "n": 25,
       "size": 13462513426229.66,
       "chg": {
-        "today": -2.1,
-        "w1": -6.48,
-        "m1": 1.91
+        "today": 0.15,
+        "w1": -3.52,
+        "m1": 5.89
       }
     },
     {
@@ -61,9 +56,9 @@
       "n": 4,
       "size": 266844464998.33,
       "chg": {
-        "today": 0.36,
-        "w1": -0.63,
-        "m1": -7.79
+        "today": -0.45,
+        "w1": -1.88,
+        "m1": -9.2
       }
     },
     {
@@ -74,9 +69,9 @@
       "n": 26,
       "size": 43556911903264.83,
       "chg": {
-        "today": 0.52,
-        "w1": -0.45,
-        "m1": 2.1
+        "today": -1.57,
+        "w1": -2.31,
+        "m1": -0.25
       }
     },
     {
@@ -87,9 +82,9 @@
       "n": 17,
       "size": 5739051939049.78,
       "chg": {
-        "today": 0.52,
-        "w1": 0.09,
-        "m1": 0.79
+        "today": -0.68,
+        "w1": -0.66,
+        "m1": 3.53
       }
     },
     {
@@ -100,9 +95,9 @@
       "n": 72,
       "size": 22450685978199.03,
       "chg": {
-        "today": -0.06,
-        "w1": 0.1,
-        "m1": 1.27
+        "today": -0.93,
+        "w1": -1.86,
+        "m1": 0.49
       }
     },
     {
@@ -113,9 +108,9 @@
       "n": 11,
       "size": 7336854686954.77,
       "chg": {
-        "today": 0.58,
-        "w1": -5.16,
-        "m1": -2.13
+        "today": -4.3,
+        "w1": -4.49,
+        "m1": -6.13
       }
     },
     {
@@ -126,9 +121,9 @@
       "n": 13,
       "size": 3386518841284.65,
       "chg": {
-        "today": 1.27,
-        "w1": 3.39,
-        "m1": 10.4
+        "today": -1.37,
+        "w1": 1.95,
+        "m1": 9.76
       }
     },
     {
@@ -139,9 +134,9 @@
       "n": 31,
       "size": 11927146132743.08,
       "chg": {
-        "today": 1.37,
-        "w1": 3.21,
-        "m1": 10.92
+        "today": -1.47,
+        "w1": 1.97,
+        "m1": 10.07
       }
     },
     {
@@ -152,9 +147,9 @@
       "n": 41,
       "size": 15691584556932.871,
       "chg": {
-        "today": -0.36,
-        "w1": 0.71,
-        "m1": 2.4
+        "today": -0.54,
+        "w1": -1.51,
+        "m1": -1.25
       }
     },
     {
@@ -165,9 +160,9 @@
       "n": 16,
       "size": 5582167111895.13,
       "chg": {
-        "today": -0.05,
-        "w1": -0.62,
-        "m1": -1.26
+        "today": -1.2,
+        "w1": -1.17,
+        "m1": -2.43
       }
     },
     {
@@ -178,9 +173,9 @@
       "n": 28,
       "size": 11107685193315.8,
       "chg": {
-        "today": 0.35,
-        "w1": -0.31,
-        "m1": 2.67
+        "today": -1.11,
+        "w1": -0.5,
+        "m1": -0.02
       }
     },
     {
@@ -191,9 +186,9 @@
       "n": 11,
       "size": 2426771745322.9,
       "chg": {
-        "today": -0.28,
-        "w1": 1.18,
-        "m1": 2.22
+        "today": -0.07,
+        "w1": -3.26,
+        "m1": 0.64
       }
     },
     {
@@ -204,9 +199,9 @@
       "n": 8,
       "size": 2952719806171.4,
       "chg": {
-        "today": 0.97,
-        "w1": 2.0,
-        "m1": 3.33
+        "today": -0.88,
+        "w1": 0.77,
+        "m1": 3.25
       }
     },
     {
@@ -217,9 +212,9 @@
       "n": 11,
       "size": 3858200983496.65,
       "chg": {
-        "today": -0.83,
-        "w1": -3.18,
-        "m1": -6.56
+        "today": -1.93,
+        "w1": -4.8,
+        "m1": -9.3
       }
     },
     {
@@ -230,9 +225,9 @@
       "n": 26,
       "size": 3867462399780.33,
       "chg": {
-        "today": 0.45,
-        "w1": -2.07,
-        "m1": 1.27
+        "today": -1.28,
+        "w1": -1.69,
+        "m1": 0.29
       }
     },
     {
@@ -243,9 +238,9 @@
       "n": 49,
       "size": 24519568279515.02,
       "chg": {
-        "today": 0.78,
-        "w1": -0.77,
-        "m1": -1.95
+        "today": -0.7,
+        "w1": -0.95,
+        "m1": -2.93
       }
     },
     {
@@ -256,9 +251,9 @@
       "n": 21,
       "size": 8437879492898.71,
       "chg": {
-        "today": -0.48,
-        "w1": -1.31,
-        "m1": -7.5
+        "today": -1.61,
+        "w1": -1.94,
+        "m1": -6.91
       }
     },
     {
@@ -269,9 +264,9 @@
       "n": 9,
       "size": 3529178652219.26,
       "chg": {
-        "today": 1.06,
-        "w1": -0.28,
-        "m1": 7.25
+        "today": 1.48,
+        "w1": 3.27,
+        "m1": 9.15
       }
     },
     {
@@ -282,9 +277,9 @@
       "n": 13,
       "size": 5607211190272.01,
       "chg": {
-        "today": 0.23,
-        "w1": 0.26,
-        "m1": -2.39
+        "today": -0.58,
+        "w1": -1.05,
+        "m1": -3.75
       }
     },
     {
@@ -295,9 +290,9 @@
       "n": 12,
       "size": 1004118207459.77,
       "chg": {
-        "today": 0.8,
-        "w1": -0.92,
-        "m1": -2.37
+        "today": -0.45,
+        "w1": -0.29,
+        "m1": -2.65
       }
     }
   ],
@@ -905,139 +900,139 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyindiadefence_list.csv",
       "count": 22,
-      "chg_pct": 1.06,
+      "chg_pct": 1.48,
       "members": [
         {
           "sym": "AXISCADES",
           "name": "AXISCADES Technologies Ltd.",
-          "ltp": 1805.3,
-          "pct": -0.08
+          "ltp": 1793.9,
+          "pct": -0.61
         },
         {
           "sym": "AEQUS",
           "name": "Aequs Ltd.",
-          "ltp": 228.43,
-          "pct": 4.08
+          "ltp": 237.97,
+          "pct": 3.25
         },
         {
           "sym": "APOLLO",
           "name": "Apollo Micro Systems Ltd.",
-          "ltp": 418.3,
-          "pct": 0.4
+          "ltp": 417.75,
+          "pct": -0.44
         },
         {
           "sym": "ASTRAMICRO",
           "name": "Astra Microwave Products Ltd.",
-          "ltp": 1766.9,
-          "pct": 0.32
+          "ltp": 1827.1,
+          "pct": 1.75
         },
         {
           "sym": "BEML",
           "name": "BEML Ltd.",
-          "ltp": 2312.7,
-          "pct": -1.44
+          "ltp": 2393.2,
+          "pct": -1.01
         },
         {
           "sym": "BDL",
           "name": "Bharat Dynamics Ltd.",
-          "ltp": 1137.0,
-          "pct": 0.16
+          "ltp": 1139.6,
+          "pct": 2.26
         },
         {
           "sym": "BEL",
           "name": "Bharat Electronics Ltd.",
-          "ltp": 423.0,
-          "pct": -0.05
+          "ltp": 426.15,
+          "pct": 1.66
         },
         {
           "sym": "BHARATFORG",
           "name": "Bharat Forge Ltd.",
-          "ltp": 1932.8,
-          "pct": 0.03
+          "ltp": 1880.0,
+          "pct": -1.8
         },
         {
           "sym": "CENTUM",
           "name": "Centum Electronics Ltd.",
-          "ltp": 4895.1,
-          "pct": 3.3
+          "ltp": 5221.9,
+          "pct": -0.81
         },
         {
           "sym": "COCHINSHIP",
           "name": "Cochin Shipyard Ltd.",
-          "ltp": 1095.0,
-          "pct": 0.09
+          "ltp": 1089.5,
+          "pct": -0.46
         },
         {
           "sym": "DATAPATTNS",
           "name": "Data Patterns (India) Ltd.",
-          "ltp": 5068.0,
-          "pct": 0.38
+          "ltp": 5190.7,
+          "pct": 1.88
         },
         {
           "sym": "DYNAMATECH",
           "name": "Dynamatic Technologies Ltd.",
-          "ltp": 14581.0,
-          "pct": 0.12
+          "ltp": 14949.0,
+          "pct": 0.84
         },
         {
           "sym": "GRSE",
           "name": "Garden Reach Shipbuilders & Engineers Ltd.",
-          "ltp": 2191.6,
-          "pct": 2.35
+          "ltp": 2196.7,
+          "pct": 1.68
         },
         {
           "sym": "HAL",
           "name": "Hindustan Aeronautics Ltd.",
-          "ltp": 5426.0,
-          "pct": -1.08
+          "ltp": 5762.5,
+          "pct": 3.61
         },
         {
           "sym": "MTARTECH",
           "name": "MTAR Technologies Ltd.",
-          "ltp": 7114.5,
-          "pct": 3.16
+          "ltp": 7299.0,
+          "pct": 1.69
         },
         {
           "sym": "MAZDOCK",
           "name": "Mazagoan Dock Shipbuilders Ltd.",
-          "ltp": 1865.0,
-          "pct": -0.47
+          "ltp": 1904.0,
+          "pct": 2.92
         },
         {
           "sym": "MIDHANI",
           "name": "Mishra Dhatu Nigam Ltd.",
-          "ltp": 382.4,
-          "pct": 0.26
+          "ltp": 402.05,
+          "pct": 5.43
         },
         {
           "sym": "PARAS",
           "name": "Paras Defence and Space Technologies Ltd.",
-          "ltp": 1511.3,
-          "pct": -0.32
+          "ltp": 1613.4,
+          "pct": 8.47
         },
         {
           "sym": "SIGMAADV",
           "name": "SIGMA ADVANCED SYSTEMS LTD.",
-          "ltp": 1007.25,
-          "pct": 2.69
+          "ltp": 995.4,
+          "pct": -1.49
         },
         {
           "sym": "SOLARINDS",
           "name": "Solar Industries India Ltd.",
-          "ltp": 19900.0,
-          "pct": -0.43
+          "ltp": 19910.0,
+          "pct": -0.4
         },
         {
           "sym": "UNIMECH",
           "name": "Unimech Aerospace and Manufacturing Ltd.",
-          "ltp": 1970.4,
-          "pct": 9.92
+          "ltp": 2027.1,
+          "pct": 1.01
         },
         {
           "sym": "ZENTEC",
           "name": "Zen Technologies Ltd.",
-          "ltp": 1857.7,
-          "pct": -0.09
+          "ltp": 1916.7,
+          "pct": 3.04
         }
       ]
     },
@@ -1048,109 +1043,109 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyCapitalMarkets_list.csv",
       "count": 17,
-      "chg_pct": 0.52,
+      "chg_pct": -0.68,
       "members": [
         {
           "sym": "360ONE",
           "name": "360 ONE WAM Ltd.",
-          "ltp": 1263.0,
-          "pct": 1.58
+          "ltp": 1267.9,
+          "pct": 0.23
         },
         {
           "sym": "ABSLAMC",
           "name": "Aditya Birla Sun Life AMC Ltd.",
-          "ltp": 871.35,
-          "pct": -1.02
+          "ltp": 878.9,
+          "pct": -1.71
         },
         {
           "sym": "ANANDRATHI",
           "name": "Anand Rathi Wealth Ltd.",
-          "ltp": 2505.0,
-          "pct": 4.03
+          "ltp": 2510.0,
+          "pct": -1.18
         },
         {
           "sym": "ANGELONE",
           "name": "Angel One Ltd.",
-          "ltp": 398.6,
-          "pct": 1.3
+          "ltp": 397.4,
+          "pct": -1.32
         },
         {
           "sym": "BSE",
           "name": "BSE Ltd.",
-          "ltp": 3953.0,
-          "pct": -2.11
+          "ltp": 4288.0,
+          "pct": -0.67
         },
         {
           "sym": "GROWW",
           "name": "Billionbrains Garage Ventures Ltd.",
-          "ltp": 236.02,
-          "pct": 0.12
+          "ltp": 240.98,
+          "pct": -2.09
         },
         {
           "sym": "CDSL",
           "name": "Central Depository Services (India) Ltd.",
-          "ltp": 1416.0,
-          "pct": 1.06
+          "ltp": 1403.6,
+          "pct": -0.9
         },
         {
           "sym": "CAMS",
           "name": "Computer Age Management Services Ltd.",
-          "ltp": 746.6,
-          "pct": 0.82
+          "ltp": 743.75,
+          "pct": -0.29
         },
         {
           "sym": "HDFCAMC",
           "name": "HDFC Asset Management Company Ltd.",
-          "ltp": 2701.0,
-          "pct": 0.34
+          "ltp": 2729.4,
+          "pct": 1.09
         },
         {
           "sym": "ICICIAMC",
           "name": "ICICI Prudential Asset Management Company Ltd.",
-          "ltp": 2862.1,
-          "pct": 0.51
+          "ltp": 2940.1,
+          "pct": 1.48
         },
         {
           "sym": "IEX",
           "name": "Indian Energy Exchange Ltd.",
-          "ltp": 109.15,
-          "pct": -2.11
+          "ltp": 108.15,
+          "pct": -1.75
         },
         {
           "sym": "KFINTECH",
           "name": "Kfin Technologies Ltd.",
-          "ltp": 995.45,
-          "pct": 0.66
+          "ltp": 1004.0,
+          "pct": -1.08
         },
         {
           "sym": "MOTILALOFS",
           "name": "Motilal Oswal Financial Services Ltd.",
-          "ltp": 1286.7,
-          "pct": 2.35
+          "ltp": 1309.0,
+          "pct": -0.58
         },
         {
           "sym": "MCX",
           "name": "Multi Commodity Exchange of India Ltd.",
-          "ltp": 4053.0,
-          "pct": 2.48
+          "ltp": 4054.2,
+          "pct": -2.08
         },
         {
           "sym": "NAM-INDIA",
           "name": "Nippon Life India Asset Management Ltd.",
-          "ltp": 1008.4,
-          "pct": -1.52
+          "ltp": 1002.0,
+          "pct": 0.48
         },
         {
           "sym": "NUVAMA",
           "name": "Nuvama Wealth Management Ltd.",
-          "ltp": 1775.0,
-          "pct": 0.41
+          "ltp": 1766.7,
+          "pct": -0.81
         },
         {
           "sym": "UTIAMC",
           "name": "UTI Asset Management Company Ltd.",
-          "ltp": 813.0,
-          "pct": -0.02
+          "ltp": 817.8,
+          "pct": -0.35
         }
       ]
     },
@@ -1161,79 +1156,79 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyCement_list.csv",
       "count": 12,
-      "chg_pct": -0.83,
+      "chg_pct": -1.93,
       "members": [
         {
           "sym": "ACC",
           "name": "ACC Ltd.",
-          "ltp": 1110.0,
-          "pct": -0.32
+          "ltp": 1050.4,
+          "pct": -2.51
         },
         {
           "sym": "AMBUJACEM",
           "name": "Ambuja Cements Ltd.",
-          "ltp": 344.85,
-          "pct": -1.75
+          "ltp": 324.25,
+          "pct": -4.91
         },
         {
           "sym": "BIRLACORPN",
           "name": "Birla Corporation Ltd.",
-          "ltp": 815.45,
-          "pct": -2.02
+          "ltp": 808.05,
+          "pct": -2.67
         },
         {
           "sym": "DALBHARAT",
           "name": "Dalmia Bharat Ltd.",
-          "ltp": 1331.2,
-          "pct": -2.02
+          "ltp": 1312.8,
+          "pct": 0.69
         },
         {
           "sym": "GRASIM",
           "name": "Grasim Industries Ltd.",
-          "ltp": 3107.8,
-          "pct": -0.93
+          "ltp": 3109.8,
+          "pct": -0.86
         },
         {
           "sym": "INDIACEM",
           "name": "India Cements Ltd.",
-          "ltp": 263.25,
-          "pct": -1.13
+          "ltp": 261.05,
+          "pct": -2.21
         },
         {
           "sym": "JKCEMENT",
           "name": "J.K. Cement Ltd.",
-          "ltp": 5042.5,
-          "pct": -0.37
+          "ltp": 4985.5,
+          "pct": -0.84
         },
         {
           "sym": "JSWCEMENT",
           "name": "JSW Cement Ltd.",
-          "ltp": 123.32,
-          "pct": 1.02
+          "ltp": 123.58,
+          "pct": 0.2
         },
         {
           "sym": "NUVOCO",
           "name": "Nuvoco Vistas Corporation Ltd.",
-          "ltp": 326.95,
-          "pct": -2.42
+          "ltp": 330.55,
+          "pct": -1.8
         },
         {
           "sym": "SHREECEM",
           "name": "Shree Cement Ltd.",
-          "ltp": 23335.0,
-          "pct": -0.26
+          "ltp": 22445.0,
+          "pct": -4.12
         },
         {
           "sym": "RAMCOCEM",
           "name": "The Ramco Cements Ltd.",
-          "ltp": 763.3,
-          "pct": -0.21
+          "ltp": 740.15,
+          "pct": -1.46
         },
         {
           "sym": "ULTRACEMCO",
           "name": "UltraTech Cement Ltd.",
-          "ltp": 12050.0,
-          "pct": 0.5
+          "ltp": 11790.0,
+          "pct": -2.71
         }
       ]
     },
@@ -1244,247 +1239,247 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyenergylist.csv",
       "count": 40,
-      "chg_pct": 0.78,
+      "chg_pct": -0.7,
       "members": [
         {
           "sym": "ABB",
           "name": "ABB India Ltd.",
-          "ltp": 7540.0,
-          "pct": 1.24
+          "ltp": 7535.0,
+          "pct": 0.37
         },
         {
           "sym": "ADANIENSOL",
           "name": "Adani Energy Solutions Ltd.",
-          "ltp": 1313.0,
-          "pct": -1.06
+          "ltp": 1269.7,
+          "pct": -3.44
         },
         {
           "sym": "ADANIGREEN",
           "name": "Adani Green Energy Ltd.",
-          "ltp": 1112.8,
-          "pct": -1.65
+          "ltp": 1094.7,
+          "pct": -2.51
         },
         {
           "sym": "ADANIPOWER",
           "name": "Adani Power Ltd.",
-          "ltp": 191.52,
-          "pct": -0.03
+          "ltp": 186.83,
+          "pct": -1.73
         },
         {
           "sym": "ATGL",
           "name": "Adani Total Gas Ltd.",
-          "ltp": 516.8,
-          "pct": -0.86
+          "ltp": 506.0,
+          "pct": -1.59
         },
         {
           "sym": "AEGISLOG",
           "name": "Aegis Logistics Ltd.",
-          "ltp": 1396.3,
-          "pct": 3.44
+          "ltp": 1479.0,
+          "pct": 0.71
         },
         {
           "sym": "BHEL",
           "name": "Bharat Heavy Electricals Ltd.",
-          "ltp": 455.7,
-          "pct": 1.93
+          "ltp": 452.4,
+          "pct": -0.52
         },
         {
           "sym": "BPCL",
           "name": "Bharat Petroleum Corporation Ltd.",
-          "ltp": 295.3,
-          "pct": -0.59
+          "ltp": 297.0,
+          "pct": -0.07
         },
         {
           "sym": "CESC",
           "name": "CESC Ltd.",
-          "ltp": 131.95,
-          "pct": 2.88
+          "ltp": 131.55,
+          "pct": -1.16
         },
         {
           "sym": "CGPOWER",
           "name": "CG Power and Industrial Solutions Ltd.",
-          "ltp": 814.0,
-          "pct": 2.78
+          "ltp": 803.3,
+          "pct": 0.16
         },
         {
           "sym": "CASTROLIND",
           "name": "Castrol India Ltd.",
-          "ltp": 190.88,
-          "pct": -0.65
+          "ltp": 191.01,
+          "pct": -0.01
         },
         {
           "sym": "COALINDIA",
           "name": "Coal India Ltd.",
-          "ltp": 387.3,
-          "pct": 1.33
+          "ltp": 386.9,
+          "pct": -0.32
         },
         {
           "sym": "GAIL",
           "name": "GAIL (India) Ltd.",
-          "ltp": 187.01,
-          "pct": -0.13
+          "ltp": 186.5,
+          "pct": -1.6
         },
         {
           "sym": "GVT&D",
           "name": "GE Vernova T&D India Ltd.",
-          "ltp": 4267.0,
-          "pct": 2.25
+          "ltp": 4245.5,
+          "pct": 0.2
         },
         {
           "sym": "HINDPETRO",
           "name": "Hindustan Petroleum Corporation Ltd.",
-          "ltp": 390.75,
-          "pct": 0.06
+          "ltp": 390.25,
+          "pct": -0.7
         },
         {
           "sym": "POWERINDIA",
           "name": "Hitachi Energy India Ltd.",
-          "ltp": 32020.0,
-          "pct": 2.93
+          "ltp": 31860.0,
+          "pct": -0.44
         },
         {
           "sym": "IOC",
           "name": "Indian Oil Corporation Ltd.",
-          "ltp": 142.42,
-          "pct": -0.36
+          "ltp": 144.0,
+          "pct": -0.69
         },
         {
           "sym": "IGL",
           "name": "Indraprastha Gas Ltd.",
-          "ltp": 146.45,
-          "pct": 0.38
+          "ltp": 145.26,
+          "pct": -0.26
         },
         {
           "sym": "INOXWIND",
           "name": "Inox Wind Ltd.",
-          "ltp": 49.39,
-          "pct": 0.06
+          "ltp": 48.35,
+          "pct": -1.33
         },
         {
           "sym": "JSWENERGY",
           "name": "JSW Energy Ltd.",
-          "ltp": 495.0,
-          "pct": 0.4
+          "ltp": 485.85,
+          "pct": -1.81
         },
         {
           "sym": "JPPOWER",
           "name": "Jaiprakash Power Ventures Ltd.",
-          "ltp": 11.57,
-          "pct": -3.9
+          "ltp": 11.08,
+          "pct": -5.22
         },
         {
           "sym": "MGL",
           "name": "Mahanagar Gas Ltd.",
-          "ltp": 1117.4,
-          "pct": -0.24
+          "ltp": 1119.3,
+          "pct": -0.04
         },
         {
           "sym": "NHPC",
           "name": "NHPC Ltd.",
-          "ltp": 76.36,
-          "pct": 0.1
+          "ltp": 75.64,
+          "pct": -0.73
         },
         {
           "sym": "NLCINDIA",
           "name": "NLC India Ltd.",
-          "ltp": 215.95,
-          "pct": -1.87
+          "ltp": 223.77,
+          "pct": -2.62
         },
         {
           "sym": "NTPCGREEN",
           "name": "NTPC Green Energy Ltd.",
-          "ltp": 80.34,
-          "pct": 0.41
+          "ltp": 80.09,
+          "pct": 1.19
         },
         {
           "sym": "NTPC",
           "name": "NTPC Ltd.",
-          "ltp": 318.0,
-          "pct": -0.19
+          "ltp": 319.05,
+          "pct": -1.09
         },
         {
           "sym": "NAVA",
           "name": "Nava Ltd.",
-          "ltp": 525.75,
-          "pct": 0.31
+          "ltp": 517.8,
+          "pct": -0.17
         },
         {
           "sym": "ONGC",
           "name": "Oil & Natural Gas Corporation Ltd.",
-          "ltp": 215.5,
-          "pct": 0.46
+          "ltp": 216.87,
+          "pct": -0.06
         },
         {
           "sym": "OIL",
           "name": "Oil India Ltd.",
-          "ltp": 423.6,
-          "pct": 1.01
+          "ltp": 425.5,
+          "pct": -1.39
         },
         {
           "sym": "PETRONET",
           "name": "Petronet LNG Ltd.",
-          "ltp": 335.5,
-          "pct": 2.82
+          "ltp": 332.5,
+          "pct": -2.22
         },
         {
           "sym": "POWERGRID",
           "name": "Power Grid Corporation of India Ltd.",
-          "ltp": 267.05,
-          "pct": 1.1
+          "ltp": 266.7,
+          "pct": 0.11
         },
         {
           "sym": "RELIANCE",
           "name": "Reliance Industries Ltd.",
-          "ltp": 1244.0,
-          "pct": 0.32
+          "ltp": 1235.5,
+          "pct": -0.84
         },
         {
           "sym": "RPOWER",
           "name": "Reliance Power Ltd.",
-          "ltp": 15.8,
-          "pct": -1.0
+          "ltp": 15.46,
+          "pct": -2.95
         },
         {
           "sym": "ENRIN",
           "name": "Siemens Energy India Ltd.",
-          "ltp": 3444.0,
-          "pct": 1.15
+          "ltp": 3461.7,
+          "pct": 0.95
         },
         {
           "sym": "SIEMENS",
           "name": "Siemens Ltd.",
-          "ltp": 3807.0,
-          "pct": 1.12
+          "ltp": 3799.6,
+          "pct": 1.13
         },
         {
           "sym": "SUZLON",
           "name": "Suzlon Energy Ltd.",
-          "ltp": 33.92,
-          "pct": 0.5
+          "ltp": 31.98,
+          "pct": -4.42
         },
         {
           "sym": "TDPOWERSYS",
           "name": "TD Power Systems Ltd.",
-          "ltp": 627.1,
-          "pct": 1.89
+          "ltp": 614.0,
+          "pct": -2.25
         },
         {
           "sym": "TATAPOWER",
           "name": "Tata Power Co. Ltd.",
-          "ltp": 327.0,
-          "pct": 0.6
+          "ltp": 324.4,
+          "pct": 0.45
         },
         {
           "sym": "THERMAX",
           "name": "Thermax Ltd.",
-          "ltp": 2720.6,
-          "pct": 1.24
+          "ltp": 2709.1,
+          "pct": 0.59
         },
         {
           "sym": "TORNTPOWER",
           "name": "Torrent Power Ltd.",
-          "ltp": 1138.7,
-          "pct": -1.31
+          "ltp": 1163.4,
+          "pct": 0.07
         }
       ]
     },
@@ -1495,109 +1490,109 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyIndiaRailwaysPSU_list.csv",
       "count": 17,
-      "chg_pct": 0.8,
+      "chg_pct": -0.45,
       "members": [
         {
           "sym": "BEML",
           "name": "BEML Ltd.",
-          "ltp": 2312.7,
-          "pct": -1.44
+          "ltp": 2393.2,
+          "pct": -1.01
         },
         {
           "sym": "BEL",
           "name": "Bharat Electronics Ltd.",
-          "ltp": 423.0,
-          "pct": -0.05
+          "ltp": 426.15,
+          "pct": 1.66
         },
         {
           "sym": "BHEL",
           "name": "Bharat Heavy Electricals Ltd.",
-          "ltp": 455.7,
-          "pct": 1.93
+          "ltp": 452.4,
+          "pct": -0.52
         },
         {
           "sym": "BPCL",
           "name": "Bharat Petroleum Corporation Ltd.",
-          "ltp": 295.3,
-          "pct": -0.59
+          "ltp": 297.0,
+          "pct": -0.07
         },
         {
           "sym": "CONCOR",
           "name": "Container Corporation of India Ltd.",
-          "ltp": 407.0,
-          "pct": 0.95
+          "ltp": 400.3,
+          "pct": -0.51
         },
         {
           "sym": "HINDPETRO",
           "name": "Hindustan Petroleum Corporation Ltd.",
-          "ltp": 390.75,
-          "pct": 0.06
+          "ltp": 390.25,
+          "pct": -0.7
         },
         {
           "sym": "IRCON",
           "name": "IRCON International Ltd.",
-          "ltp": 108.64,
-          "pct": 4.04
+          "ltp": 105.41,
+          "pct": -2.21
         },
         {
           "sym": "ITI",
           "name": "ITI Ltd.",
-          "ltp": 247.75,
-          "pct": -1.1
+          "ltp": 252.6,
+          "pct": 2.27
         },
         {
           "sym": "IRCTC",
           "name": "Indian Railway Catering And Tourism Corporation Ltd.",
-          "ltp": 436.5,
-          "pct": -0.55
+          "ltp": 433.0,
+          "pct": -1.11
         },
         {
           "sym": "IRFC",
           "name": "Indian Railway Finance Corporation Ltd.",
-          "ltp": 77.4,
-          "pct": 0.58
+          "ltp": 76.38,
+          "pct": -0.42
         },
         {
           "sym": "MRPL",
           "name": "Mangalore Refinery & Petrochemicals Ltd.",
-          "ltp": 151.14,
-          "pct": 1.83
+          "ltp": 152.84,
+          "pct": 0.24
         },
         {
           "sym": "NTPC",
           "name": "NTPC Ltd.",
-          "ltp": 318.0,
-          "pct": -0.19
+          "ltp": 319.05,
+          "pct": -1.09
         },
         {
           "sym": "ONGC",
           "name": "Oil & Natural Gas Corporation Ltd.",
-          "ltp": 215.5,
-          "pct": 0.46
+          "ltp": 216.87,
+          "pct": -0.06
         },
         {
           "sym": "RITES",
           "name": "RITES Ltd.",
-          "ltp": 179.35,
-          "pct": 1.1
+          "ltp": 177.51,
+          "pct": -0.29
         },
         {
           "sym": "RVNL",
           "name": "Rail Vikas Nigam Ltd.",
-          "ltp": 185.2,
-          "pct": 2.12
+          "ltp": 181.9,
+          "pct": -1.99
         },
         {
           "sym": "RAILTEL",
           "name": "Railtel Corporation Of India Ltd.",
-          "ltp": 242.29,
-          "pct": 4.72
+          "ltp": 236.81,
+          "pct": 0.19
         },
         {
           "sym": "SAIL",
           "name": "Steel Authority of India Ltd.",
-          "ltp": 153.95,
-          "pct": -0.35
+          "ltp": 153.94,
+          "pct": -2.06
         }
       ]
     },
@@ -1608,73 +1603,73 @@
       "official": true,
       "source": "https://www.niftyindices.com/IndexConstituent/ind_niftyIndiaTourism_list.csv",
       "count": 11,
-      "chg_pct": 0.97,
+      "chg_pct": -0.88,
       "members": [
         {
           "sym": "BLS",
           "name": "BLS International Services Ltd.",
-          "ltp": 280.5,
-          "pct": 12.94
+          "ltp": 294.43,
+          "pct": 1.46
         },
         {
           "sym": "DEVYANI",
           "name": "Devyani International Ltd.",
-          "ltp": 124.39,
-          "pct": 0.93
+          "ltp": 123.7,
+          "pct": -3.3
         },
         {
           "sym": "EIHOTEL",
           "name": "EIH Ltd.",
-          "ltp": 365.1,
-          "pct": -2.64
+          "ltp": 361.45,
+          "pct": -0.39
         },
         {
           "sym": "GMRAIRPORT",
           "name": "GMR Airports Ltd.",
-          "ltp": 92.9,
-          "pct": -0.75
+          "ltp": 93.13,
+          "pct": -0.82
         },
         {
           "sym": "ITCHOTELS",
           "name": "ITC Hotels Ltd.",
-          "ltp": 204.86,
-          "pct": 1.65
+          "ltp": 200.59,
+          "pct": 0.33
         },
         {
           "sym": "INDHOTEL",
           "name": "Indian Hotels Co. Ltd.",
-          "ltp": 892.3,
-          "pct": -1.62
+          "ltp": 895.85,
+          "pct": -0.98
         },
         {
           "sym": "IRCTC",
           "name": "Indian Railway Catering And Tourism Corporation Ltd.",
-          "ltp": 436.5,
-          "pct": -0.55
+          "ltp": 433.0,
+          "pct": -1.11
         },
         {
           "sym": "INDIGO",
           "name": "InterGlobe Aviation Ltd.",
-          "ltp": 5710.0,
-          "pct": -1.55
+          "ltp": 5545.0,
+          "pct": -0.66
         },
         {
           "sym": "JUBLFOOD",
           "name": "Jubilant Foodworks Ltd.",
-          "ltp": 427.0,
-          "pct": 1.43
+          "ltp": 430.0,
+          "pct": 0.14
         },
         {
           "sym": "LEMONTREE",
           "name": "Lemon Tree Hotels Ltd.",
-          "ltp": 123.02,
-          "pct": 0.26
+          "ltp": 116.45,
+          "pct": -5.16
         },
         {
           "sym": "TBOTEK",
           "name": "TBO Tek Ltd.",
-          "ltp": 1530.2,
-          "pct": 0.6
+          "ltp": 1518.8,
+          "pct": 0.78
         }
       ]
     },
@@ -1685,85 +1680,85 @@
       "official": false,
       "source": "market-lab /api/sector?name=Infra (official CSV not found on nsearchives / niftyindices)",
       "count": 13,
-      "chg_pct": 0.23,
+      "chg_pct": -0.58,
       "members": [
         {
           "sym": "ENGINERSIN",
           "name": "Engineers India Limited",
-          "ltp": 298.85,
-          "pct": -0.88
+          "ltp": 325.65,
+          "pct": 7.33
         },
         {
           "sym": "RVNL",
           "name": "Rail Vikas Nigam Limited",
-          "ltp": 185.2,
-          "pct": 2.12
+          "ltp": 181.9,
+          "pct": -1.99
         },
         {
           "sym": "IRCON",
           "name": "Ircon International Limited",
-          "ltp": 108.64,
-          "pct": 4.04
+          "ltp": 105.41,
+          "pct": -2.21
         },
         {
           "sym": "NCC",
           "name": "NCC Limited",
-          "ltp": 117.68,
-          "pct": 0.05
+          "ltp": 114.59,
+          "pct": -1.45
         },
         {
           "sym": "RITES",
           "name": "RITES Limited",
-          "ltp": 179.35,
-          "pct": 1.1
+          "ltp": 177.51,
+          "pct": -0.29
         },
         {
           "sym": "KPIL",
           "name": "Kalpataru Projects International Limited",
-          "ltp": 1314.1,
-          "pct": 2.83
+          "ltp": 1310.1,
+          "pct": -2.3
         },
         {
           "sym": "NBCC",
           "name": "NBCC (India) Limited",
-          "ltp": 72.8,
-          "pct": 0.23
+          "ltp": 71.87,
+          "pct": -0.58
         },
         {
           "sym": "IRB",
           "name": "IRB Infrastructure Developers Limited",
-          "ltp": 15.73,
-          "pct": -1.63
+          "ltp": 15.89,
+          "pct": -1.49
         },
         {
           "sym": "TECHNOE",
           "name": "Techno Electric & Engineering Company Limited",
-          "ltp": 930.1,
-          "pct": 1.89
+          "ltp": 974.5,
+          "pct": 2.49
         },
         {
           "sym": "LT",
           "name": "Larsen & Toubro Limited",
           "ltp": 4290.0,
-          "pct": 0.0
+          "pct": -0.8
         },
         {
           "sym": "CEMPRO",
           "name": "Cemindia Projects Limited",
-          "ltp": 1310.2,
-          "pct": -1.07
+          "ltp": 1398.9,
+          "pct": 0.44
         },
         {
           "sym": "KEC",
           "name": "KEC International Limited",
-          "ltp": 296.6,
-          "pct": 0.73
+          "ltp": 304.6,
+          "pct": 2.61
         },
         {
           "sym": "AFCONS",
           "name": "Afcons Infrastructure Limited",
-          "ltp": 194.35,
-          "pct": -0.8
+          "ltp": 196.2,
+          "pct": 1.22
         }
       ]
     },
@@ -1774,97 +1769,97 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyautolist.csv",
       "count": 15,
-      "chg_pct": -0.36,
+      "chg_pct": -0.54,
       "members": [
         {
           "sym": "ASHOKLEY",
           "name": "Ashok Leyland Ltd.",
-          "ltp": 147.68,
-          "pct": -1.12
+          "ltp": 144.05,
+          "pct": -1.72
         },
         {
           "sym": "BAJAJ-AUTO",
           "name": "Bajaj Auto Ltd.",
-          "ltp": 10311.0,
-          "pct": -1.61
+          "ltp": 10380.0,
+          "pct": 0.28
         },
         {
           "sym": "BHARATFORG",
           "name": "Bharat Forge Ltd.",
-          "ltp": 1932.8,
-          "pct": 0.03
+          "ltp": 1880.0,
+          "pct": -1.8
         },
         {
           "sym": "BOSCHLTD",
           "name": "Bosch Ltd.",
-          "ltp": 57950.0,
-          "pct": -0.26
+          "ltp": 56600.0,
+          "pct": -4.23
         },
         {
           "sym": "EICHERMOT",
           "name": "Eicher Motors Ltd.",
-          "ltp": 8356.0,
-          "pct": -0.88
+          "ltp": 8363.0,
+          "pct": -0.57
         },
         {
           "sym": "HEROMOTOCO",
           "name": "Hero MotoCorp Ltd.",
-          "ltp": 5253.0,
-          "pct": -0.39
+          "ltp": 5314.0,
+          "pct": -0.45
         },
         {
           "sym": "HYUNDAI",
           "name": "Hyundai Motor India Ltd.",
-          "ltp": 1900.0,
-          "pct": -1.61
+          "ltp": 1867.2,
+          "pct": -0.47
         },
         {
           "sym": "M&M",
           "name": "Mahindra & Mahindra Ltd.",
-          "ltp": 3492.4,
-          "pct": 0.09
+          "ltp": 3484.6,
+          "pct": 0.65
         },
         {
           "sym": "MARUTI",
           "name": "Maruti Suzuki India Ltd.",
-          "ltp": 13507.0,
-          "pct": -0.68
+          "ltp": 13639.0,
+          "pct": 0.46
         },
         {
           "sym": "MOTHERSON",
           "name": "Samvardhana Motherson International Ltd.",
-          "ltp": 169.0,
-          "pct": 0.37
+          "ltp": 164.79,
+          "pct": -0.83
         },
         {
           "sym": "SONACOMS",
           "name": "Sona BLW Precision Forgings Ltd.",
-          "ltp": 1005.0,
-          "pct": 2.45
+          "ltp": 985.0,
+          "pct": 0.08
         },
         {
           "sym": "TVSMOTOR",
           "name": "TVS Motor Company Ltd.",
-          "ltp": 4345.0,
-          "pct": 0.12
+          "ltp": 4258.0,
+          "pct": -2.12
         },
         {
           "sym": "TMPV",
           "name": "Tata Motors Passenger Vehicles Ltd.",
-          "ltp": 254.0,
-          "pct": -1.34
+          "ltp": 251.15,
+          "pct": -2.31
         },
         {
           "sym": "TIINDIA",
           "name": "Tube Investments of India Ltd.",
-          "ltp": 2107.0,
-          "pct": 0.7
+          "ltp": 2062.4,
+          "pct": -2.12
         },
         {
           "sym": "UNOMINDA",
           "name": "UNO Minda Ltd.",
-          "ltp": 1414.5,
-          "pct": -1.85
+          "ltp": 1339.2,
+          "pct": -2.75
         }
       ]
     },
@@ -1875,91 +1870,91 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftybanklist.csv",
       "count": 14,
-      "chg_pct": 0.52,
+      "chg_pct": -1.57,
       "members": [
         {
           "sym": "AUBANK",
           "name": "AU Small Finance Bank Ltd.",
-          "ltp": 957.0,
-          "pct": 0.05
+          "ltp": 953.9,
+          "pct": -0.46
         },
         {
           "sym": "AXISBANK",
           "name": "Axis Bank Ltd.",
-          "ltp": 1429.7,
-          "pct": -0.72
+          "ltp": 1392.5,
+          "pct": -0.92
         },
         {
           "sym": "BANKBARODA",
           "name": "Bank of Baroda",
-          "ltp": 291.15,
-          "pct": 1.38
+          "ltp": 288.95,
+          "pct": -4.64
         },
         {
           "sym": "CANBK",
           "name": "Canara Bank",
-          "ltp": 125.4,
-          "pct": -0.48
+          "ltp": 124.17,
+          "pct": -4.15
         },
         {
           "sym": "FEDERALBNK",
           "name": "Federal Bank Ltd.",
-          "ltp": 346.0,
-          "pct": 0.44
+          "ltp": 336.8,
+          "pct": -1.81
         },
         {
           "sym": "HDFCBANK",
           "name": "HDFC Bank Ltd.",
-          "ltp": 877.5,
-          "pct": -0.17
+          "ltp": 868.45,
+          "pct": -0.91
         },
         {
           "sym": "ICICIBANK",
           "name": "ICICI Bank Ltd.",
-          "ltp": 1659.5,
-          "pct": 1.6
+          "ltp": 1624.4,
+          "pct": -0.73
         },
         {
           "sym": "IDFCFIRSTB",
           "name": "IDFC First Bank Ltd.",
-          "ltp": 82.7,
-          "pct": 2.92
+          "ltp": 80.25,
+          "pct": -1.5
         },
         {
           "sym": "INDUSINDBK",
           "name": "IndusInd Bank Ltd.",
-          "ltp": 985.7,
-          "pct": 0.39
+          "ltp": 995.65,
+          "pct": -1.95
         },
         {
           "sym": "KOTAKBANK",
           "name": "Kotak Mahindra Bank Ltd.",
-          "ltp": 518.9,
-          "pct": 0.37
+          "ltp": 522.0,
+          "pct": 0.22
         },
         {
           "sym": "PNB",
           "name": "Punjab National Bank",
-          "ltp": 143.86,
-          "pct": 0.53
+          "ltp": 141.22,
+          "pct": -5.03
         },
         {
           "sym": "SBIN",
           "name": "State Bank of India",
-          "ltp": 1082.8,
-          "pct": 0.82
+          "ltp": 1083.0,
+          "pct": -2.61
         },
         {
           "sym": "UNIONBANK",
           "name": "Union Bank of India",
-          "ltp": 198.94,
-          "pct": 1.68
+          "ltp": 195.11,
+          "pct": -5.52
         },
         {
           "sym": "YESBANK",
           "name": "Yes Bank Ltd.",
-          "ltp": 17.73,
-          "pct": 0.0
+          "ltp": 18.47,
+          "pct": -0.59
         }
       ]
     },
@@ -1970,127 +1965,127 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyChemicals_list.csv",
       "count": 20,
-      "chg_pct": 0.45,
+      "chg_pct": -1.28,
       "members": [
         {
           "sym": "AARTIIND",
           "name": "Aarti Industries Ltd.",
-          "ltp": 448.25,
-          "pct": 2.54
+          "ltp": 460.55,
+          "pct": 1.36
         },
         {
           "sym": "ATUL",
           "name": "Atul Ltd.",
-          "ltp": 5006.5,
-          "pct": 0.53
+          "ltp": 4925.5,
+          "pct": -2.68
         },
         {
           "sym": "CHAMBLFERT",
           "name": "Chambal Fertilizers & Chemicals Ltd.",
-          "ltp": 337.4,
-          "pct": -1.36
+          "ltp": 340.95,
+          "pct": 0.63
         },
         {
           "sym": "COROMANDEL",
           "name": "Coromandel International Ltd.",
-          "ltp": 2095.5,
-          "pct": 1.93
+          "ltp": 2065.0,
+          "pct": -2.59
         },
         {
           "sym": "DEEPAKFERT",
           "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
-          "ltp": 1407.5,
-          "pct": 0.57
+          "ltp": 1392.4,
+          "pct": -1.99
         },
         {
           "sym": "DEEPAKNTR",
           "name": "Deepak Nitrite Ltd.",
-          "ltp": 1620.5,
-          "pct": -0.8
+          "ltp": 1630.7,
+          "pct": -0.97
         },
         {
           "sym": "FLUOROCHEM",
           "name": "Gujarat Fluorochemicals Ltd.",
-          "ltp": 5548.2,
-          "pct": 0.52
+          "ltp": 5543.9,
+          "pct": -1.13
         },
         {
           "sym": "HSCL",
           "name": "Himadri Speciality Chemical Ltd.",
-          "ltp": 585.2,
-          "pct": 2.39
+          "ltp": 559.0,
+          "pct": -2.16
         },
         {
           "sym": "JUBLINGREA",
           "name": "Jubilant Ingrevia Ltd.",
-          "ltp": 573.05,
-          "pct": 1.68
+          "ltp": 579.95,
+          "pct": 0.56
         },
         {
           "sym": "LINDEINDIA",
           "name": "Linde India Ltd.",
-          "ltp": 6215.5,
-          "pct": -1.12
+          "ltp": 6148.5,
+          "pct": -1.66
         },
         {
           "sym": "NAVINFLUOR",
           "name": "Navin Fluorine International Ltd.",
-          "ltp": 11959.0,
-          "pct": 2.31
+          "ltp": 11736.0,
+          "pct": -2.93
         },
         {
           "sym": "PCBL",
           "name": "PCBL Chemical Ltd.",
-          "ltp": 251.2,
-          "pct": -1.3
+          "ltp": 237.65,
+          "pct": -4.77
         },
         {
           "sym": "PIIND",
           "name": "PI Industries Ltd.",
-          "ltp": 1335.0,
-          "pct": 1.75
+          "ltp": 1321.9,
+          "pct": -0.44
         },
         {
           "sym": "PIDILITIND",
           "name": "Pidilite Industries Ltd.",
-          "ltp": 1600.7,
-          "pct": -1.68
+          "ltp": 1598.6,
+          "pct": -0.23
         },
         {
           "sym": "SRF",
           "name": "SRF Ltd.",
-          "ltp": 2668.0,
-          "pct": 1.48
+          "ltp": 2641.8,
+          "pct": -0.93
         },
         {
           "sym": "SOLARINDS",
           "name": "Solar Industries India Ltd.",
-          "ltp": 19900.0,
-          "pct": -0.43
+          "ltp": 19910.0,
+          "pct": -0.4
         },
         {
           "sym": "SUMICHEM",
           "name": "Sumitomo Chemical India Ltd.",
-          "ltp": 362.15,
-          "pct": 5.52
+          "ltp": 370.4,
+          "pct": -0.05
         },
         {
           "sym": "SWANCORP",
           "name": "Swan Corp Ltd.",
-          "ltp": 267.3,
-          "pct": -4.05
+          "ltp": 267.77,
+          "pct": -1.5
         },
         {
           "sym": "TATACHEM",
           "name": "Tata Chemicals Ltd.",
-          "ltp": 661.1,
-          "pct": -1.35
+          "ltp": 651.35,
+          "pct": -3.07
         },
         {
           "sym": "UPL",
           "name": "UPL Ltd.",
-          "ltp": 508.0,
-          "pct": -0.06
+          "ltp": 498.5,
+          "pct": -0.73
         }
       ]
     },
@@ -2101,91 +2096,91 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyconsumerdurableslist.csv",
       "count": 14,
-      "chg_pct": -0.05,
+      "chg_pct": -1.2,
       "members": [
         {
           "sym": "AMBER",
           "name": "Amber Enterprises India Ltd.",
-          "ltp": 6528.0,
-          "pct": -2.6
+          "ltp": 6425.5,
+          "pct": -1.37
         },
         {
           "sym": "BATAINDIA",
           "name": "Bata India Ltd.",
-          "ltp": 602.75,
-          "pct": 0.34
+          "ltp": 595.5,
+          "pct": -0.82
         },
         {
           "sym": "BLUESTARCO",
           "name": "Blue Star Ltd.",
-          "ltp": 1754.4,
-          "pct": 2.0
+          "ltp": 1689.6,
+          "pct": -5.09
         },
         {
           "sym": "CROMPTON",
           "name": "Crompton Greaves Consumer Electricals Ltd.",
-          "ltp": 210.0,
-          "pct": 2.64
+          "ltp": 226.5,
+          "pct": 4.22
         },
         {
           "sym": "DIXON",
           "name": "Dixon Technologies (India) Ltd.",
-          "ltp": 12680.0,
-          "pct": 1.38
+          "ltp": 12740.0,
+          "pct": -1.56
         },
         {
           "sym": "HAVELLS",
           "name": "Havells India Ltd.",
-          "ltp": 1080.0,
-          "pct": -0.41
+          "ltp": 1052.0,
+          "pct": -1.96
         },
         {
           "sym": "KAJARIACER",
           "name": "Kajaria Ceramics Ltd.",
-          "ltp": 1117.8,
-          "pct": -0.36
+          "ltp": 1130.1,
+          "pct": 0.7
         },
         {
           "sym": "KALYANKJIL",
           "name": "Kalyan Jewellers India Ltd.",
-          "ltp": 707.0,
-          "pct": 0.59
+          "ltp": 684.35,
+          "pct": -5.71
         },
         {
           "sym": "LGEINDIA",
           "name": "LG Electronics India Ltd.",
-          "ltp": 1778.0,
-          "pct": -0.59
+          "ltp": 1664.6,
+          "pct": -6.78
         },
         {
           "sym": "PGEL",
           "name": "PG Electroplast Ltd.",
-          "ltp": 561.5,
-          "pct": 0.15
+          "ltp": 541.45,
+          "pct": -4.34
         },
         {
           "sym": "THANGAMAYL",
           "name": "Thangamayil Jewellery Ltd.",
-          "ltp": 3587.9,
-          "pct": 3.3
+          "ltp": 3507.7,
+          "pct": -0.47
         },
         {
           "sym": "TITAN",
           "name": "Titan Company Ltd.",
-          "ltp": 4694.6,
-          "pct": -0.83
+          "ltp": 4742.0,
+          "pct": 1.7
         },
         {
           "sym": "VOLTAS",
           "name": "Voltas Ltd.",
-          "ltp": 1211.3,
-          "pct": -1.63
+          "ltp": 1176.3,
+          "pct": -2.06
         },
         {
           "sym": "WHIRLPOOL",
           "name": "Whirlpool of India Ltd.",
-          "ltp": 809.85,
-          "pct": 0.3
+          "ltp": 781.75,
+          "pct": -1.72
         }
       ]
     },
@@ -2196,97 +2191,97 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyfmcglist.csv",
       "count": 15,
-      "chg_pct": 0.35,
+      "chg_pct": -1.11,
       "members": [
         {
           "sym": "BRITANNIA",
           "name": "Britannia Industries Ltd.",
-          "ltp": 4880.0,
-          "pct": -1.11
+          "ltp": 4837.0,
+          "pct": -1.25
         },
         {
           "sym": "COLPAL",
           "name": "Colgate Palmolive (India) Ltd.",
-          "ltp": 1698.0,
-          "pct": -1.53
+          "ltp": 1685.0,
+          "pct": -1.75
         },
         {
           "sym": "DABUR",
           "name": "Dabur India Ltd.",
-          "ltp": 394.35,
-          "pct": -1.85
+          "ltp": 387.25,
+          "pct": -1.73
         },
         {
           "sym": "GODFRYPHLP",
           "name": "Godfrey Phillips India Ltd.",
-          "ltp": 1676.0,
-          "pct": 0.96
+          "ltp": 1629.9,
+          "pct": -1.58
         },
         {
           "sym": "GODREJCP",
           "name": "Godrej Consumer Products Ltd.",
-          "ltp": 895.9,
-          "pct": -1.17
+          "ltp": 876.0,
+          "pct": -1.53
         },
         {
           "sym": "HINDUNILVR",
           "name": "Hindustan Unilever Ltd.",
-          "ltp": 2167.0,
-          "pct": -0.37
+          "ltp": 2175.3,
+          "pct": -0.11
         },
         {
           "sym": "ITC",
           "name": "ITC Ltd.",
-          "ltp": 304.4,
-          "pct": 1.91
+          "ltp": 301.0,
+          "pct": -1.31
         },
         {
           "sym": "MARICO",
           "name": "Marico Ltd.",
-          "ltp": 957.35,
-          "pct": 0.76
+          "ltp": 950.0,
+          "pct": -2.26
         },
         {
           "sym": "NESTLEIND",
           "name": "Nestle India Ltd.",
-          "ltp": 1302.0,
-          "pct": -0.99
+          "ltp": 1310.0,
+          "pct": -0.61
         },
         {
           "sym": "PATANJALI",
           "name": "Patanjali Foods Ltd.",
-          "ltp": 313.0,
-          "pct": -5.15
+          "ltp": 306.0,
+          "pct": -1.73
         },
         {
           "sym": "RADICO",
           "name": "Radico Khaitan Ltd",
-          "ltp": 4422.4,
-          "pct": 0.62
+          "ltp": 4258.0,
+          "pct": -0.28
         },
         {
           "sym": "TATACONSUM",
           "name": "Tata Consumer Products Ltd.",
-          "ltp": 1149.0,
-          "pct": -0.34
+          "ltp": 1154.9,
+          "pct": -0.97
         },
         {
           "sym": "UBL",
           "name": "United Breweries Ltd.",
-          "ltp": 1290.6,
-          "pct": -0.78
+          "ltp": 1238.3,
+          "pct": -2.45
         },
         {
           "sym": "UNITDSPR",
           "name": "United Spirits Ltd.",
-          "ltp": 1405.1,
-          "pct": -1.05
+          "ltp": 1402.8,
+          "pct": -2.24
         },
         {
           "sym": "VBL",
           "name": "Varun Beverages Ltd.",
-          "ltp": 433.0,
-          "pct": 3.89
+          "ltp": 428.0,
+          "pct": -1.83
         }
       ]
     },
@@ -2297,127 +2292,127 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyfinancelist.csv",
       "count": 20,
-      "chg_pct": -0.06,
+      "chg_pct": -0.93,
       "members": [
         {
           "sym": "AXISBANK",
           "name": "Axis Bank Ltd.",
-          "ltp": 1429.7,
-          "pct": -0.72
+          "ltp": 1392.5,
+          "pct": -0.92
         },
         {
           "sym": "BSE",
           "name": "BSE Ltd.",
-          "ltp": 3953.0,
-          "pct": -2.11
+          "ltp": 4288.0,
+          "pct": -0.67
         },
         {
           "sym": "BAJFINANCE",
           "name": "Bajaj Finance Ltd.",
-          "ltp": 1072.6,
-          "pct": -0.61
+          "ltp": 1085.0,
+          "pct": -0.28
         },
         {
           "sym": "BAJAJFINSV",
           "name": "Bajaj Finserv Ltd.",
-          "ltp": 1855.0,
-          "pct": -0.93
+          "ltp": 1835.0,
+          "pct": -1.35
         },
         {
           "sym": "CHOLAFIN",
           "name": "Cholamandalam Investment and Finance Company Ltd.",
-          "ltp": 1741.9,
-          "pct": -0.22
+          "ltp": 1743.0,
+          "pct": -1.0
         },
         {
           "sym": "HDFCBANK",
           "name": "HDFC Bank Ltd.",
-          "ltp": 877.5,
-          "pct": -0.17
+          "ltp": 868.45,
+          "pct": -0.91
         },
         {
           "sym": "HDFCLIFE",
           "name": "HDFC Life Insurance Company Ltd.",
-          "ltp": 604.0,
-          "pct": -1.41
+          "ltp": 590.3,
+          "pct": -1.07
         },
         {
           "sym": "ICICIBANK",
           "name": "ICICI Bank Ltd.",
-          "ltp": 1659.5,
-          "pct": 1.6
+          "ltp": 1624.4,
+          "pct": -0.73
         },
         {
           "sym": "ICICIGI",
           "name": "ICICI Lombard General Insurance Company Ltd.",
-          "ltp": 1644.3,
-          "pct": -0.95
+          "ltp": 1638.0,
+          "pct": -0.73
         },
         {
           "sym": "JIOFIN",
           "name": "Jio Financial Services Ltd.",
-          "ltp": 211.2,
-          "pct": 0.31
+          "ltp": 204.5,
+          "pct": -2.67
         },
         {
           "sym": "KOTAKBANK",
           "name": "Kotak Mahindra Bank Ltd.",
-          "ltp": 518.9,
-          "pct": 0.37
+          "ltp": 522.0,
+          "pct": 0.22
         },
         {
           "sym": "LICHSGFIN",
           "name": "LIC Housing Finance Ltd.",
-          "ltp": 557.25,
-          "pct": -0.81
+          "ltp": 549.5,
+          "pct": -3.58
         },
         {
           "sym": "MFSL",
           "name": "Max Financial Services Ltd.",
-          "ltp": 1421.3,
-          "pct": -1.82
+          "ltp": 1426.0,
+          "pct": 0.76
         },
         {
           "sym": "MUTHOOTFIN",
           "name": "Muthoot Finance Ltd.",
-          "ltp": 2464.4,
-          "pct": -1.44
+          "ltp": 2463.7,
+          "pct": -0.05
         },
         {
           "sym": "PFC",
           "name": "Power Finance Corporation Ltd.",
-          "ltp": 311.3,
-          "pct": -0.61
+          "ltp": 308.4,
+          "pct": -2.19
         },
         {
           "sym": "RECLTD",
           "name": "REC Ltd.",
-          "ltp": 280.9,
-          "pct": -0.39
+          "ltp": 279.35,
+          "pct": -2.5
         },
         {
           "sym": "SBICARD",
           "name": "SBI Cards and Payment Services Ltd.",
-          "ltp": 560.0,
-          "pct": 1.18
+          "ltp": 547.5,
+          "pct": -1.86
         },
         {
           "sym": "SBILIFE",
           "name": "SBI Life Insurance Company Ltd.",
-          "ltp": 1812.5,
-          "pct": 0.47
+          "ltp": 1791.2,
+          "pct": -1.02
         },
         {
           "sym": "SHRIRAMFIN",
           "name": "Shriram Finance Ltd.",
-          "ltp": 871.6,
-          "pct": -1.84
+          "ltp": 883.9,
+          "pct": -0.57
         },
         {
           "sym": "SBIN",
           "name": "State Bank of India",
-          "ltp": 1082.8,
-          "pct": 0.82
+          "ltp": 1083.0,
+          "pct": -2.61
         }
       ]
     },
@@ -2428,127 +2423,127 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyhealthcarelist.csv",
       "count": 20,
-      "chg_pct": 1.27,
+      "chg_pct": -1.37,
       "members": [
         {
           "sym": "ABBOTINDIA",
           "name": "Abbott India Ltd.",
-          "ltp": 26790.0,
-          "pct": -0.5
+          "ltp": 26760.0,
+          "pct": -1.33
         },
         {
           "sym": "ALKEM",
           "name": "Alkem Laboratories Ltd.",
-          "ltp": 5219.5,
-          "pct": 0.18
+          "ltp": 5270.5,
+          "pct": -2.26
         },
         {
           "sym": "APOLLOHOSP",
           "name": "Apollo Hospitals Enterprise Ltd.",
-          "ltp": 9575.5,
-          "pct": 0.1
+          "ltp": 9596.0,
+          "pct": -0.33
         },
         {
           "sym": "AUROPHARMA",
           "name": "Aurobindo Pharma Ltd.",
-          "ltp": 1916.1,
-          "pct": 1.81
+          "ltp": 1939.2,
+          "pct": 0.51
         },
         {
           "sym": "BIOCON",
           "name": "Biocon Ltd.",
-          "ltp": 430.0,
-          "pct": 1.84
+          "ltp": 434.8,
+          "pct": -0.05
         },
         {
           "sym": "CIPLA",
           "name": "Cipla Ltd.",
-          "ltp": 1520.5,
-          "pct": 0.8
+          "ltp": 1525.6,
+          "pct": -4.02
         },
         {
           "sym": "DIVISLAB",
           "name": "Divi's Laboratories Ltd.",
-          "ltp": 12734.0,
-          "pct": 1.05
+          "ltp": 12600.0,
+          "pct": -0.43
         },
         {
           "sym": "DRREDDY",
           "name": "Dr. Reddy's Laboratories Ltd.",
-          "ltp": 1395.1,
-          "pct": 1.76
+          "ltp": 1327.0,
+          "pct": -4.24
         },
         {
           "sym": "FORTIS",
           "name": "Fortis Healthcare Ltd.",
-          "ltp": 894.7,
-          "pct": 0.73
+          "ltp": 893.75,
+          "pct": -1.74
         },
         {
           "sym": "GLAND",
           "name": "Gland Pharma Ltd.",
-          "ltp": 3353.1,
-          "pct": 0.75
+          "ltp": 3289.0,
+          "pct": -1.81
         },
         {
           "sym": "GLENMARK",
           "name": "Glenmark Pharmaceuticals Ltd.",
-          "ltp": 3291.0,
-          "pct": 5.31
+          "ltp": 3290.0,
+          "pct": 1.34
         },
         {
           "sym": "IPCALAB",
           "name": "Ipca Laboratories Ltd.",
-          "ltp": 1883.9,
-          "pct": 4.66
+          "ltp": 1818.3,
+          "pct": -2.93
         },
         {
           "sym": "KIMS",
           "name": "Krishna Institute of Medical Sciences Ltd.",
-          "ltp": 752.25,
-          "pct": 1.29
+          "ltp": 763.5,
+          "pct": 0.07
         },
         {
           "sym": "LAURUSLABS",
           "name": "Laurus Labs Ltd.",
-          "ltp": 2745.0,
-          "pct": 3.12
+          "ltp": 2690.6,
+          "pct": -1.07
         },
         {
           "sym": "LUPIN",
           "name": "Lupin Ltd.",
-          "ltp": 2202.1,
-          "pct": 2.38
+          "ltp": 2168.7,
+          "pct": -5.09
         },
         {
           "sym": "MANKIND",
           "name": "Mankind Pharma Ltd.",
-          "ltp": 2810.7,
-          "pct": 0.17
+          "ltp": 2796.6,
+          "pct": -1.27
         },
         {
           "sym": "MAXHEALTH",
           "name": "Max Healthcare Institute Ltd.",
-          "ltp": 1127.0,
-          "pct": 1.85
+          "ltp": 1136.5,
+          "pct": -0.56
         },
         {
           "sym": "SUNPHARMA",
           "name": "Sun Pharmaceutical Industries Ltd.",
-          "ltp": 2075.0,
-          "pct": -0.45
+          "ltp": 2160.0,
+          "pct": -0.5
         },
         {
           "sym": "TORNTPHARM",
           "name": "Torrent Pharmaceuticals Ltd.",
-          "ltp": 5176.5,
-          "pct": -0.15
+          "ltp": 5124.5,
+          "pct": -2.65
         },
         {
           "sym": "ZYDUSLIFE",
           "name": "Zydus Lifesciences Ltd.",
-          "ltp": 1333.5,
-          "pct": 6.41
+          "ltp": 1330.0,
+          "pct": -0.69
         }
       ]
     },
@@ -2559,67 +2554,67 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyitlist.csv",
       "count": 10,
-      "chg_pct": -2.1,
+      "chg_pct": 0.15,
       "members": [
         {
           "sym": "COFORGE",
           "name": "Coforge Ltd.",
-          "ltp": 2258.0,
-          "pct": 0.0
+          "ltp": 2309.0,
+          "pct": -0.9
         },
         {
           "sym": "HCLTECH",
           "name": "HCL Technologies Ltd.",
-          "ltp": 1433.5,
-          "pct": -1.95
+          "ltp": 1451.7,
+          "pct": 0.39
         },
         {
           "sym": "INFY",
           "name": "Infosys Ltd.",
-          "ltp": 1095.2,
-          "pct": -2.89
+          "ltp": 1115.0,
+          "pct": 1.47
         },
         {
           "sym": "LTM",
           "name": "LTM Ltd.",
-          "ltp": 4195.0,
-          "pct": -3.0
+          "ltp": 4187.0,
+          "pct": 0.62
         },
         {
           "sym": "MPHASIS",
           "name": "MphasiS Ltd.",
-          "ltp": 2415.0,
-          "pct": -1.91
+          "ltp": 2417.9,
+          "pct": 0.97
         },
         {
           "sym": "OFSS",
           "name": "Oracle Financial Services Software Ltd.",
-          "ltp": 9270.0,
-          "pct": -1.28
+          "ltp": 9525.0,
+          "pct": 1.57
         },
         {
           "sym": "PERSISTENT",
           "name": "Persistent Systems Ltd.",
-          "ltp": 6195.0,
-          "pct": -1.55
+          "ltp": 6330.0,
+          "pct": -1.54
         },
         {
           "sym": "TCS",
           "name": "Tata Consultancy Services Ltd.",
-          "ltp": 2495.0,
-          "pct": -2.62
+          "ltp": 2513.7,
+          "pct": -1.04
         },
         {
           "sym": "TECHM",
           "name": "Tech Mahindra Ltd.",
-          "ltp": 931.5,
-          "pct": -1.43
+          "ltp": 952.5,
+          "pct": -0.86
         },
         {
           "sym": "WIPRO",
           "name": "Wipro Ltd.",
-          "ltp": 187.7,
-          "pct": -0.51
+          "ltp": 189.6,
+          "pct": 1.5
         }
       ]
     },
@@ -2630,67 +2625,67 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymedialist.csv",
       "count": 10,
-      "chg_pct": 0.36,
+      "chg_pct": -0.45,
       "members": [
         {
           "sym": "DBCORP",
           "name": "D.B.Corp Ltd.",
-          "ltp": 140.15,
-          "pct": -0.66
+          "ltp": 139.08,
+          "pct": -0.76
         },
         {
           "sym": "MPSLTD",
           "name": "MPS Ltd.",
-          "ltp": 2030.1,
-          "pct": -1.12
+          "ltp": 1991.0,
+          "pct": 0.03
         },
         {
           "sym": "NAZARA",
           "name": "Nazara Technologies Ltd.",
-          "ltp": 362.95,
-          "pct": -1.89
+          "ltp": 393.2,
+          "pct": 6.34
         },
         {
           "sym": "NETWORK18",
           "name": "Network18 Media & Investments Ltd.",
-          "ltp": 23.42,
-          "pct": 0.73
+          "ltp": 23.19,
+          "pct": -1.02
         },
         {
           "sym": "PVRINOX",
           "name": "PVR INOX Ltd.",
-          "ltp": 1740.1,
-          "pct": 1.06
+          "ltp": 1671.4,
+          "pct": -2.41
         },
         {
           "sym": "PFOCUS",
           "name": "Prime Focus Ltd.",
-          "ltp": 242.47,
-          "pct": -1.55
+          "ltp": 251.07,
+          "pct": -0.23
         },
         {
           "sym": "SAREGAMA",
           "name": "Saregama India Ltd",
-          "ltp": 582.15,
-          "pct": 7.42
+          "ltp": 572.3,
+          "pct": -0.53
         },
         {
           "sym": "SUNTV",
           "name": "Sun TV Network Ltd.",
-          "ltp": 592.0,
-          "pct": 0.63
+          "ltp": 574.4,
+          "pct": -2.08
         },
         {
           "sym": "TIPSMUSIC",
           "name": "Tips Music Ltd.",
-          "ltp": 765.75,
-          "pct": 1.48
+          "ltp": 734.0,
+          "pct": -2.33
         },
         {
           "sym": "ZEEL",
           "name": "Zee Entertainment Enterprises Ltd.",
-          "ltp": 64.35,
-          "pct": -2.47
+          "ltp": 61.62,
+          "pct": -3.16
         }
       ]
     },
@@ -2701,97 +2696,97 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymetallist.csv",
       "count": 15,
-      "chg_pct": -0.48,
+      "chg_pct": -1.61,
       "members": [
         {
           "sym": "APLAPOLLO",
           "name": "APL Apollo Tubes Ltd.",
-          "ltp": 1670.0,
-          "pct": 5.05
+          "ltp": 1639.5,
+          "pct": -0.68
         },
         {
           "sym": "ADANIENT",
           "name": "Adani Enterprises Ltd.",
-          "ltp": 2401.7,
-          "pct": -0.92
+          "ltp": 2265.8,
+          "pct": -5.03
         },
         {
           "sym": "HINDALCO",
           "name": "Hindalco Industries Ltd.",
-          "ltp": 914.15,
-          "pct": -1.17
+          "ltp": 920.0,
+          "pct": -0.61
         },
         {
           "sym": "HINDCOPPER",
           "name": "Hindustan Copper Ltd.",
-          "ltp": 383.3,
-          "pct": 1.9
+          "ltp": 379.25,
+          "pct": -1.22
         },
         {
           "sym": "HINDZINC",
           "name": "Hindustan Zinc Ltd.",
-          "ltp": 537.8,
-          "pct": 1.0
+          "ltp": 536.5,
+          "pct": -1.88
         },
         {
           "sym": "JSWSTEEL",
           "name": "JSW Steel Ltd.",
-          "ltp": 1312.4,
-          "pct": -0.01
+          "ltp": 1300.5,
+          "pct": -1.88
         },
         {
           "sym": "JSL",
           "name": "Jindal Stainless Ltd.",
-          "ltp": 685.1,
-          "pct": -0.8
+          "ltp": 714.6,
+          "pct": 1.02
         },
         {
           "sym": "JINDALSTEL",
           "name": "Jindal Steel Ltd.",
-          "ltp": 1104.0,
-          "pct": 0.27
+          "ltp": 1092.3,
+          "pct": -0.64
         },
         {
           "sym": "LLOYDSME",
           "name": "Lloyds Metals And Energy Ltd.",
-          "ltp": 1575.1,
-          "pct": -0.31
+          "ltp": 1530.5,
+          "pct": -1.73
         },
         {
           "sym": "NMDC",
           "name": "NMDC Ltd.",
-          "ltp": 65.81,
-          "pct": -0.06
+          "ltp": 65.8,
+          "pct": -1.72
         },
         {
           "sym": "NATIONALUM",
           "name": "National Aluminium Co. Ltd.",
-          "ltp": 295.05,
-          "pct": 0.73
+          "ltp": 302.05,
+          "pct": -0.66
         },
         {
           "sym": "SAIL",
           "name": "Steel Authority of India Ltd.",
-          "ltp": 153.95,
-          "pct": -0.35
+          "ltp": 153.94,
+          "pct": -2.06
         },
         {
           "sym": "TATASTEEL",
           "name": "Tata Steel Ltd.",
-          "ltp": 162.11,
-          "pct": -0.09
+          "ltp": 160.91,
+          "pct": -1.31
         },
         {
           "sym": "VAML",
           "name": "Vedanta Aluminium Metal Ltd.",
-          "ltp": 365.0,
-          "pct": -5.1
+          "ltp": 345.15,
+          "pct": -1.15
         },
         {
           "sym": "VEDL",
           "name": "Vedanta Ltd.",
-          "ltp": 226.36,
-          "pct": -0.19
+          "ltp": 225.25,
+          "pct": -2.38
         }
       ]
     },
@@ -2802,187 +2797,187 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymidsmallfinancailservice_list.csv",
       "count": 30,
-      "chg_pct": 0.08,
+      "chg_pct": -1.48,
       "members": [
         {
           "sym": "360ONE",
           "name": "360 ONE WAM Ltd.",
-          "ltp": 1263.0,
-          "pct": 1.58
+          "ltp": 1267.9,
+          "pct": 0.23
         },
         {
           "sym": "AUBANK",
           "name": "AU Small Finance Bank Ltd.",
-          "ltp": 957.0,
-          "pct": 0.05
+          "ltp": 953.9,
+          "pct": -0.46
         },
         {
           "sym": "ABCAPITAL",
           "name": "Aditya Birla Capital Ltd.",
-          "ltp": 406.7,
-          "pct": -0.57
+          "ltp": 405.95,
+          "pct": -0.83
         },
         {
           "sym": "ANGELONE",
           "name": "Angel One Ltd.",
-          "ltp": 398.6,
-          "pct": 1.3
+          "ltp": 397.4,
+          "pct": -1.32
         },
         {
           "sym": "BANDHANBNK",
           "name": "Bandhan Bank Ltd.",
-          "ltp": 152.65,
-          "pct": 1.05
+          "ltp": 152.85,
+          "pct": -0.99
         },
         {
           "sym": "BANKINDIA",
           "name": "Bank of India",
-          "ltp": 164.82,
-          "pct": 0.93
+          "ltp": 160.8,
+          "pct": -6.51
         },
         {
           "sym": "CDSL",
           "name": "Central Depository Services (India) Ltd.",
-          "ltp": 1416.0,
-          "pct": 1.06
+          "ltp": 1403.6,
+          "pct": -0.9
         },
         {
           "sym": "CAMS",
           "name": "Computer Age Management Services Ltd.",
-          "ltp": 746.6,
-          "pct": 0.82
+          "ltp": 743.75,
+          "pct": -0.29
         },
         {
           "sym": "FEDERALBNK",
           "name": "Federal Bank Ltd.",
-          "ltp": 346.0,
-          "pct": 0.44
+          "ltp": 336.8,
+          "pct": -1.81
         },
         {
           "sym": "ICICILIFE",
           "name": "ICICI Life Insurance Ltd.",
-          "ltp": 455.2,
-          "pct": -2.56
+          "ltp": 454.85,
+          "pct": 0.65
         },
         {
           "sym": "ICICIGI",
           "name": "ICICI Lombard General Insurance Company Ltd.",
-          "ltp": 1644.3,
-          "pct": -0.95
+          "ltp": 1638.0,
+          "pct": -0.73
         },
         {
           "sym": "IDFCFIRSTB",
           "name": "IDFC First Bank Ltd.",
-          "ltp": 82.7,
-          "pct": 2.92
+          "ltp": 80.25,
+          "pct": -1.5
         },
         {
           "sym": "INDIANB",
           "name": "Indian Bank",
-          "ltp": 896.4,
-          "pct": 0.02
+          "ltp": 873.95,
+          "pct": -5.76
         },
         {
           "sym": "IEX",
           "name": "Indian Energy Exchange Ltd.",
-          "ltp": 109.15,
-          "pct": -2.11
+          "ltp": 108.15,
+          "pct": -1.75
         },
         {
           "sym": "INDUSINDBK",
           "name": "IndusInd Bank Ltd.",
-          "ltp": 985.7,
-          "pct": 0.39
+          "ltp": 995.65,
+          "pct": -1.95
         },
         {
           "sym": "KFINTECH",
           "name": "Kfin Technologies Ltd.",
-          "ltp": 995.45,
-          "pct": 0.66
+          "ltp": 1004.0,
+          "pct": -1.08
         },
         {
           "sym": "LTF",
           "name": "L&T Finance Ltd.",
-          "ltp": 263.45,
-          "pct": -0.81
+          "ltp": 263.95,
+          "pct": -1.25
         },
         {
           "sym": "LICHSGFIN",
           "name": "LIC Housing Finance Ltd.",
-          "ltp": 557.25,
-          "pct": -0.81
+          "ltp": 549.5,
+          "pct": -3.58
         },
         {
           "sym": "LICI",
           "name": "Life Insurance Corporation of India",
-          "ltp": 413.9,
-          "pct": -0.02
+          "ltp": 407.0,
+          "pct": -1.83
         },
         {
           "sym": "MANAPPURAM",
           "name": "Manappuram Finance Ltd.",
-          "ltp": 252.5,
-          "pct": -1.75
+          "ltp": 246.9,
+          "pct": -3.18
         },
         {
           "sym": "MFSL",
           "name": "Max Financial Services Ltd.",
-          "ltp": 1421.3,
-          "pct": -1.82
+          "ltp": 1426.0,
+          "pct": 0.76
         },
         {
           "sym": "MOTILALOFS",
           "name": "Motilal Oswal Financial Services Ltd.",
-          "ltp": 1286.7,
-          "pct": 2.35
+          "ltp": 1309.0,
+          "pct": -0.58
         },
         {
           "sym": "MCX",
           "name": "Multi Commodity Exchange of India Ltd.",
-          "ltp": 4053.0,
-          "pct": 2.48
+          "ltp": 4054.2,
+          "pct": -2.08
         },
         {
           "sym": "NAM-INDIA",
           "name": "Nippon Life India Asset Management Ltd.",
-          "ltp": 1008.4,
-          "pct": -1.52
+          "ltp": 1002.0,
+          "pct": 0.48
         },
         {
           "sym": "PAYTM",
           "name": "One 97 Communications Ltd.",
-          "ltp": 1660.8,
-          "pct": 0.63
+          "ltp": 1643.0,
+          "pct": -2.2
         },
         {
           "sym": "POLICYBZR",
           "name": "PB Fintech Ltd.",
-          "ltp": 1206.0,
-          "pct": -2.15
+          "ltp": 1243.5,
+          "pct": 0.61
         },
         {
           "sym": "PNBHOUSING",
           "name": "PNB Housing Finance Ltd.",
-          "ltp": 1129.9,
-          "pct": 0.01
+          "ltp": 1089.0,
+          "pct": -1.45
         },
         {
           "sym": "RECLTD",
           "name": "REC Ltd.",
-          "ltp": 280.9,
-          "pct": -0.39
+          "ltp": 279.35,
+          "pct": -2.5
         },
         {
           "sym": "SBICARD",
           "name": "SBI Cards and Payment Services Ltd.",
-          "ltp": 560.0,
-          "pct": 1.18
+          "ltp": 547.5,
+          "pct": -1.86
         },
         {
           "sym": "YESBANK",
           "name": "Yes Bank Ltd.",
-          "ltp": 17.73,
-          "pct": 0.0
+          "ltp": 18.47,
+          "pct": -0.59
         }
       ]
     },
@@ -2993,187 +2988,187 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymidsmallhealthcare_list.csv",
       "count": 30,
-      "chg_pct": 1.33,
+      "chg_pct": -1.42,
       "members": [
         {
           "sym": "ABBOTINDIA",
           "name": "Abbott India Ltd.",
-          "ltp": 26790.0,
-          "pct": -0.5
+          "ltp": 26760.0,
+          "pct": -1.33
         },
         {
           "sym": "ACUTAAS",
           "name": "Acutaas Chemicals Ltd.",
-          "ltp": 4208.0,
-          "pct": 0.07
+          "ltp": 4356.1,
+          "pct": 2.41
         },
         {
           "sym": "AJANTPHARM",
           "name": "Ajanta Pharmaceuticals Ltd.",
-          "ltp": 3329.7,
-          "pct": 1.37
+          "ltp": 3330.8,
+          "pct": -0.79
         },
         {
           "sym": "ALKEM",
           "name": "Alkem Laboratories Ltd.",
-          "ltp": 5219.5,
-          "pct": 0.18
+          "ltp": 5270.5,
+          "pct": -2.26
         },
         {
           "sym": "ANTHEM",
           "name": "Anthem Biosciences Ltd.",
-          "ltp": 1037.6,
-          "pct": 1.5
+          "ltp": 1025.5,
+          "pct": -2.69
         },
         {
           "sym": "ASTERDM",
           "name": "Aster DM Quality Care Ltd.",
-          "ltp": 860.4,
-          "pct": -1.43
+          "ltp": 854.55,
+          "pct": -2.89
         },
         {
           "sym": "AUROPHARMA",
           "name": "Aurobindo Pharma Ltd.",
-          "ltp": 1916.1,
-          "pct": 1.81
+          "ltp": 1939.2,
+          "pct": 0.51
         },
         {
           "sym": "BIOCON",
           "name": "Biocon Ltd.",
-          "ltp": 430.0,
-          "pct": 1.84
+          "ltp": 434.8,
+          "pct": -0.05
         },
         {
           "sym": "COHANCE",
           "name": "Cohance Lifesciences Ltd.",
-          "ltp": 565.4,
-          "pct": 4.55
+          "ltp": 555.4,
+          "pct": -1.71
         },
         {
           "sym": "LALPATHLAB",
           "name": "Dr. Lal Path Labs Ltd.",
-          "ltp": 2013.9,
-          "pct": -0.29
+          "ltp": 1955.9,
+          "pct": -1.51
         },
         {
           "sym": "FORTIS",
           "name": "Fortis Healthcare Ltd.",
-          "ltp": 894.7,
-          "pct": 0.73
+          "ltp": 893.75,
+          "pct": -1.74
         },
         {
           "sym": "GLAND",
           "name": "Gland Pharma Ltd.",
-          "ltp": 3353.1,
-          "pct": 0.75
+          "ltp": 3289.0,
+          "pct": -1.81
         },
         {
           "sym": "GLAXO",
           "name": "Glaxosmithkline Pharmaceuticals Ltd.",
-          "ltp": 2817.6,
-          "pct": 0.0
+          "ltp": 2771.7,
+          "pct": -0.99
         },
         {
           "sym": "GLENMARK",
           "name": "Glenmark Pharmaceuticals Ltd.",
-          "ltp": 3291.0,
-          "pct": 5.31
+          "ltp": 3290.0,
+          "pct": 1.34
         },
         {
           "sym": "MEDANTA",
           "name": "Global Health Ltd.",
-          "ltp": 1533.5,
-          "pct": 1.89
+          "ltp": 1564.8,
+          "pct": -1.97
         },
         {
           "sym": "GRANULES",
           "name": "Granules India Ltd.",
-          "ltp": 849.75,
-          "pct": -0.52
+          "ltp": 862.75,
+          "pct": -1.07
         },
         {
           "sym": "IPCALAB",
           "name": "Ipca Laboratories Ltd.",
-          "ltp": 1883.9,
-          "pct": 4.66
+          "ltp": 1818.3,
+          "pct": -2.93
         },
         {
           "sym": "KIMS",
           "name": "Krishna Institute of Medical Sciences Ltd.",
-          "ltp": 752.25,
-          "pct": 1.29
+          "ltp": 763.5,
+          "pct": 0.07
         },
         {
           "sym": "LAURUSLABS",
           "name": "Laurus Labs Ltd.",
-          "ltp": 2745.0,
-          "pct": 3.12
+          "ltp": 2690.6,
+          "pct": -1.07
         },
         {
           "sym": "LUPIN",
           "name": "Lupin Ltd.",
-          "ltp": 2202.1,
-          "pct": 2.38
+          "ltp": 2168.7,
+          "pct": -5.09
         },
         {
           "sym": "MANKIND",
           "name": "Mankind Pharma Ltd.",
-          "ltp": 2810.7,
-          "pct": 0.17
+          "ltp": 2796.6,
+          "pct": -1.27
         },
         {
           "sym": "NATCOPHARM",
           "name": "NATCO Pharma Ltd.",
-          "ltp": 835.25,
-          "pct": 1.4
+          "ltp": 853.75,
+          "pct": -3.16
         },
         {
           "sym": "NH",
           "name": "Narayana Hrudayalaya Ltd.",
-          "ltp": 2076.6,
-          "pct": 0.97
+          "ltp": 1977.5,
+          "pct": -6.54
         },
         {
           "sym": "NEULANDLAB",
           "name": "Neuland Laboratories Ltd.",
-          "ltp": 22950.0,
-          "pct": 0.44
+          "ltp": 22855.0,
+          "pct": -0.82
         },
         {
           "sym": "ONESOURCE",
           "name": "Onesource Specialty Pharma Ltd.",
-          "ltp": 1374.8,
-          "pct": -1.41
+          "ltp": 1352.4,
+          "pct": -1.81
         },
         {
           "sym": "PPLPHARMA",
           "name": "Piramal Pharma Ltd.",
-          "ltp": 266.0,
-          "pct": -1.01
+          "ltp": 269.74,
+          "pct": -1.47
         },
         {
           "sym": "POLYMED",
           "name": "Poly Medicure Ltd.",
-          "ltp": 1733.5,
-          "pct": 1.83
+          "ltp": 1885.8,
+          "pct": 2.81
         },
         {
           "sym": "SAILIFE",
           "name": "Sai Life Sciences Ltd.",
-          "ltp": 2157.0,
-          "pct": 4.26
+          "ltp": 2151.5,
+          "pct": 1.86
         },
         {
           "sym": "SYNGENE",
           "name": "Syngene International Ltd.",
-          "ltp": 437.1,
-          "pct": 4.85
+          "ltp": 428.65,
+          "pct": -3.37
         },
         {
           "sym": "WOCKPHARMA",
           "name": "Wockhardt Ltd.",
-          "ltp": 2247.7,
-          "pct": -0.21
+          "ltp": 2292.9,
+          "pct": -3.27
         }
       ]
     },
@@ -3184,127 +3179,127 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymidsmallitAndtelecom_list.csv",
       "count": 20,
-      "chg_pct": -0.58,
+      "chg_pct": 0.15,
       "members": [
         {
           "sym": "AFFLE",
           "name": "Affle 3i Ltd.",
-          "ltp": 1454.4,
-          "pct": -0.04
+          "ltp": 1581.3,
+          "pct": 9.44
         },
         {
           "sym": "BHARTIHEXA",
           "name": "Bharti Hexacom Ltd.",
-          "ltp": 1498.9,
-          "pct": -0.77
+          "ltp": 1475.2,
+          "pct": -0.36
         },
         {
           "sym": "COFORGE",
           "name": "Coforge Ltd.",
-          "ltp": 2258.0,
-          "pct": 0.0
+          "ltp": 2309.0,
+          "pct": -0.9
         },
         {
           "sym": "CYIENT",
           "name": "Cyient Ltd.",
-          "ltp": 1445.2,
-          "pct": -0.56
+          "ltp": 1464.8,
+          "pct": -0.44
         },
         {
           "sym": "HFCL",
           "name": "HFCL Ltd.",
-          "ltp": 176.66,
-          "pct": -3.78
+          "ltp": 175.77,
+          "pct": -2.39
         },
         {
           "sym": "HEXT",
           "name": "Hexaware Technologies Ltd.",
-          "ltp": 490.8,
-          "pct": -1.25
+          "ltp": 494.95,
+          "pct": -0.31
         },
         {
           "sym": "INDUSTOWER",
           "name": "Indus Towers Ltd.",
-          "ltp": 375.9,
-          "pct": -0.29
+          "ltp": 371.8,
+          "pct": 0.84
         },
         {
           "sym": "INTELLECT",
           "name": "Intellect Design Arena Ltd.",
-          "ltp": 506.7,
-          "pct": -2.5
+          "ltp": 503.65,
+          "pct": -1.86
         },
         {
           "sym": "IKS",
           "name": "Inventurus Knowledge Solutions Ltd.",
-          "ltp": 1522.3,
-          "pct": -1.97
+          "ltp": 1518.3,
+          "pct": 2.36
         },
         {
           "sym": "KPITTECH",
           "name": "KPIT Technologies Ltd.",
-          "ltp": 554.0,
-          "pct": 3.33
+          "ltp": 561.75,
+          "pct": -1.03
         },
         {
           "sym": "LTTS",
           "name": "L&T Technology Services Ltd.",
-          "ltp": 4461.9,
-          "pct": -0.79
+          "ltp": 4508.6,
+          "pct": -0.37
         },
         {
           "sym": "MPHASIS",
           "name": "MphasiS Ltd.",
-          "ltp": 2415.0,
-          "pct": -1.91
+          "ltp": 2417.9,
+          "pct": 0.97
         },
         {
           "sym": "NETWEB",
           "name": "Netweb Technologies India Ltd.",
-          "ltp": 4395.2,
-          "pct": 0.56
+          "ltp": 4474.5,
+          "pct": -0.81
         },
         {
           "sym": "OFSS",
           "name": "Oracle Financial Services Software Ltd.",
-          "ltp": 9270.0,
-          "pct": -1.28
+          "ltp": 9525.0,
+          "pct": 1.57
         },
         {
           "sym": "PERSISTENT",
           "name": "Persistent Systems Ltd.",
-          "ltp": 6195.0,
-          "pct": -1.55
+          "ltp": 6330.0,
+          "pct": -1.54
         },
         {
           "sym": "SAGILITY",
           "name": "Sagility Ltd.",
-          "ltp": 43.55,
-          "pct": -0.75
+          "ltp": 43.24,
+          "pct": 0.44
         },
         {
           "sym": "TATACOMM",
           "name": "Tata Communications Ltd.",
-          "ltp": 1805.3,
-          "pct": -1.86
+          "ltp": 1753.5,
+          "pct": -2.08
         },
         {
           "sym": "TATAELXSI",
           "name": "Tata Elxsi Ltd.",
-          "ltp": 3798.3,
-          "pct": 3.82
+          "ltp": 3800.0,
+          "pct": 1.06
         },
         {
           "sym": "TATATECH",
           "name": "Tata Technologies Ltd.",
-          "ltp": 685.7,
-          "pct": -1.42
+          "ltp": 663.75,
+          "pct": -1.88
         },
         {
           "sym": "ZENSARTECH",
           "name": "Zensar Technolgies Ltd.",
-          "ltp": 562.65,
-          "pct": 1.38
+          "ltp": 564.0,
+          "pct": 0.37
         }
       ]
     },
@@ -3315,97 +3310,97 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyoilgaslist.csv",
       "count": 15,
-      "chg_pct": 0.52,
+      "chg_pct": -0.29,
       "members": [
         {
           "sym": "ATGL",
           "name": "Adani Total Gas Ltd.",
-          "ltp": 516.8,
-          "pct": -0.86
+          "ltp": 506.0,
+          "pct": -1.59
         },
         {
           "sym": "AEGISLOG",
           "name": "Aegis Logistics Ltd.",
-          "ltp": 1396.3,
-          "pct": 3.44
+          "ltp": 1479.0,
+          "pct": 0.71
         },
         {
           "sym": "AEGISVOPAK",
           "name": "Aegis Vopak Terminals Ltd.",
-          "ltp": 311.9,
-          "pct": 0.91
+          "ltp": 312.65,
+          "pct": 0.1
         },
         {
           "sym": "BPCL",
           "name": "Bharat Petroleum Corporation Ltd.",
-          "ltp": 295.3,
-          "pct": -0.59
+          "ltp": 297.0,
+          "pct": -0.07
         },
         {
           "sym": "CASTROLIND",
           "name": "Castrol India Ltd.",
-          "ltp": 190.88,
-          "pct": -0.65
+          "ltp": 191.01,
+          "pct": -0.01
         },
         {
           "sym": "CHENNPETRO",
           "name": "Chennai Petroleum Corporation Ltd.",
-          "ltp": 1144.3,
-          "pct": 1.24
+          "ltp": 1204.9,
+          "pct": 4.3
         },
         {
           "sym": "GAIL",
           "name": "GAIL (India) Ltd.",
-          "ltp": 187.01,
-          "pct": -0.13
+          "ltp": 186.5,
+          "pct": -1.6
         },
         {
           "sym": "HINDPETRO",
           "name": "Hindustan Petroleum Corporation Ltd.",
-          "ltp": 390.75,
-          "pct": 0.06
+          "ltp": 390.25,
+          "pct": -0.7
         },
         {
           "sym": "IOC",
           "name": "Indian Oil Corporation Ltd.",
-          "ltp": 142.42,
-          "pct": -0.36
+          "ltp": 144.0,
+          "pct": -0.69
         },
         {
           "sym": "IGL",
           "name": "Indraprastha Gas Ltd.",
-          "ltp": 146.45,
-          "pct": 0.38
+          "ltp": 145.26,
+          "pct": -0.26
         },
         {
           "sym": "MGL",
           "name": "Mahanagar Gas Ltd.",
-          "ltp": 1117.4,
-          "pct": -0.24
+          "ltp": 1119.3,
+          "pct": -0.04
         },
         {
           "sym": "ONGC",
           "name": "Oil & Natural Gas Corporation Ltd.",
-          "ltp": 215.5,
-          "pct": 0.46
+          "ltp": 216.87,
+          "pct": -0.06
         },
         {
           "sym": "OIL",
           "name": "Oil India Ltd.",
-          "ltp": 423.6,
-          "pct": 1.01
+          "ltp": 425.5,
+          "pct": -1.39
         },
         {
           "sym": "PETRONET",
           "name": "Petronet LNG Ltd.",
-          "ltp": 335.5,
-          "pct": 2.82
+          "ltp": 332.5,
+          "pct": -2.22
         },
         {
           "sym": "RELIANCE",
           "name": "Reliance Industries Ltd.",
-          "ltp": 1244.0,
-          "pct": 0.32
+          "ltp": 1235.5,
+          "pct": -0.84
         }
       ]
     },
@@ -3416,79 +3411,79 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftypsubanklist.csv",
       "count": 12,
-      "chg_pct": 0.58,
+      "chg_pct": -4.3,
       "members": [
         {
           "sym": "BANKBARODA",
           "name": "Bank of Baroda",
-          "ltp": 291.15,
-          "pct": 1.38
+          "ltp": 288.95,
+          "pct": -4.64
         },
         {
           "sym": "BANKINDIA",
           "name": "Bank of India",
-          "ltp": 164.82,
-          "pct": 0.93
+          "ltp": 160.8,
+          "pct": -6.51
         },
         {
           "sym": "MAHABANK",
           "name": "Bank of Maharashtra",
-          "ltp": 93.56,
-          "pct": -1.36
+          "ltp": 87.84,
+          "pct": -6.55
         },
         {
           "sym": "CANBK",
           "name": "Canara Bank",
-          "ltp": 125.4,
-          "pct": -0.48
+          "ltp": 124.17,
+          "pct": -4.15
         },
         {
           "sym": "CENTRALBK",
           "name": "Central Bank of India",
-          "ltp": 32.43,
-          "pct": -1.01
+          "ltp": 31.86,
+          "pct": -4.55
         },
         {
           "sym": "INDIANB",
           "name": "Indian Bank",
-          "ltp": 896.4,
-          "pct": 0.02
+          "ltp": 873.95,
+          "pct": -5.76
         },
         {
           "sym": "IOB",
           "name": "Indian Overseas Bank",
-          "ltp": 29.43,
-          "pct": -0.94
+          "ltp": 28.31,
+          "pct": -3.54
         },
         {
           "sym": "PSB",
           "name": "Punjab & Sind Bank",
-          "ltp": 20.19,
-          "pct": -1.03
+          "ltp": 20.04,
+          "pct": -2.72
         },
         {
           "sym": "PNB",
           "name": "Punjab National Bank",
-          "ltp": 143.86,
-          "pct": 0.53
+          "ltp": 141.22,
+          "pct": -5.03
         },
         {
           "sym": "SBIN",
           "name": "State Bank of India",
-          "ltp": 1082.8,
-          "pct": 0.82
+          "ltp": 1083.0,
+          "pct": -2.61
         },
         {
           "sym": "UCOBANK",
           "name": "UCO Bank",
-          "ltp": 23.14,
-          "pct": -0.9
+          "ltp": 22.85,
+          "pct": -1.64
         },
         {
           "sym": "UNIONBANK",
           "name": "Union Bank of India",
-          "ltp": 198.94,
-          "pct": 1.68
+          "ltp": 195.11,
+          "pct": -5.52
         }
       ]
     },
@@ -3499,127 +3494,127 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftypharmalist.csv",
       "count": 20,
-      "chg_pct": 1.37,
+      "chg_pct": -1.47,
       "members": [
         {
           "sym": "ABBOTINDIA",
           "name": "Abbott India Ltd.",
-          "ltp": 26790.0,
-          "pct": -0.5
+          "ltp": 26760.0,
+          "pct": -1.33
         },
         {
           "sym": "AJANTPHARM",
           "name": "Ajanta Pharmaceuticals Ltd.",
-          "ltp": 3329.7,
-          "pct": 1.37
+          "ltp": 3330.8,
+          "pct": -0.79
         },
         {
           "sym": "ALKEM",
           "name": "Alkem Laboratories Ltd.",
-          "ltp": 5219.5,
-          "pct": 0.18
+          "ltp": 5270.5,
+          "pct": -2.26
         },
         {
           "sym": "AUROPHARMA",
           "name": "Aurobindo Pharma Ltd.",
-          "ltp": 1916.1,
-          "pct": 1.81
+          "ltp": 1939.2,
+          "pct": 0.51
         },
         {
           "sym": "BIOCON",
           "name": "Biocon Ltd.",
-          "ltp": 430.0,
-          "pct": 1.84
+          "ltp": 434.8,
+          "pct": -0.05
         },
         {
           "sym": "CIPLA",
           "name": "Cipla Ltd.",
-          "ltp": 1520.5,
-          "pct": 0.8
+          "ltp": 1525.6,
+          "pct": -4.02
         },
         {
           "sym": "DIVISLAB",
           "name": "Divi's Laboratories Ltd.",
-          "ltp": 12734.0,
-          "pct": 1.05
+          "ltp": 12600.0,
+          "pct": -0.43
         },
         {
           "sym": "DRREDDY",
           "name": "Dr. Reddy's Laboratories Ltd.",
-          "ltp": 1395.1,
-          "pct": 1.76
+          "ltp": 1327.0,
+          "pct": -4.24
         },
         {
           "sym": "GLAND",
           "name": "Gland Pharma Ltd.",
-          "ltp": 3353.1,
-          "pct": 0.75
+          "ltp": 3289.0,
+          "pct": -1.81
         },
         {
           "sym": "GLENMARK",
           "name": "Glenmark Pharmaceuticals Ltd.",
-          "ltp": 3291.0,
-          "pct": 5.31
+          "ltp": 3290.0,
+          "pct": 1.34
         },
         {
           "sym": "IPCALAB",
           "name": "Ipca Laboratories Ltd.",
-          "ltp": 1883.9,
-          "pct": 4.66
+          "ltp": 1818.3,
+          "pct": -2.93
         },
         {
           "sym": "LAURUSLABS",
           "name": "Laurus Labs Ltd.",
-          "ltp": 2745.0,
-          "pct": 3.12
+          "ltp": 2690.6,
+          "pct": -1.07
         },
         {
           "sym": "LUPIN",
           "name": "Lupin Ltd.",
-          "ltp": 2202.1,
-          "pct": 2.38
+          "ltp": 2168.7,
+          "pct": -5.09
         },
         {
           "sym": "MANKIND",
           "name": "Mankind Pharma Ltd.",
-          "ltp": 2810.7,
-          "pct": 0.17
+          "ltp": 2796.6,
+          "pct": -1.27
         },
         {
           "sym": "PPLPHARMA",
           "name": "Piramal Pharma Ltd.",
-          "ltp": 266.0,
-          "pct": -1.01
+          "ltp": 269.74,
+          "pct": -1.47
         },
         {
           "sym": "SAILIFE",
           "name": "Sai Life Sciences Ltd.",
-          "ltp": 2157.0,
-          "pct": 4.26
+          "ltp": 2151.5,
+          "pct": 1.86
         },
         {
           "sym": "SUNPHARMA",
           "name": "Sun Pharmaceutical Industries Ltd.",
-          "ltp": 2075.0,
-          "pct": -0.45
+          "ltp": 2160.0,
+          "pct": -0.5
         },
         {
           "sym": "TORNTPHARM",
           "name": "Torrent Pharmaceuticals Ltd.",
-          "ltp": 5176.5,
-          "pct": -0.15
+          "ltp": 5124.5,
+          "pct": -2.65
         },
         {
           "sym": "WOCKPHARMA",
           "name": "Wockhardt Ltd.",
-          "ltp": 2247.7,
-          "pct": -0.21
+          "ltp": 2292.9,
+          "pct": -3.27
         },
         {
           "sym": "ZYDUSLIFE",
           "name": "Zydus Lifesciences Ltd.",
-          "ltp": 1333.5,
-          "pct": 6.41
+          "ltp": 1330.0,
+          "pct": -0.69
         }
       ]
     },
@@ -3630,67 +3625,67 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_nifty_privatebanklist.csv",
       "count": 10,
-      "chg_pct": 0.83,
+      "chg_pct": -1.15,
       "members": [
         {
           "sym": "AXISBANK",
           "name": "Axis Bank Ltd.",
-          "ltp": 1429.7,
-          "pct": -0.72
+          "ltp": 1392.5,
+          "pct": -0.92
         },
         {
           "sym": "BANDHANBNK",
           "name": "Bandhan Bank Ltd.",
-          "ltp": 152.65,
-          "pct": 1.05
+          "ltp": 152.85,
+          "pct": -0.99
         },
         {
           "sym": "FEDERALBNK",
           "name": "Federal Bank Ltd.",
-          "ltp": 346.0,
-          "pct": 0.44
+          "ltp": 336.8,
+          "pct": -1.81
         },
         {
           "sym": "HDFCBANK",
           "name": "HDFC Bank Ltd.",
-          "ltp": 877.5,
-          "pct": -0.17
+          "ltp": 868.45,
+          "pct": -0.91
         },
         {
           "sym": "ICICIBANK",
           "name": "ICICI Bank Ltd.",
-          "ltp": 1659.5,
-          "pct": 1.6
+          "ltp": 1624.4,
+          "pct": -0.73
         },
         {
           "sym": "IDFCFIRSTB",
           "name": "IDFC First Bank Ltd.",
-          "ltp": 82.7,
-          "pct": 2.92
+          "ltp": 80.25,
+          "pct": -1.5
         },
         {
           "sym": "INDUSINDBK",
           "name": "IndusInd Bank Ltd.",
-          "ltp": 985.7,
-          "pct": 0.39
+          "ltp": 995.65,
+          "pct": -1.95
         },
         {
           "sym": "KOTAKBANK",
           "name": "Kotak Mahindra Bank Ltd.",
-          "ltp": 518.9,
-          "pct": 0.37
+          "ltp": 522.0,
+          "pct": 0.22
         },
         {
           "sym": "RBLBANK",
           "name": "RBL Bank Ltd.",
-          "ltp": 415.3,
-          "pct": 2.42
+          "ltp": 408.45,
+          "pct": -2.34
         },
         {
           "sym": "YESBANK",
           "name": "Yes Bank Ltd.",
-          "ltp": 17.73,
-          "pct": 0.0
+          "ltp": 18.47,
+          "pct": -0.59
         }
       ]
     },
@@ -3701,67 +3696,67 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyrealtylist.csv",
       "count": 10,
-      "chg_pct": -0.28,
+      "chg_pct": -0.07,
       "members": [
         {
           "sym": "ABREL",
           "name": "Aditya Birla Real Estate Ltd.",
-          "ltp": 1262.9,
-          "pct": 2.02
+          "ltp": 1283.8,
+          "pct": 1.6
         },
         {
           "sym": "ANANTRAJ",
           "name": "Anant Raj Ltd.",
-          "ltp": 409.85,
-          "pct": -1.34
+          "ltp": 404.85,
+          "pct": -1.53
         },
         {
           "sym": "BRIGADE",
           "name": "Brigade Enterprises Ltd.",
-          "ltp": 601.4,
-          "pct": 0.8
+          "ltp": 570.25,
+          "pct": -1.57
         },
         {
           "sym": "DLF",
           "name": "DLF Ltd.",
-          "ltp": 807.05,
-          "pct": 1.26
+          "ltp": 791.1,
+          "pct": -0.24
         },
         {
           "sym": "GODREJPROP",
           "name": "Godrej Properties Ltd.",
-          "ltp": 1860.0,
-          "pct": -2.67
+          "ltp": 1815.0,
+          "pct": -1.61
         },
         {
           "sym": "LODHA",
           "name": "Lodha Developers Ltd.",
-          "ltp": 1235.0,
-          "pct": -1.12
+          "ltp": 1250.0,
+          "pct": 1.63
         },
         {
           "sym": "OBEROIRLTY",
           "name": "Oberoi Realty Ltd.",
-          "ltp": 1852.0,
-          "pct": -0.18
+          "ltp": 1803.0,
+          "pct": -2.03
         },
         {
           "sym": "PHOENIXLTD",
           "name": "Phoenix Mills Ltd.",
-          "ltp": 2306.0,
-          "pct": 0.56
+          "ltp": 2237.0,
+          "pct": 1.62
         },
         {
           "sym": "PRESTIGE",
           "name": "Prestige Estates Projects Ltd.",
-          "ltp": 1698.9,
-          "pct": -2.18
+          "ltp": 1644.2,
+          "pct": -0.93
         },
         {
           "sym": "SOBHA",
           "name": "Sobha Ltd.",
-          "ltp": 1315.1,
-          "pct": 1.9
+          "ltp": 1317.6,
+          "pct": -0.68
         }
       ]
     },
@@ -3772,271 +3767,271 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_nifty500Healthcare_list.csv",
       "count": 44,
-      "chg_pct": 1.28,
+      "chg_pct": -1.6,
       "members": [
         {
           "sym": "ABBOTINDIA",
           "name": "Abbott India Ltd.",
-          "ltp": 26790.0,
-          "pct": -0.5
+          "ltp": 26760.0,
+          "pct": -1.33
         },
         {
           "sym": "ACUTAAS",
           "name": "Acutaas Chemicals Ltd.",
-          "ltp": 4208.0,
-          "pct": 0.07
+          "ltp": 4356.1,
+          "pct": 2.41
         },
         {
           "sym": "AJANTPHARM",
           "name": "Ajanta Pharmaceuticals Ltd.",
-          "ltp": 3329.7,
-          "pct": 1.37
+          "ltp": 3330.8,
+          "pct": -0.79
         },
         {
           "sym": "ALKEM",
           "name": "Alkem Laboratories Ltd.",
-          "ltp": 5219.5,
-          "pct": 0.18
+          "ltp": 5270.5,
+          "pct": -2.26
         },
         {
           "sym": "ANTHEM",
           "name": "Anthem Biosciences Ltd.",
-          "ltp": 1037.6,
-          "pct": 1.5
+          "ltp": 1025.5,
+          "pct": -2.69
         },
         {
           "sym": "APOLLOHOSP",
           "name": "Apollo Hospitals Enterprise Ltd.",
-          "ltp": 9575.5,
-          "pct": 0.1
+          "ltp": 9596.0,
+          "pct": -0.33
         },
         {
           "sym": "ASTERDM",
           "name": "Aster DM Quality Care Ltd.",
-          "ltp": 860.4,
-          "pct": -1.43
+          "ltp": 854.55,
+          "pct": -2.89
         },
         {
           "sym": "AUROPHARMA",
           "name": "Aurobindo Pharma Ltd.",
-          "ltp": 1916.1,
-          "pct": 1.81
+          "ltp": 1939.2,
+          "pct": 0.51
         },
         {
           "sym": "BIOCON",
           "name": "Biocon Ltd.",
-          "ltp": 430.0,
-          "pct": 1.84
+          "ltp": 434.8,
+          "pct": -0.05
         },
         {
           "sym": "CAPLIPOINT",
           "name": "Caplin Point Laboratories Ltd.",
-          "ltp": 2113.4,
-          "pct": 3.44
+          "ltp": 2016.0,
+          "pct": -1.28
         },
         {
           "sym": "CIPLA",
           "name": "Cipla Ltd.",
-          "ltp": 1520.5,
-          "pct": 0.8
+          "ltp": 1525.6,
+          "pct": -4.02
         },
         {
           "sym": "COHANCE",
           "name": "Cohance Lifesciences Ltd.",
-          "ltp": 565.4,
-          "pct": 4.55
+          "ltp": 555.4,
+          "pct": -1.71
         },
         {
           "sym": "CONCORDBIO",
           "name": "Concord Biotech Ltd.",
-          "ltp": 585.4,
-          "pct": 0.22
+          "ltp": 578.1,
+          "pct": -2.03
         },
         {
           "sym": "DIVISLAB",
           "name": "Divi's Laboratories Ltd.",
-          "ltp": 12734.0,
-          "pct": 1.05
+          "ltp": 12600.0,
+          "pct": -0.43
         },
         {
           "sym": "LALPATHLAB",
           "name": "Dr. Lal Path Labs Ltd.",
-          "ltp": 2013.9,
-          "pct": -0.29
+          "ltp": 1955.9,
+          "pct": -1.51
         },
         {
           "sym": "DRREDDY",
           "name": "Dr. Reddy's Laboratories Ltd.",
-          "ltp": 1395.1,
-          "pct": 1.76
+          "ltp": 1327.0,
+          "pct": -4.24
         },
         {
           "sym": "EMCURE",
           "name": "Emcure Pharmaceuticals Ltd.",
-          "ltp": 2207.5,
-          "pct": 1.35
+          "ltp": 2216.2,
+          "pct": -4.67
         },
         {
           "sym": "FORTIS",
           "name": "Fortis Healthcare Ltd.",
-          "ltp": 894.7,
-          "pct": 0.73
+          "ltp": 893.75,
+          "pct": -1.74
         },
         {
           "sym": "GLAND",
           "name": "Gland Pharma Ltd.",
-          "ltp": 3353.1,
-          "pct": 0.75
+          "ltp": 3289.0,
+          "pct": -1.81
         },
         {
           "sym": "GLAXO",
           "name": "Glaxosmithkline Pharmaceuticals Ltd.",
-          "ltp": 2817.6,
-          "pct": 0.0
+          "ltp": 2771.7,
+          "pct": -0.99
         },
         {
           "sym": "GLENMARK",
           "name": "Glenmark Pharmaceuticals Ltd.",
-          "ltp": 3291.0,
-          "pct": 5.31
+          "ltp": 3290.0,
+          "pct": 1.34
         },
         {
           "sym": "MEDANTA",
           "name": "Global Health Ltd.",
-          "ltp": 1533.5,
-          "pct": 1.89
+          "ltp": 1564.8,
+          "pct": -1.97
         },
         {
           "sym": "GRANULES",
           "name": "Granules India Ltd.",
-          "ltp": 849.75,
-          "pct": -0.52
+          "ltp": 862.75,
+          "pct": -1.07
         },
         {
           "sym": "IPCALAB",
           "name": "Ipca Laboratories Ltd.",
-          "ltp": 1883.9,
-          "pct": 4.66
+          "ltp": 1818.3,
+          "pct": -2.93
         },
         {
           "sym": "KIMS",
           "name": "Krishna Institute of Medical Sciences Ltd.",
-          "ltp": 752.25,
-          "pct": 1.29
+          "ltp": 763.5,
+          "pct": 0.07
         },
         {
           "sym": "LAURUSLABS",
           "name": "Laurus Labs Ltd.",
-          "ltp": 2745.0,
-          "pct": 3.12
+          "ltp": 2690.6,
+          "pct": -1.07
         },
         {
           "sym": "LUPIN",
           "name": "Lupin Ltd.",
-          "ltp": 2202.1,
-          "pct": 2.38
+          "ltp": 2168.7,
+          "pct": -5.09
         },
         {
           "sym": "MANKIND",
           "name": "Mankind Pharma Ltd.",
-          "ltp": 2810.7,
-          "pct": 0.17
+          "ltp": 2796.6,
+          "pct": -1.27
         },
         {
           "sym": "MAXHEALTH",
           "name": "Max Healthcare Institute Ltd.",
-          "ltp": 1127.0,
-          "pct": 1.85
+          "ltp": 1136.5,
+          "pct": -0.56
         },
         {
           "sym": "NATCOPHARM",
           "name": "NATCO Pharma Ltd.",
-          "ltp": 835.25,
-          "pct": 1.4
+          "ltp": 853.75,
+          "pct": -3.16
         },
         {
           "sym": "NH",
           "name": "Narayana Hrudayalaya Ltd.",
-          "ltp": 2076.6,
-          "pct": 0.97
+          "ltp": 1977.5,
+          "pct": -6.54
         },
         {
           "sym": "NEULANDLAB",
           "name": "Neuland Laboratories Ltd.",
-          "ltp": 22950.0,
-          "pct": 0.44
+          "ltp": 22855.0,
+          "pct": -0.82
         },
         {
           "sym": "ONESOURCE",
           "name": "Onesource Specialty Pharma Ltd.",
-          "ltp": 1374.8,
-          "pct": -1.41
+          "ltp": 1352.4,
+          "pct": -1.81
         },
         {
           "sym": "PPLPHARMA",
           "name": "Piramal Pharma Ltd.",
-          "ltp": 266.0,
-          "pct": -1.01
+          "ltp": 269.74,
+          "pct": -1.47
         },
         {
           "sym": "POLYMED",
           "name": "Poly Medicure Ltd.",
-          "ltp": 1733.5,
-          "pct": 1.83
+          "ltp": 1885.8,
+          "pct": 2.81
         },
         {
           "sym": "RAINBOW",
           "name": "Rainbow Childrens Medicare Ltd.",
-          "ltp": 1304.0,
-          "pct": -1.67
+          "ltp": 1342.8,
+          "pct": 0.83
         },
         {
           "sym": "RUBICON",
           "name": "Rubicon Research Ltd.",
-          "ltp": 2158.0,
-          "pct": 1.28
+          "ltp": 2079.4,
+          "pct": -5.09
         },
         {
           "sym": "SAILIFE",
           "name": "Sai Life Sciences Ltd.",
-          "ltp": 2157.0,
-          "pct": 4.26
+          "ltp": 2151.5,
+          "pct": 1.86
         },
         {
           "sym": "SUNPHARMA",
           "name": "Sun Pharmaceutical Industries Ltd.",
-          "ltp": 2075.0,
-          "pct": -0.45
+          "ltp": 2160.0,
+          "pct": -0.5
         },
         {
           "sym": "SYNGENE",
           "name": "Syngene International Ltd.",
-          "ltp": 437.1,
-          "pct": 4.85
+          "ltp": 428.65,
+          "pct": -3.37
         },
         {
           "sym": "TORNTPHARM",
           "name": "Torrent Pharmaceuticals Ltd.",
-          "ltp": 5176.5,
-          "pct": -0.15
+          "ltp": 5124.5,
+          "pct": -2.65
         },
         {
           "sym": "VIJAYA",
           "name": "Vijaya Diagnostic Centre Ltd.",
-          "ltp": 1565.3,
-          "pct": 0.3
+          "ltp": 1542.6,
+          "pct": -1.95
         },
         {
           "sym": "WOCKPHARMA",
           "name": "Wockhardt Ltd.",
-          "ltp": 2247.7,
-          "pct": -0.21
+          "ltp": 2292.9,
+          "pct": -3.27
         },
         {
           "sym": "ZYDUSLIFE",
           "name": "Zydus Lifesciences Ltd.",
-          "ltp": 1333.5,
-          "pct": 6.41
+          "ltp": 1330.0,
+          "pct": -0.69
         }
       ]
     },
@@ -4047,73 +4042,73 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftycpselist.csv",
       "count": 11,
-      "chg_pct": 0.21,
+      "chg_pct": -0.56,
       "members": [
         {
           "sym": "BEL",
           "name": "Bharat Electronics Ltd.",
-          "ltp": 423.0,
-          "pct": -0.05
+          "ltp": 426.15,
+          "pct": 1.66
         },
         {
           "sym": "COALINDIA",
           "name": "Coal India Ltd.",
-          "ltp": 387.3,
-          "pct": 1.33
+          "ltp": 386.9,
+          "pct": -0.32
         },
         {
           "sym": "COCHINSHIP",
           "name": "Cochin Shipyard Ltd.",
-          "ltp": 1095.0,
-          "pct": 0.09
+          "ltp": 1089.5,
+          "pct": -0.46
         },
         {
           "sym": "NBCC",
           "name": "NBCC (India) Ltd.",
-          "ltp": 72.8,
-          "pct": 0.23
+          "ltp": 71.87,
+          "pct": -0.58
         },
         {
           "sym": "NHPC",
           "name": "NHPC Ltd.",
-          "ltp": 76.36,
-          "pct": 0.1
+          "ltp": 75.64,
+          "pct": -0.73
         },
         {
           "sym": "NLCINDIA",
           "name": "NLC India Ltd.",
-          "ltp": 215.95,
-          "pct": -1.87
+          "ltp": 223.77,
+          "pct": -2.62
         },
         {
           "sym": "NTPC",
           "name": "NTPC Ltd.",
-          "ltp": 318.0,
-          "pct": -0.19
+          "ltp": 319.05,
+          "pct": -1.09
         },
         {
           "sym": "ONGC",
           "name": "Oil & Natural Gas Corporation Ltd.",
-          "ltp": 215.5,
-          "pct": 0.46
+          "ltp": 216.87,
+          "pct": -0.06
         },
         {
           "sym": "OIL",
           "name": "Oil India Ltd.",
-          "ltp": 423.6,
-          "pct": 1.01
+          "ltp": 425.5,
+          "pct": -1.39
         },
         {
           "sym": "POWERGRID",
           "name": "Power Grid Corporation of India Ltd.",
-          "ltp": 267.05,
-          "pct": 1.1
+          "ltp": 266.7,
+          "pct": 0.11
         },
         {
           "sym": "SJVN",
           "name": "SJVN Ltd.",
-          "ltp": 53.47,
-          "pct": 0.11
+          "ltp": 53.19,
+          "pct": -0.65
         }
       ]
     },
@@ -4124,187 +4119,187 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftycommoditieslist.csv",
       "count": 30,
-      "chg_pct": -0.16,
+      "chg_pct": -1.32,
       "members": [
         {
           "sym": "APLAPOLLO",
           "name": "APL Apollo Tubes Ltd.",
-          "ltp": 1670.0,
-          "pct": 5.05
+          "ltp": 1639.5,
+          "pct": -0.68
         },
         {
           "sym": "ADANIENSOL",
           "name": "Adani Energy Solutions Ltd.",
-          "ltp": 1313.0,
-          "pct": -1.06
+          "ltp": 1269.7,
+          "pct": -3.44
         },
         {
           "sym": "ADANIGREEN",
           "name": "Adani Green Energy Ltd.",
-          "ltp": 1112.8,
-          "pct": -1.65
+          "ltp": 1094.7,
+          "pct": -2.51
         },
         {
           "sym": "ADANIPOWER",
           "name": "Adani Power Ltd.",
-          "ltp": 191.52,
-          "pct": -0.03
+          "ltp": 186.83,
+          "pct": -1.73
         },
         {
           "sym": "AMBUJACEM",
           "name": "Ambuja Cements Ltd.",
-          "ltp": 344.85,
-          "pct": -1.75
+          "ltp": 324.25,
+          "pct": -4.91
         },
         {
           "sym": "BPCL",
           "name": "Bharat Petroleum Corporation Ltd.",
-          "ltp": 295.3,
-          "pct": -0.59
+          "ltp": 297.0,
+          "pct": -0.07
         },
         {
           "sym": "COALINDIA",
           "name": "Coal India Ltd.",
-          "ltp": 387.3,
-          "pct": 1.33
+          "ltp": 386.9,
+          "pct": -0.32
         },
         {
           "sym": "GRASIM",
           "name": "Grasim Industries Ltd.",
-          "ltp": 3107.8,
-          "pct": -0.93
+          "ltp": 3109.8,
+          "pct": -0.86
         },
         {
           "sym": "HINDALCO",
           "name": "Hindalco Industries Ltd.",
-          "ltp": 914.15,
-          "pct": -1.17
+          "ltp": 920.0,
+          "pct": -0.61
         },
         {
           "sym": "HINDPETRO",
           "name": "Hindustan Petroleum Corporation Ltd.",
-          "ltp": 390.75,
-          "pct": 0.06
+          "ltp": 390.25,
+          "pct": -0.7
         },
         {
           "sym": "IOC",
           "name": "Indian Oil Corporation Ltd.",
-          "ltp": 142.42,
-          "pct": -0.36
+          "ltp": 144.0,
+          "pct": -0.69
         },
         {
           "sym": "JSWENERGY",
           "name": "JSW Energy Ltd.",
-          "ltp": 495.0,
-          "pct": 0.4
+          "ltp": 485.85,
+          "pct": -1.81
         },
         {
           "sym": "JSWSTEEL",
           "name": "JSW Steel Ltd.",
-          "ltp": 1312.4,
-          "pct": -0.01
+          "ltp": 1300.5,
+          "pct": -1.88
         },
         {
           "sym": "JINDALSTEL",
           "name": "Jindal Steel Ltd.",
-          "ltp": 1104.0,
-          "pct": 0.27
+          "ltp": 1092.3,
+          "pct": -0.64
         },
         {
           "sym": "NHPC",
           "name": "NHPC Ltd.",
-          "ltp": 76.36,
-          "pct": 0.1
+          "ltp": 75.64,
+          "pct": -0.73
         },
         {
           "sym": "NMDC",
           "name": "NMDC Ltd.",
-          "ltp": 65.81,
-          "pct": -0.06
+          "ltp": 65.8,
+          "pct": -1.72
         },
         {
           "sym": "NTPC",
           "name": "NTPC Ltd.",
-          "ltp": 318.0,
-          "pct": -0.19
+          "ltp": 319.05,
+          "pct": -1.09
         },
         {
           "sym": "ONGC",
           "name": "Oil & Natural Gas Corporation Ltd.",
-          "ltp": 215.5,
-          "pct": 0.46
+          "ltp": 216.87,
+          "pct": -0.06
         },
         {
           "sym": "OIL",
           "name": "Oil India Ltd.",
-          "ltp": 423.6,
-          "pct": 1.01
+          "ltp": 425.5,
+          "pct": -1.39
         },
         {
           "sym": "PIDILITIND",
           "name": "Pidilite Industries Ltd.",
-          "ltp": 1600.7,
-          "pct": -1.68
+          "ltp": 1598.6,
+          "pct": -0.23
         },
         {
           "sym": "RELIANCE",
           "name": "Reliance Industries Ltd.",
-          "ltp": 1244.0,
-          "pct": 0.32
+          "ltp": 1235.5,
+          "pct": -0.84
         },
         {
           "sym": "SRF",
           "name": "SRF Ltd.",
-          "ltp": 2668.0,
-          "pct": 1.48
+          "ltp": 2641.8,
+          "pct": -0.93
         },
         {
           "sym": "SHREECEM",
           "name": "Shree Cement Ltd.",
-          "ltp": 23335.0,
-          "pct": -0.26
+          "ltp": 22445.0,
+          "pct": -4.12
         },
         {
           "sym": "TATAPOWER",
           "name": "Tata Power Co. Ltd.",
-          "ltp": 327.0,
-          "pct": 0.6
+          "ltp": 324.4,
+          "pct": 0.45
         },
         {
           "sym": "TATASTEEL",
           "name": "Tata Steel Ltd.",
-          "ltp": 162.11,
-          "pct": -0.09
+          "ltp": 160.91,
+          "pct": -1.31
         },
         {
           "sym": "TORNTPOWER",
           "name": "Torrent Power Ltd.",
-          "ltp": 1138.7,
-          "pct": -1.31
+          "ltp": 1163.4,
+          "pct": 0.07
         },
         {
           "sym": "UPL",
           "name": "UPL Ltd.",
-          "ltp": 508.0,
-          "pct": -0.06
+          "ltp": 498.5,
+          "pct": -0.73
         },
         {
           "sym": "ULTRACEMCO",
           "name": "UltraTech Cement Ltd.",
-          "ltp": 12050.0,
-          "pct": 0.5
+          "ltp": 11790.0,
+          "pct": -2.71
         },
         {
           "sym": "VAML",
           "name": "Vedanta Aluminium Metal Ltd.",
-          "ltp": 365.0,
-          "pct": -5.1
+          "ltp": 345.15,
+          "pct": -1.15
         },
         {
           "sym": "VEDL",
           "name": "Vedanta Ltd.",
-          "ltp": 226.36,
-          "pct": -0.19
+          "ltp": 225.25,
+          "pct": -2.38
         }
       ]
     },
@@ -4315,187 +4310,187 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyconsumptionlist.csv",
       "count": 30,
-      "chg_pct": 0.06,
+      "chg_pct": -0.62,
       "members": [
         {
           "sym": "APOLLOHOSP",
           "name": "Apollo Hospitals Enterprise Ltd.",
-          "ltp": 9575.5,
-          "pct": 0.1
+          "ltp": 9596.0,
+          "pct": -0.33
         },
         {
           "sym": "ASIANPAINT",
           "name": "Asian Paints Ltd.",
-          "ltp": 2559.4,
-          "pct": -0.93
+          "ltp": 2550.0,
+          "pct": 0.52
         },
         {
           "sym": "DMART",
           "name": "Avenue Supermarts Ltd.",
-          "ltp": 3519.9,
-          "pct": -0.51
+          "ltp": 3539.9,
+          "pct": -0.37
         },
         {
           "sym": "BAJAJ-AUTO",
           "name": "Bajaj Auto Ltd.",
-          "ltp": 10311.0,
-          "pct": -1.61
+          "ltp": 10380.0,
+          "pct": 0.28
         },
         {
           "sym": "BHARTIARTL",
           "name": "Bharti Airtel Ltd.",
-          "ltp": 2038.0,
-          "pct": 0.85
+          "ltp": 2016.9,
+          "pct": 0.72
         },
         {
           "sym": "BRITANNIA",
           "name": "Britannia Industries Ltd.",
-          "ltp": 4880.0,
-          "pct": -1.11
+          "ltp": 4837.0,
+          "pct": -1.25
         },
         {
           "sym": "DLF",
           "name": "DLF Ltd.",
-          "ltp": 807.05,
-          "pct": 1.26
+          "ltp": 791.1,
+          "pct": -0.24
         },
         {
           "sym": "DIXON",
           "name": "Dixon Technologies (India) Ltd.",
-          "ltp": 12680.0,
-          "pct": 1.38
+          "ltp": 12740.0,
+          "pct": -1.56
         },
         {
           "sym": "EICHERMOT",
           "name": "Eicher Motors Ltd.",
-          "ltp": 8356.0,
-          "pct": -0.88
+          "ltp": 8363.0,
+          "pct": -0.57
         },
         {
           "sym": "ETERNAL",
           "name": "Eternal Ltd.",
-          "ltp": 412.35,
-          "pct": 1.33
+          "ltp": 401.4,
+          "pct": -2.16
         },
         {
           "sym": "FORTIS",
           "name": "Fortis Healthcare Ltd.",
-          "ltp": 894.7,
-          "pct": 0.73
+          "ltp": 893.75,
+          "pct": -1.74
         },
         {
           "sym": "GODREJCP",
           "name": "Godrej Consumer Products Ltd.",
-          "ltp": 895.9,
-          "pct": -1.17
+          "ltp": 876.0,
+          "pct": -1.53
         },
         {
           "sym": "HEROMOTOCO",
           "name": "Hero MotoCorp Ltd.",
-          "ltp": 5253.0,
-          "pct": -0.39
+          "ltp": 5314.0,
+          "pct": -0.45
         },
         {
           "sym": "HINDUNILVR",
           "name": "Hindustan Unilever Ltd.",
-          "ltp": 2167.0,
-          "pct": -0.37
+          "ltp": 2175.3,
+          "pct": -0.11
         },
         {
           "sym": "ITC",
           "name": "ITC Ltd.",
-          "ltp": 304.4,
-          "pct": 1.91
+          "ltp": 301.0,
+          "pct": -1.31
         },
         {
           "sym": "INDHOTEL",
           "name": "Indian Hotels Co. Ltd.",
-          "ltp": 892.3,
-          "pct": -1.62
+          "ltp": 895.85,
+          "pct": -0.98
         },
         {
           "sym": "NAUKRI",
           "name": "Info Edge (India) Ltd.",
-          "ltp": 1262.2,
-          "pct": -0.06
+          "ltp": 1237.2,
+          "pct": -0.26
         },
         {
           "sym": "INDIGO",
           "name": "InterGlobe Aviation Ltd.",
-          "ltp": 5710.0,
-          "pct": -1.55
+          "ltp": 5545.0,
+          "pct": -0.66
         },
         {
           "sym": "M&M",
           "name": "Mahindra & Mahindra Ltd.",
-          "ltp": 3492.4,
-          "pct": 0.09
+          "ltp": 3484.6,
+          "pct": 0.65
         },
         {
           "sym": "MARUTI",
           "name": "Maruti Suzuki India Ltd.",
-          "ltp": 13507.0,
-          "pct": -0.68
+          "ltp": 13639.0,
+          "pct": 0.46
         },
         {
           "sym": "MAXHEALTH",
           "name": "Max Healthcare Institute Ltd.",
-          "ltp": 1127.0,
-          "pct": 1.85
+          "ltp": 1136.5,
+          "pct": -0.56
         },
         {
           "sym": "NESTLEIND",
           "name": "Nestle India Ltd.",
-          "ltp": 1302.0,
-          "pct": -0.99
+          "ltp": 1310.0,
+          "pct": -0.61
         },
         {
           "sym": "TVSMOTOR",
           "name": "TVS Motor Company Ltd.",
-          "ltp": 4345.0,
-          "pct": 0.12
+          "ltp": 4258.0,
+          "pct": -2.12
         },
         {
           "sym": "TATACONSUM",
           "name": "Tata Consumer Products Ltd.",
-          "ltp": 1149.0,
-          "pct": -0.34
+          "ltp": 1154.9,
+          "pct": -0.97
         },
         {
           "sym": "TATAPOWER",
           "name": "Tata Power Co. Ltd.",
-          "ltp": 327.0,
-          "pct": 0.6
+          "ltp": 324.4,
+          "pct": 0.45
         },
         {
           "sym": "TITAN",
           "name": "Titan Company Ltd.",
-          "ltp": 4694.6,
-          "pct": -0.83
+          "ltp": 4742.0,
+          "pct": 1.7
         },
         {
           "sym": "TORNTPHARM",
           "name": "Torrent Pharmaceuticals Ltd.",
-          "ltp": 5176.5,
-          "pct": -0.15
+          "ltp": 5124.5,
+          "pct": -2.65
         },
         {
           "sym": "TRENT",
           "name": "Trent Ltd.",
-          "ltp": 3221.0,
-          "pct": 2.08
+          "ltp": 3235.0,
+          "pct": 1.22
         },
         {
           "sym": "UNITDSPR",
           "name": "United Spirits Ltd.",
-          "ltp": 1405.1,
-          "pct": -1.05
+          "ltp": 1402.8,
+          "pct": -2.24
         },
         {
           "sym": "VBL",
           "name": "Varun Beverages Ltd.",
-          "ltp": 433.0,
-          "pct": 3.89
+          "ltp": 428.0,
+          "pct": -1.83
         }
       ]
     },
@@ -4506,187 +4501,187 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftymnclist.csv",
       "count": 30,
-      "chg_pct": -0.37,
+      "chg_pct": -0.93,
       "members": [
         {
           "sym": "ABB",
           "name": "ABB India Ltd.",
-          "ltp": 7540.0,
-          "pct": 1.24
+          "ltp": 7535.0,
+          "pct": 0.37
         },
         {
           "sym": "AWL",
           "name": "AWL Agri Business Ltd.",
-          "ltp": 159.31,
-          "pct": 0.9
+          "ltp": 156.92,
+          "pct": -0.12
         },
         {
           "sym": "ABBOTINDIA",
           "name": "Abbott India Ltd.",
-          "ltp": 26790.0,
-          "pct": -0.5
+          "ltp": 26760.0,
+          "pct": -1.33
         },
         {
           "sym": "AMBUJACEM",
           "name": "Ambuja Cements Ltd.",
-          "ltp": 344.85,
-          "pct": -1.75
+          "ltp": 324.25,
+          "pct": -4.91
         },
         {
           "sym": "ASHOKLEY",
           "name": "Ashok Leyland Ltd.",
-          "ltp": 147.68,
-          "pct": -1.12
+          "ltp": 144.05,
+          "pct": -1.72
         },
         {
           "sym": "BOSCHLTD",
           "name": "Bosch Ltd.",
-          "ltp": 57950.0,
-          "pct": -0.26
+          "ltp": 56600.0,
+          "pct": -4.23
         },
         {
           "sym": "BRITANNIA",
           "name": "Britannia Industries Ltd.",
-          "ltp": 4880.0,
-          "pct": -1.11
+          "ltp": 4837.0,
+          "pct": -1.25
         },
         {
           "sym": "CRISIL",
           "name": "CRISIL Ltd.",
-          "ltp": 4025.0,
-          "pct": 3.58
+          "ltp": 3959.4,
+          "pct": -1.22
         },
         {
           "sym": "CASTROLIND",
           "name": "Castrol India Ltd.",
-          "ltp": 190.88,
-          "pct": -0.65
+          "ltp": 191.01,
+          "pct": -0.01
         },
         {
           "sym": "COLPAL",
           "name": "Colgate Palmolive (India) Ltd.",
-          "ltp": 1698.0,
-          "pct": -1.53
+          "ltp": 1685.0,
+          "pct": -1.75
         },
         {
           "sym": "CUMMINSIND",
           "name": "Cummins India Ltd.",
-          "ltp": 4275.0,
-          "pct": -0.58
+          "ltp": 4331.1,
+          "pct": 1.87
         },
         {
           "sym": "ESCORTS",
           "name": "Escorts Kubota Ltd.",
-          "ltp": 2445.0,
-          "pct": -1.01
+          "ltp": 2402.0,
+          "pct": 0.56
         },
         {
           "sym": "GLAND",
           "name": "Gland Pharma Ltd.",
-          "ltp": 3353.1,
-          "pct": 0.75
+          "ltp": 3289.0,
+          "pct": -1.81
         },
         {
           "sym": "HINDUNILVR",
           "name": "Hindustan Unilever Ltd.",
-          "ltp": 2167.0,
-          "pct": -0.37
+          "ltp": 2175.3,
+          "pct": -0.11
         },
         {
           "sym": "POWERINDIA",
           "name": "Hitachi Energy India Ltd.",
-          "ltp": 32020.0,
-          "pct": 2.93
+          "ltp": 31860.0,
+          "pct": -0.44
         },
         {
           "sym": "HYUNDAI",
           "name": "Hyundai Motor India Ltd.",
-          "ltp": 1900.0,
-          "pct": -1.61
+          "ltp": 1867.2,
+          "pct": -0.47
         },
         {
           "sym": "LGEINDIA",
           "name": "LG Electronics India Ltd.",
-          "ltp": 1778.0,
-          "pct": -0.59
+          "ltp": 1664.6,
+          "pct": -6.78
         },
         {
           "sym": "LINDEINDIA",
           "name": "Linde India Ltd.",
-          "ltp": 6215.5,
-          "pct": -1.12
+          "ltp": 6148.5,
+          "pct": -1.66
         },
         {
           "sym": "MARUTI",
           "name": "Maruti Suzuki India Ltd.",
-          "ltp": 13507.0,
-          "pct": -0.68
+          "ltp": 13639.0,
+          "pct": 0.46
         },
         {
           "sym": "NESTLEIND",
           "name": "Nestle India Ltd.",
-          "ltp": 1302.0,
-          "pct": -0.99
+          "ltp": 1310.0,
+          "pct": -0.61
         },
         {
           "sym": "NAM-INDIA",
           "name": "Nippon Life India Asset Management Ltd.",
-          "ltp": 1008.4,
-          "pct": -1.52
+          "ltp": 1002.0,
+          "pct": 0.48
         },
         {
           "sym": "OFSS",
           "name": "Oracle Financial Services Software Ltd.",
-          "ltp": 9270.0,
-          "pct": -1.28
+          "ltp": 9525.0,
+          "pct": 1.57
         },
         {
           "sym": "SCHAEFFLER",
           "name": "Schaeffler India Ltd.",
-          "ltp": 3728.7,
-          "pct": 1.24
+          "ltp": 3702.1,
+          "pct": -0.15
         },
         {
           "sym": "ENRIN",
           "name": "Siemens Energy India Ltd.",
-          "ltp": 3444.0,
-          "pct": 1.15
+          "ltp": 3461.7,
+          "pct": 0.95
         },
         {
           "sym": "SIEMENS",
           "name": "Siemens Ltd.",
-          "ltp": 3807.0,
-          "pct": 1.12
+          "ltp": 3799.6,
+          "pct": 1.13
         },
         {
           "sym": "TIMKEN",
           "name": "Timken India Ltd.",
-          "ltp": 3081.1,
-          "pct": -0.11
+          "ltp": 3107.6,
+          "pct": 1.55
         },
         {
           "sym": "UBL",
           "name": "United Breweries Ltd.",
-          "ltp": 1290.6,
-          "pct": -0.78
+          "ltp": 1238.3,
+          "pct": -2.45
         },
         {
           "sym": "UNITDSPR",
           "name": "United Spirits Ltd.",
-          "ltp": 1405.1,
-          "pct": -1.05
+          "ltp": 1402.8,
+          "pct": -2.24
         },
         {
           "sym": "VAML",
           "name": "Vedanta Aluminium Metal Ltd.",
-          "ltp": 365.0,
-          "pct": -5.1
+          "ltp": 345.15,
+          "pct": -1.15
         },
         {
           "sym": "VEDL",
           "name": "Vedanta Ltd.",
-          "ltp": 226.36,
-          "pct": -0.19
+          "ltp": 225.25,
+          "pct": -2.38
         }
       ]
     },
@@ -4697,127 +4692,127 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftypselist.csv",
       "count": 20,
-      "chg_pct": 0.22,
+      "chg_pct": -0.59,
       "members": [
         {
           "sym": "BEL",
           "name": "Bharat Electronics Ltd.",
-          "ltp": 423.0,
-          "pct": -0.05
+          "ltp": 426.15,
+          "pct": 1.66
         },
         {
           "sym": "BHEL",
           "name": "Bharat Heavy Electricals Ltd.",
-          "ltp": 455.7,
-          "pct": 1.93
+          "ltp": 452.4,
+          "pct": -0.52
         },
         {
           "sym": "BPCL",
           "name": "Bharat Petroleum Corporation Ltd.",
-          "ltp": 295.3,
-          "pct": -0.59
+          "ltp": 297.0,
+          "pct": -0.07
         },
         {
           "sym": "COALINDIA",
           "name": "Coal India Ltd.",
-          "ltp": 387.3,
-          "pct": 1.33
+          "ltp": 386.9,
+          "pct": -0.32
         },
         {
           "sym": "CONCOR",
           "name": "Container Corporation of India Ltd.",
-          "ltp": 407.0,
-          "pct": 0.95
+          "ltp": 400.3,
+          "pct": -0.51
         },
         {
           "sym": "GAIL",
           "name": "GAIL (India) Ltd.",
-          "ltp": 187.01,
-          "pct": -0.13
+          "ltp": 186.5,
+          "pct": -1.6
         },
         {
           "sym": "HAL",
           "name": "Hindustan Aeronautics Ltd.",
-          "ltp": 5426.0,
-          "pct": -1.08
+          "ltp": 5762.5,
+          "pct": 3.61
         },
         {
           "sym": "HINDPETRO",
           "name": "Hindustan Petroleum Corporation Ltd.",
-          "ltp": 390.75,
-          "pct": 0.06
+          "ltp": 390.25,
+          "pct": -0.7
         },
         {
           "sym": "IOC",
           "name": "Indian Oil Corporation Ltd.",
-          "ltp": 142.42,
-          "pct": -0.36
+          "ltp": 144.0,
+          "pct": -0.69
         },
         {
           "sym": "IRFC",
           "name": "Indian Railway Finance Corporation Ltd.",
-          "ltp": 77.4,
-          "pct": 0.58
+          "ltp": 76.38,
+          "pct": -0.42
         },
         {
           "sym": "NHPC",
           "name": "NHPC Ltd.",
-          "ltp": 76.36,
-          "pct": 0.1
+          "ltp": 75.64,
+          "pct": -0.73
         },
         {
           "sym": "NMDC",
           "name": "NMDC Ltd.",
-          "ltp": 65.81,
-          "pct": -0.06
+          "ltp": 65.8,
+          "pct": -1.72
         },
         {
           "sym": "NTPC",
           "name": "NTPC Ltd.",
-          "ltp": 318.0,
-          "pct": -0.19
+          "ltp": 319.05,
+          "pct": -1.09
         },
         {
           "sym": "NATIONALUM",
           "name": "National Aluminium Co. Ltd.",
-          "ltp": 295.05,
-          "pct": 0.73
+          "ltp": 302.05,
+          "pct": -0.66
         },
         {
           "sym": "ONGC",
           "name": "Oil & Natural Gas Corporation Ltd.",
-          "ltp": 215.5,
-          "pct": 0.46
+          "ltp": 216.87,
+          "pct": -0.06
         },
         {
           "sym": "OIL",
           "name": "Oil India Ltd.",
-          "ltp": 423.6,
-          "pct": 1.01
+          "ltp": 425.5,
+          "pct": -1.39
         },
         {
           "sym": "PFC",
           "name": "Power Finance Corporation Ltd.",
-          "ltp": 311.3,
-          "pct": -0.61
+          "ltp": 308.4,
+          "pct": -2.19
         },
         {
           "sym": "POWERGRID",
           "name": "Power Grid Corporation of India Ltd.",
-          "ltp": 267.05,
-          "pct": 1.1
+          "ltp": 266.7,
+          "pct": 0.11
         },
         {
           "sym": "RECLTD",
           "name": "REC Ltd.",
-          "ltp": 280.9,
-          "pct": -0.39
+          "ltp": 279.35,
+          "pct": -2.5
         },
         {
           "sym": "SAIL",
           "name": "Steel Authority of India Ltd.",
-          "ltp": 153.95,
-          "pct": -0.35
+          "ltp": 153.94,
+          "pct": -2.06
         }
       ]
     },
@@ -4828,187 +4823,187 @@
       "official": true,
       "source": "https://nsearchives.nseindia.com/content/indices/ind_niftyservicelist.csv",
       "count": 30,
-      "chg_pct": -0.32,
+      "chg_pct": -0.7,
       "members": [
         {
           "sym": "ADANIPORTS",
           "name": "Adani Ports and Special Economic Zone Ltd.",
-          "ltp": 1832.2,
-          "pct": -0.27
+          "ltp": 1816.2,
+          "pct": -0.5
         },
         {
           "sym": "ADANIPOWER",
           "name": "Adani Power Ltd.",
-          "ltp": 191.52,
-          "pct": -0.03
+          "ltp": 186.83,
+          "pct": -1.73
         },
         {
           "sym": "APOLLOHOSP",
           "name": "Apollo Hospitals Enterprise Ltd.",
-          "ltp": 9575.5,
-          "pct": 0.1
+          "ltp": 9596.0,
+          "pct": -0.33
         },
         {
           "sym": "DMART",
           "name": "Avenue Supermarts Ltd.",
-          "ltp": 3519.9,
-          "pct": -0.51
+          "ltp": 3539.9,
+          "pct": -0.37
         },
         {
           "sym": "AXISBANK",
           "name": "Axis Bank Ltd.",
-          "ltp": 1429.7,
-          "pct": -0.72
+          "ltp": 1392.5,
+          "pct": -0.92
         },
         {
           "sym": "BSE",
           "name": "BSE Ltd.",
-          "ltp": 3953.0,
-          "pct": -2.11
+          "ltp": 4288.0,
+          "pct": -0.67
         },
         {
           "sym": "BAJFINANCE",
           "name": "Bajaj Finance Ltd.",
-          "ltp": 1072.6,
-          "pct": -0.61
+          "ltp": 1085.0,
+          "pct": -0.28
         },
         {
           "sym": "BAJAJFINSV",
           "name": "Bajaj Finserv Ltd.",
-          "ltp": 1855.0,
-          "pct": -0.93
+          "ltp": 1835.0,
+          "pct": -1.35
         },
         {
           "sym": "BHARTIARTL",
           "name": "Bharti Airtel Ltd.",
-          "ltp": 2038.0,
-          "pct": 0.85
+          "ltp": 2016.9,
+          "pct": 0.72
         },
         {
           "sym": "ETERNAL",
           "name": "Eternal Ltd.",
-          "ltp": 412.35,
-          "pct": 1.33
+          "ltp": 401.4,
+          "pct": -2.16
         },
         {
           "sym": "FEDERALBNK",
           "name": "Federal Bank Ltd.",
-          "ltp": 346.0,
-          "pct": 0.44
+          "ltp": 336.8,
+          "pct": -1.81
         },
         {
           "sym": "HCLTECH",
           "name": "HCL Technologies Ltd.",
-          "ltp": 1433.5,
-          "pct": -1.95
+          "ltp": 1451.7,
+          "pct": 0.39
         },
         {
           "sym": "HDFCBANK",
           "name": "HDFC Bank Ltd.",
-          "ltp": 877.5,
-          "pct": -0.17
+          "ltp": 868.45,
+          "pct": -0.91
         },
         {
           "sym": "HDFCLIFE",
           "name": "HDFC Life Insurance Company Ltd.",
-          "ltp": 604.0,
-          "pct": -1.41
+          "ltp": 590.3,
+          "pct": -1.07
         },
         {
           "sym": "ICICIBANK",
           "name": "ICICI Bank Ltd.",
-          "ltp": 1659.5,
-          "pct": 1.6
+          "ltp": 1624.4,
+          "pct": -0.73
         },
         {
           "sym": "INDUSINDBK",
           "name": "IndusInd Bank Ltd.",
-          "ltp": 985.7,
-          "pct": 0.39
+          "ltp": 995.65,
+          "pct": -1.95
         },
         {
           "sym": "INFY",
           "name": "Infosys Ltd.",
-          "ltp": 1095.2,
-          "pct": -2.89
+          "ltp": 1115.0,
+          "pct": 1.47
         },
         {
           "sym": "INDIGO",
           "name": "InterGlobe Aviation Ltd.",
-          "ltp": 5710.0,
-          "pct": -1.55
+          "ltp": 5545.0,
+          "pct": -0.66
         },
         {
           "sym": "JIOFIN",
           "name": "Jio Financial Services Ltd.",
-          "ltp": 211.2,
-          "pct": 0.31
+          "ltp": 204.5,
+          "pct": -2.67
         },
         {
           "sym": "KOTAKBANK",
           "name": "Kotak Mahindra Bank Ltd.",
-          "ltp": 518.9,
-          "pct": 0.37
+          "ltp": 522.0,
+          "pct": 0.22
         },
         {
           "sym": "MAXHEALTH",
           "name": "Max Healthcare Institute Ltd.",
-          "ltp": 1127.0,
-          "pct": 1.85
+          "ltp": 1136.5,
+          "pct": -0.56
         },
         {
           "sym": "NTPC",
           "name": "NTPC Ltd.",
-          "ltp": 318.0,
-          "pct": -0.19
+          "ltp": 319.05,
+          "pct": -1.09
         },
         {
           "sym": "POWERGRID",
           "name": "Power Grid Corporation of India Ltd.",
-          "ltp": 267.05,
-          "pct": 1.1
+          "ltp": 266.7,
+          "pct": 0.11
         },
         {
           "sym": "SBILIFE",
           "name": "SBI Life Insurance Company Ltd.",
-          "ltp": 1812.5,
-          "pct": 0.47
+          "ltp": 1791.2,
+          "pct": -1.02
         },
         {
           "sym": "SHRIRAMFIN",
           "name": "Shriram Finance Ltd.",
-          "ltp": 871.6,
-          "pct": -1.84
+          "ltp": 883.9,
+          "pct": -0.57
         },
         {
           "sym": "SBIN",
           "name": "State Bank of India",
-          "ltp": 1082.8,
-          "pct": 0.82
+          "ltp": 1083.0,
+          "pct": -2.61
         },
         {
           "sym": "TCS",
           "name": "Tata Consultancy Services Ltd.",
-          "ltp": 2495.0,
-          "pct": -2.62
+          "ltp": 2513.7,
+          "pct": -1.04
         },
         {
           "sym": "TATAPOWER",
           "name": "Tata Power Co. Ltd.",
-          "ltp": 327.0,
-          "pct": 0.6
+          "ltp": 324.4,
+          "pct": 0.45
         },
         {
           "sym": "TECHM",
           "name": "Tech Mahindra Ltd.",
-          "ltp": 931.5,
-          "pct": -1.43
+          "ltp": 952.5,
+          "pct": -0.86
         },
         {
           "sym": "WIPRO",
           "name": "Wipro Ltd.",
-          "ltp": 187.7,
-          "pct": -0.51
+          "ltp": 189.6,
+          "pct": 1.5
         }
       ]
     }
